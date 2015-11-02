@@ -1,7 +1,0 @@
-
-=== Projects
-
-TODO
-
-include::versions.ad[]
-include::export.ad[]
