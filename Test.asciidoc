@@ -1,8 +1,0 @@
-:toc: left
-:toclevels: 4
-
-= Metl Users Guide
-
-== Preface
-
-== Introduction
