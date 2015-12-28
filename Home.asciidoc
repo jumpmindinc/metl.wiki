@@ -18,7 +18,6 @@ This version of the guide was generated on {docdate}.
 
 :numbered:
 
-include::introduction.ad[]
 include::installation.ad[]
 include::ui.ad[]
 include::design/design.ad[]
