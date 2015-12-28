@@ -43,7 +43,7 @@ Agent specific parameters can be set on the Agent screen.  Clicking the "Paramet
 can be maintained.  These parameters are available to flow components and can be used when things (in addition to resources) need to be 
 specified on an environment by enironment basis.
 
-image:screenshots/deploy/agent-parameters.png[width=570]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/agent-parameters.png[width=570]
 
 The main list on the content editor panel of the deploy screen displays the flows and resources that have been deployed
 to a given agent.
