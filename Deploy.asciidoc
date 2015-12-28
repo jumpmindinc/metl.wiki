@@ -72,7 +72,7 @@ run on a scheduled cron basis that can be maintained by double clicking the flow
 
 To deploy a flow to an agent, click on the "Add Deployment" button and the Add deployment screen will be displayed as show below:
 
-image:screenshots/deploy/agent-deploy-flow.png[width=520]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/agent-deploy-flow.png[width=520]
 
 All projects and flows will be displayed.  Selecting a flow, and clicking the "select" button will deploy the flow to the Metl agent.
 When a flow is first deployed to an agent, its status will be "Disabled."  To enable the flow for the agent, select the flow, and 
