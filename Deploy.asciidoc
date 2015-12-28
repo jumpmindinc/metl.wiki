@@ -20,21 +20,21 @@ the design-time agent.  This agent is like any other Metl agent except that it i
 Similar to the design screen, the deploy screen is split into different panels.  The navigation panel show below,
 allows viewing of the Metl agents that are configured and running for the current instance of the Metl application.
 
-image:screenshots/deploy/navigation-panel.png[width=270]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/navigation-panel.png[width=270]
 
 Agents are organized within folders.  To create a new folder, click "New" - "Folder", and type the new name of the folder.
 
-image:screenshots/deploy/new-folder.png[width=270]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/new-folder.png[width=270]
 
 Similarly, to create a new Metl Agnet, click on the folder under which you would like the agent organized, click "New" - "Agent",
 and type the name of the new agent.
 
-image:screenshots/deploy/new-folder.png[width=270]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/new-folder.png[width=270]
 
 Double clicking on an agent in the navigation panel, or selecting an agent and clicking "Edit" - "Open" will open the agent 
 details in the content editor panel as shown below.
 
-image:screenshots/deploy/agent-details.png[]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/agent-details.png[]
 
 The Start Mode for each agent can be "AUTO" or "MANUAL".  When in "AUTO" mode, all agents defined in this instance of the Metl application
 will be started automatically when the Metl software is run.  The Hostname lists the computer's hostname on which the agent is being run.
@@ -48,7 +48,7 @@ image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/s
 The main list on the content editor panel of the deploy screen displays the flows and resources that have been deployed
 to a given agent.
 
-image:screenshots/deploy/agent-deploys.png[]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/agent-deploys.png[]
 
 [options="header" cols="<25%,<75%"]
 |===========================================
