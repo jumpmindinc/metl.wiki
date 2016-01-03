@@ -16,6 +16,3 @@ From the Project Maintenance dialog, the following actions can be completed:
 * *New Version* - Create a new version of an existing project
 * *Edit* - Edit the name or description of a project
 * *Remove* - Delete a project
-
-include::versions.ad[]
-include::import-export.ad[]
