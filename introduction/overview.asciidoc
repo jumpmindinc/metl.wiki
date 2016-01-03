@@ -6,7 +6,7 @@ Websphere, etc.) or can be deployed stand-alone as a war file deployed under a b
 See link:https://github.com/JumpMind/metl/wiki/flows/installation[installation] section for details.
 
 Once installed, the web application (agent) is accessed via a web browser and is used to 
-link:https://github.com/JumpMind/metl/wiki/design[design], 
+link:design[design], 
 link:https://github.com/JumpMind/metl/wiki/deploy[deploy] and 
 link:https://github.com/JumpMind/metl/wiki/manage[manage] integrations.
 
