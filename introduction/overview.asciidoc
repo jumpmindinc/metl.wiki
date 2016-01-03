@@ -6,7 +6,7 @@ Websphere, etc.) or can be deployed stand-alone as a war file deployed under a b
 See <<installation>> section for details.
 
 Once installed, the web application (agent) is accessed via a web browser and is used to <<design>>, <<deploy>> and 
-link:https://github.com/JumpMind/metl/wiki/overview[manage] integrations.
+link:https://github.com/JumpMind/metl/wiki/manage[manage] integrations.
 
 Integrations can be grouped or packaged into one or more projects.  Projects are a means to logically group integrations
 together in some logical way.  As an example, a project might contain all of the integrations in or out of a specific system. 
