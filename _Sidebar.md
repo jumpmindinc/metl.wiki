@@ -6,5 +6,5 @@
 [1.5 License]  (license)  
 [2. Installation](installation)  
 [3. The Metl User Interface](ui)  
-[4. Design](design)
-[4.1. Projects(projects)
+[4. Design](design)  
+[4.1. Projects](projects)
