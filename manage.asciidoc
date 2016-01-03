@@ -2,7 +2,7 @@
 == Manage
 The Manage screen allows viewing run information for flows.  The manage screen is shown below:  
 
-image:screenshots/manage/manage-home.png[]
+image:images/screenshots/manage/manage-home.png[]
 
 The Manage screen is split into two panels, the navigation panel and the main panel.  The navigation panel allows selection of an Agent 
 or a Flow for which to display run information.  Selecting either an agent or a flow in the navigation panel results in a list of 

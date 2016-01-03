@@ -2,7 +2,7 @@
 ===== Last Unit of Work
 [cols="<25%h,<75%"]
 |===========================================
-|Icon|image:icons/metl-delay-48X48-color.png[]
+|Icon|image:images/icons/metl-delay-48X48-color.png[]
 |Use When|A component needs to wait until one or more other components complete prior to continuing
 |Samples|
 |Description|The Last Unit of Work component waits until all end of work control messages are received from all input components before a

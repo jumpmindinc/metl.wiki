@@ -5,12 +5,12 @@ Metl allows notifications to be sent to an email address or distribution list fo
 notifications to be sent, the notifications must be configured.  Selecting "Notifications" in the Admin 
 navigation panel shows a list of configured notifications in the content panel as shown below. 
 
-image:screenshots/admin/admin-notifications.png[]
+image:images/screenshots/admin/admin-notifications.png[]
 
 Clicking on the "New" button allows creation of a new notification, while clicking on the "Edit" button allows editing of an existing
 notification.  In either case the edit notification dialog will be display as follows:
 
-image:screenshots/admin/admin-edit-notification.png[width=550]
+image:images/screenshots/admin/admin-edit-notification.png[width=550]
 
 [options="header" cols="<25%,<75%"]
 |===========================================

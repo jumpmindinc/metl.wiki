@@ -18,7 +18,7 @@ A text based message has a payload that contains an array of strings (text data)
 
 A typical component (the rdbms-reader) component is shown below.
 
-image:screenshots/design/flows-component.png[width=150]
+image:images/screenshots/design/flows-component.png[width=150]
 
 Each component has an input port and an output port (blue circles in the image above).  The input and output ports are used to connect the 
 component to other components with component links.  Each port has a designation that dictates the type of message that can be sent into
@@ -36,7 +36,7 @@ RDBMS-Reader executes a configured sql script and returns the resultant rows fro
 The following shows a simple flow that reads a table from a database and writes it to three different flat files, a delimited 
 file, a fixed length file and an xml file.
 
-image:screenshots/design/sample-flow.png[width=650]
+image:images/screenshots/design/sample-flow.png[width=650]
 
 In the flow above, each component completes a specific task as follows:
 

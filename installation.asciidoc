@@ -119,7 +119,7 @@ For windows, use the local services control panel to stop the Metl service.
 
 === Uninstalling Metl as a service
 
-To uninstall Metl as a service, run teh following from a command line.
+To uninstall Metl as a service, run the following from a command line.
 
 ----
 java -Dorg.jumpmind.metl.ui.init.config.dir=/opt/metl -jar metl.war uninstall
@@ -134,9 +134,5 @@ http://myservername:myport/metl
 If Metl is running on the default port (42000) on the local machine, the url would be as follows:
 
 ----
-http://localhost:43000/metl
+http://localhost:42000/metl
 ----
-
-The following home screen will be displayed:
-
-image:

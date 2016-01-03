@@ -13,7 +13,7 @@ read from or written to.  The following resource types are available in Metl:
 Resources are defined on a project by project basis.  In order to create a new resource, Click on the "Resources" folder
 in the Navigation pane, click the "New" menu item, and then select the type of resource to be created.
 
-image:screenshots/design/resources-new.png[width=300]
+image:images/screenshots/design/resources-new.png[width=300]
 
 When a flow is deployed, its associated resources are automatically
 deployed with it.  A flow, and thus its associated resources, can be deployed to one or more Metl agents.  Each deployment

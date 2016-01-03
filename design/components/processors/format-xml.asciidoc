@@ -2,7 +2,7 @@
 ===== Format XML
 [cols="<25%h,<75%"]
 |===========================================
-|Icon|image:icons/metl-xml-formatter-48x48-color.png[]
+|Icon|image:images/icons/metl-xml-formatter-48x48-color.png[]
 |Use When|Model based data needs to be formatted into xml text
 |Samples|Relational Database to Flat File, DB request to WSDL to DB results
 |Description|The format xml component takes a model based message and formats its content into an xml text message
@@ -30,13 +30,13 @@ include::../common-properties/shared.ad[]
 ====== Component Editor
 Double clicking on the Format XML component in the flow will result in the Format XML editor being displayed as shown below.
 
-image:editors/format-xml-editor.png[]
+image:images/editors/format-xml-editor.png[]
 
 The first step in configuring the xml output is to specify the xml template that will be used to define the xml tag structure of the document.
 The XML template can be imported from an XSD or WSDL source that resides in a file or at a specified URL.  Clicking the "Import Template" button
 opens the import dialog show below.
 
-image:editors/format-xml-editor-import-template.png[]
+image:images/editors/format-xml-editor-import-template.png[]
 
 An XML template can also be manually entered by clicking the "Edit Template" button.
 
@@ -57,4 +57,4 @@ XML Template
 
 XPath Mapping
 
-image:editors/format-xml-editor.png[]
+image:images/editors/format-xml-editor.png[]

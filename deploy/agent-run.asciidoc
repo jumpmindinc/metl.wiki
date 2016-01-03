@@ -1,4 +1,4 @@
-image:screenshots/deploy/agent-run.png[]
+image:images/screenshots/deploy/agent-run.png[]
 
 In the top pane, each component that is part of the flow will be listed.  The following data is available:
 

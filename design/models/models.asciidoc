@@ -15,17 +15,17 @@ This file represents people including their last name, first name, gender and da
 way, you must model the data contents of the file.  I.E. define an entity named something like Person, and then define attributes for that person 
 (lastName, firstName, gender, dateOfBirth).
 
-image:screenshots/design/models-person-model.png[]
+image:images/screenshots/design/models-person-model.png[]
 
 To create a new model, click on the "Models" folder in the navigation pane, and then click "New" - "Model" as shown below.  
 
-image:screenshots/design/models-new-model.png[width=300]
+image:images/screenshots/design/models-new-model.png[width=300]
 
 Once the model has been created, double click the model in the navigation pane in order to edit the model.  From the content editor pane, 
 there are buttons for adding and entities and attributes.  Highlighting an entity and clicking the "Add Attribute" button will add an attribute
 to the given entity.  
 
-image:screenshots/design/models-edit-model.png[]
+image:images/screenshots/design/models-edit-model.png[]
 
 ==== Importing Models from a Relational Database
 
@@ -35,5 +35,5 @@ structure itself, or they can be maintained manually.  In order to import a mode
 following screen will be displayed which displays all database resources.  Drilling into a database resource allows the user to multi-select 
 one or more tables in order for those tables to be imported into the model.
 
-image:screenshots/design/models-import-model.png[width=400]
+image:images/screenshots/design/models-import-model.png[width=400]
 

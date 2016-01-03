@@ -2,7 +2,7 @@
 ===== Gate
 [cols="<25%h,<75%"]
 |===========================================
-|Icon|image:icons/metl-puzzle-48X48-color.png[]
+|Icon|image:images/icons/metl-puzzle-48X48-color.png[]
 |Use When|A component(s) needs to wait until another component has completely finished 
 |Samples|
 |Description|The Gate component passes all incoming messages except for messages from the control source component to a downstream component once the gate component

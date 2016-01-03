@@ -2,7 +2,7 @@
 ===== Merger
 [cols="<25%h,<75%"]
 |===========================================
-|Icon|image:icons/metl-merger-48x48-color.png[]
+|Icon|image:images/icons/metl-merger-48x48-color.png[]
 |Use When|Different instances of model based records need to be merged into a single instance that combines the attributes from all instances.
 |Samples|Normalized Table to Denormalized File
 |Description|The Joiner component takes different instances of entities (records) and merges them together based on a a set of join criteria.
@@ -30,7 +30,7 @@ include::../common-properties/shared.ad[]
 Double clicking on the Merger component in the flow will result in the Merger editor being displayed as shown below.  The Merger editor
 displays a row for every entity/attribute in the input model and allows the selection of the columns on which to use as the key for the merge.
 
-image:editors/merger-editor.png[]
+image:images/editors/merger-editor.png[]
 
 ====== Example 1. Sample Merge
 Model with Entity DENORMALIZED_PERSON having the following attributes:

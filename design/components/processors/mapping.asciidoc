@@ -2,7 +2,7 @@
 ===== Mapping
 [cols="<25%h,<75%"]
 |===========================================
-|Icon|image:icons/metl-mapping-48x48-color.png[]
+|Icon|image:images/icons/metl-mapping-48x48-color.png[]
 |Use When|Data needs to be mapped from one set of entities/attributes (model structure) to another set of entities/attributes
 |Samples|Flat File to Relational Database, Normalized Table to Denormalized File, Partition by Gender
 |Description|The mapping component allows you to map messages from one model structure to another.
@@ -32,7 +32,7 @@ include::../common-properties/shared.ad[]
 ====== Component Editor
 Double clicking on the Mapping component in the flow will result in the Mapping editor being displayed as shown below.  
 
-image:editors/mapping-editor.png[]
+image:images/editors/mapping-editor.png[]
 
 The Mapping editor displays the input model on the left hand side of the screen, and the output model on the right hand side of the screen.  Data can
 be mapped from the input model to the output mode by:

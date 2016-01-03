@@ -9,4 +9,4 @@ for the project.
 In order to Import a project configuration, execute the downloaded SQL script in the Explorer tab against the configured
 Metl database.
 
-image:screenshots/design/projects-import-export.png[]
+image:images/screenshots/design/projects-import-export.png[]
