@@ -13,5 +13,5 @@ The following settings are available for Web Resources
 |Security|Either None, Basic Auth or Token
 |User|If Security is set to Basic Auth, the user name to be used to authenticate requests sent to this resource
 |Password|If Security is set to Basic Auth, the password to be used to authenticate requests sent to this resource
-|Token|If Security is set to Token, provided by the web service provider to be used to authenticate requests sent to this resource
+|Token|If Security is set to Token, this is the token provided by the web service provider to be used to authenticate requests sent to this resource
 |===========================================
