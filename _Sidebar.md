@@ -5,4 +5,5 @@
 [1.4  Why metl?](https://github.com/JumpMind/metl/wiki/why_metl)  
 [1.5 License]  (https://github.com/JumpMind/metl/wiki/license)  
 [2. Installation](https://github.com/JumpMind/metl/wiki/installation)  
-[3. The Metl User Interface](https://github.com/JumpMind/metl/wiki/ui)
+[3. The Metl User Interface](https://github.com/JumpMind/metl/wiki/ui)  
+[4. Design](design)
