@@ -23,11 +23,3 @@ in order to better understand how individual components work.
 The content/editor pane is where flows, resources and models are edited.  The screenshot below shows a database resource being edited.
 
 image:images/screenshots/design/content-editor-panel.png[]
-
-include::projects/projects.ad[]
-include::resources/resources.ad[]
-include::models/models.ad[]
-include::flows/flows.ad[]
-include::components/components.ad[]
-
-
