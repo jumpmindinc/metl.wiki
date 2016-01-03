@@ -10,7 +10,7 @@
 [4.1. Projects](projects)  
 [4.1.1. Versions](versions)  
 [4.1.2. Import/Export](import-export)  
-[4.2 Resources](resources) 
+[4.2 Resources](resources)  
 [5.0. Models](models)  
 [6.0. Flows](flows)  
 [6.1. Unit of Work](flows-unit-of-work)  
