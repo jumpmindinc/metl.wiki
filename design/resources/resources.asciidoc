@@ -3,12 +3,12 @@
 
 Resources represent connections to physical endpoints where data is 
 read from or written to.  The following resource types are available in Metl:
-
-* Database - A jdbc connection to a jdbc compliant relational database  
-* FTP - An FTP connection to a file system
-* SFtp - An SFtp connection to a file system
-* Local File System - A connection to a local file system
-* Web Resource  - An HTTP connection to REST or SOAP based services
+  
+* [Database](sql-database) - A jdbc connection to a jdbc compliant relational database  
+* [FTP](ftp) - An FTP connection to a file system
+* [SFTP](sftp) - An SFtp connection to a file system
+* [Local File System](localfilesystem) - A connection to a local file system
+* [Web Resources](webresources)  - An HTTP connection to REST or SOAP based services
 
 Resources are defined on a project by project basis.  In order to create a new resource, Click on the "Resources" folder
 in the Navigation pane, click the "New" menu item, and then select the type of resource to be created.
