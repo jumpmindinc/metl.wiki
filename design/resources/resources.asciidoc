@@ -4,7 +4,7 @@
 Resources represent connections to physical endpoints where data is 
 read from or written to.  The following resource types are available in Metl:
   
-* <<design/resources/sql-database.asciidoc#sql-database,Database>> - A jdbc connection to a jdbc compliant relational database  
+* <<sql-database,Database>> - A jdbc connection to a jdbc compliant relational database  
 * <<ftp,FTP>> - An FTP connection to a file system
 * <<sftp,SFTP>> - An SFTP connection to a file system
 * <<localfilesystem,Local File System>> - A connection to a local file system
