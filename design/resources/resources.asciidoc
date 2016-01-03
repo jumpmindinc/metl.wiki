@@ -27,8 +27,3 @@ migrations from environment to environment.
 To edit the settings of a resource, double click the resource in the navigation pane, and the settings details will be displayed
 in the content pane.
 
-include::sql-database.ad[]
-include::ftp.ad[]
-include::localfilesystem.ad[]
-include::sftp.ad[]
-include::webresources.ad[]
