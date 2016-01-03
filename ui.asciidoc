@@ -28,11 +28,11 @@ image:images/screenshots/navigation-menu.png[]
 The Metl UI is split into five 
 major areas:
 
- * <<design>> - Design and Develop Integrations
- * <<deploy>> - Deploy integrations to a Metl run time agent
- * <<manage>> - Manage integrations that have been run on a given agent including looking at past executions, etc.
- * <<explore>> - A SQL database explorer and query tool that can be used with all relational database resources
- * <<admin>> - Administrative management of Metl including defining system users, managing logging levels, etc.
+ * link:design[design] - Design and Develop Integrations
+ * link:deploy[deploy] - Deploy integrations to a Metl run time agent
+ * link:manage[manage] - Manage integrations that have been run on a given agent including looking at past executions, etc.
+ * link:explore[explore] - A SQL database explorer and query tool that can be used with all relational database resources
+ * link:admin[admin] - Administrative management of Metl including defining system users, managing logging levels, etc.
  
  In addition to these five major navigation points, the navigation menu also allows for
  
