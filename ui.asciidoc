@@ -34,7 +34,7 @@ major areas:
  * link:explore[explore] - A SQL database explorer and query tool that can be used with all relational database resources
  * link:admin[admin] - Administrative management of Metl including defining system users, managing logging levels, etc.
  
- In addition to these five major navigation points, the navigation menu also allows for
+ In addition to these five major navigation points, the navigation menu also allows for:
  
  * Help - Access this help documentation
  * Logout - Log the current user out of the Metl UI
