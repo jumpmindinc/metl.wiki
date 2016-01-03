@@ -20,7 +20,11 @@ the design-time agent.  This agent is like any other Metl agent except that it i
 Similar to the design screen, the deploy screen is split into different panels.  The navigation panel show below,
 allows viewing of the Metl agents that are configured and running for the current instance of the Metl application.
 
+<<<<<<< HEAD
 image:images/https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/navigation-panel.png[width=270]
+=======
+image:images/screenshots/deploy/navigation-panel.png[width=270]
+>>>>>>> branch 'master' of https://github.com/JumpMind/metl.wiki.git
 
 Agents are organized within folders.  To create a new folder, click "New" - "Folder", and type the new name of the folder.
 
