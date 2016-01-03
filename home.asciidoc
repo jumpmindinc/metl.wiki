@@ -15,6 +15,3 @@ procedure invocation via Web Services. This guide is intended for users, develop
 want to install the software, configure integrations, and manage its operation.  Thank you to all the members of 
 the open source community whose feedback and contributions helped us build better software and documentation. 
 This version of the guide was generated on {docdate}.
-
-:numbered:
-
