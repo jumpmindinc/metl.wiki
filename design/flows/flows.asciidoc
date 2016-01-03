@@ -4,7 +4,7 @@
 Each integration is written as a flow.  A flow defines the input to be read, the processing rules to be applied, and the output to be written.  
 Flows are a graphical set of instructions for how data is integrated (flows) from a source system to a target system.  
 
-Flows consist of a set of <<components>> (readers, processors or writers) connected together with component links.  Data flows between 
+Flows consist of a set of link:components[components] (readers, processors or writers) connected together with component links.  Data flows between 
 components over the component links in a series of messages that are generated and consumed by each component.  There are four different
 type of messages.
 
@@ -62,4 +62,3 @@ sample flow, and then sends an output message to the Person Table Reader compone
 person records from the database.  The output of the RDMBS reader is messages that contain rows which are sent to the Formatters,
 and so forth down the chain until all components are complete, and then the flow ends.  
 
-include::flows-unit-of-work.ad[]
