@@ -16,3 +16,26 @@ From the Project Maintenance dialog, the following actions can be completed:
 * *New Version* - Create a new version of an existing project
 * *Edit* - Edit the name or description of a project
 * *Remove* - Delete a project
+
+==== Versions
+
+Projects can be versioned.  Clicking the New Version button in the Project Maintenance dialog will create a new version of the
+selected project.  Typically, a new version of the project is created anytime a change is deployed to a production environment
+and you want the ability to track the versions that have been deployed on different dates.  Expanding the project in the Project
+Maintenance dialog will display the versions of a project as shown below.  Any version of a project can be opened in the navigation
+panel by selecting the version and clicking "Open".  If the high level project row is opened, the latest version of the project 
+will be opened.
+
+image:images/screenshots/design/projects-versions.png[]
+
+==== Import/Export
+
+Project configuration can be exported and imported, and the exported file can be version controlled with your tool
+of choice.  To export a project configuration, click on the project in the navigation pane and then
+click "Project" = "Export".  An SQL script file will be generated and downloaded that contains all of the configuration 
+for the project.  
+
+In order to Import a project configuration, execute the downloaded SQL script in the Explorer tab against the configured
+Metl database.
+
+image:images/screenshots/design/projects-import-export.png[]
