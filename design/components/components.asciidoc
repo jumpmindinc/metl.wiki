@@ -7,7 +7,7 @@ The following table shows a list of available components.
 |===========================================
 |Icon|Name|Use When
 3+|Readers
-|image:images/icons/metl-file-poller-48x48-color.png[]|<<file-poller>>|A file based resource needs to be checked for the existence of a file or set of files
+|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-assert-48x48-color.png|link:file-poller[File Poller]|A file based resource needs to be checked for the existence of a file or set of files
 |image:images/icons/metl-text-file-48X48-color.png[]|<<text-file-reader>>|Data needs read from a text file
 |image:images/icons/metl-xml-formatter-48X48-color.png[]|<<xml-reader>>|An XML file needs to be read and element content of that file sent as individual messages
 |image:images/icons/metl-zip-48X48-color.png[]|<<unzip>>|A compressed zip file needs to be extracted in order to process its content
