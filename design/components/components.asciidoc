@@ -7,12 +7,12 @@ The following table shows a list of available components.
 |===========================================
 |Icon|Name|Use When
 3+|Readers
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-assert-48x48-color.png[]|link:file-poller[File Poller]|A file based resource needs to be checked for the existence of a file or set of files
-|image:images/icons/metl-text-file-48X48-color.png[]|<<text-file-reader>>|Data needs read from a text file
-|image:images/icons/metl-xml-formatter-48X48-color.png[]|<<xml-reader>>|An XML file needs to be read and element content of that file sent as individual messages
-|image:images/icons/metl-zip-48X48-color.png[]|<<unzip>>|A compressed zip file needs to be extracted in order to process its content
-|image:images/icons/metl-reader-48x48-color.png[]|<<rdbms-reader>>|Data needs read from a relational database
-|image:images/icons/metl-text-constant-48X48-color.png[]|<<text-constant>>|A text constant is needed in message content in the flow
+|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-file-poller-48x48-color.png[]|link:file-poller[File Poller]|A file based resource needs to be checked for the existence of a file or set of files
+|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-text-file-48X48-color.png[]|<<text-file-reader>>|Data needs read from a text file
+|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-xml-formatter-out-48X48-color.png[]|<<xml-reader>>|An XML file needs to be read and element content of that file sent as individual messages
+|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-unzip-48X48-color.png[]|<<unzip>>|A compressed zip file needs to be extracted in order to process its content
+|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-reader-48x48-color.png[]|<<rdbms-reader>>|Data needs read from a relational database
+|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-text-constant-48X48-color.png[]|<<text-constant>>|A text constant is needed in message content in the flow
 3+|Processors
 |image:images/icons/metl-flow-48x48-color.png[]|<<call-flow>>|A flow needs to be called from another flow
 |image:images/icons/metl-content-router-48x48-color.png[]|<<content-router>>|Content within a message needs to be routed to different downstream components in the existing flow
