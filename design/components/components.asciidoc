@@ -51,11 +51,3 @@ The following table shows a list of available components.
 |image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-delay-48x48-color.png[]|link:last-unit-of-work[Last Unit of Work]|Flow needs to be held at this point until all inputs complete before continuing
 |===========================================
 
-include::readers/readers.ad[]
-
-include::processors/processors.ad[]
-
-include::writers/writers.ad[]
-
-include::controls/controls.ad[]
-
