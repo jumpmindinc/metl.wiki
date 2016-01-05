@@ -7,6 +7,43 @@ heavy infrastructure or high costs.  It can be deployed in the cloud or in an in
 allow developers to extend it to fit their needs by writing their own components that can be included and leveraged 
 by the existing Metl infrastructure.
 
+=== Overview
+
+Metl is a web application. 
+It can be deployed as a web application archive (war) file under an existing Servlet container (Tomcat, JBoss, 
+Websphere, etc.) or can be deployed stand-alone as a war file deployed under a bundled Jetty Servlet container.  
+See link:installation[installation] section for details.
+
+Once installed, the web application (agent) is accessed via a web browser and is used to 
+link:design[design], link:deploy[deploy] and link:manage[manage] integrations.
+
+Integrations can be grouped or packaged into one or more projects.  Projects are a means to logically group integrations
+together in some logical way.  As an example, a project might contain all of the integrations in or out of a specific system. 
+See link:projects[projects] for additional details.   
+
+Each project has a set of Resources, Models and Flows.  Resources represent connections to physical endpoints where data is 
+read from or written to.  The following resource types are available in Metl:
+
+* Database - A jdbc connection to a jdbc compliant relational database  
+* FTP - An FTP connection to a file system
+* SFtp - An SFtp connection to a file system
+* Local File System - A connection to a local file system
+* Web Resource  - An HTTP connection to REST or SOAP based services
+
+See link:resources[resources] for additional details.
+
+Models - Data integrated with Metl can be structured or unstructured data.  When dealing with Structured data, the structured
+data can be defined by modeling the data.  Metl Models allow you to describe that structured data.  Models can either be relational
+or hierarchical in nature.  See link:models[models] for additional details.
+
+Flows are the integrations themselves.  That is, flows allow the definition of data be retrieved from source systems, transformed, and 
+written to target systems.  Flows are graphical in nature and allow the developer to configure data movement.  See 
+link:flows[flows] for additional details.
+
+Components - Flows are constructed of components connected by links that describe the path of data through the flow.  The are various 
+components available, and custom components can be built and integrated in to the existing Metl infrastructure.  
+
+
 === System Requirements
 
 Metl is written in Java and requires a Java Runtime Environment (JRE) Standard Edition (SE) or Java Development 
