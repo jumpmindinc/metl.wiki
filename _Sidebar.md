@@ -15,5 +15,5 @@
 [Components](components)  
 [Deploy](Deploy)  
 [Manage](Manage)  
-
+[Admin](Admin)  
 
