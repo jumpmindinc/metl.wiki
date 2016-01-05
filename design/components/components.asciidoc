@@ -47,7 +47,7 @@ The following table shows a list of available components.
 |image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-text-writer-48x48-color.png[]|link:text-file-writer[Text File Writer]|Data needs written to a text based file
 |image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-zip-48x48-color.png[]|link:zip[Zip]|Data needs to be put in a compressed file 
 3+|Controls
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-puzzle-48x48-color.png[]|link:gate[Gate]|Flow needs controlled by one input before remaining process continues
+|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-gate-48x48-color.png[]|link:gate[Gate]|Flow needs controlled by one input before remaining process continues
 |image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-delay-48x48-color.png[]|link:last-unit-of-work[Last Unit of Work]|Flow needs to be held at this point until all inputs complete before continuing
 |===========================================
 
