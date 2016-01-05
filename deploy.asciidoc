@@ -20,21 +20,21 @@ the design-time agent.  This agent is like any other Metl agent except that it i
 Similar to the design screen, the deploy screen is split into different panels.  The navigation panel show below,
 allows viewing of the Metl agents that are configured and running for the current instance of the Metl application.
 
-image:images/https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/navigation-panel.png[width=270]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/navigation-panel.png[width=270]
 
 Agents are organized within folders.  To create a new folder, click "New" - "Folder", and type the new name of the folder.
 
-image:images/https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/new-folder.png[width=270]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/new-folder.png[width=270]
 
 Similarly, to create a new Metl Agnet, click on the folder under which you would like the agent organized, click "New" - "Agent",
 and type the name of the new agent.
 
-image:images/https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/new-folder.png[width=270]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/new-folder.png[width=270]
 
 Double clicking on an agent in the navigation panel, or selecting an agent and clicking "Edit" - "Open" will open the agent 
 details in the content editor panel as shown below.
 
-image:images/https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/agent-details.png[]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/agent-details.png[]
 
 The Start Mode for each agent can be "AUTO" or "MANUAL".  When in "AUTO" mode, all agents defined in this instance of the Metl application
 will be started automatically when the Metl software is run.  The Hostname lists the computer's hostname on which the agent is being run.
@@ -43,12 +43,12 @@ Agent specific parameters can be set on the Agent screen.  Clicking the "Paramet
 can be maintained.  These parameters are available to flow components and can be used when things (in addition to resources) need to be 
 specified on an environment by enironment basis.
 
-image:images/https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/agent-parameters.png[width=570]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/agent-parameters.png[width=570]
 
 The main list on the content editor panel of the deploy screen displays the flows and resources that have been deployed
 to a given agent.
 
-image:images/https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/agent-deploys.png[]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/agent-deploys.png[]
 
 [options="header" cols="<25%,<75%"]
 |===========================================
@@ -72,7 +72,7 @@ run on a scheduled cron basis that can be maintained by double clicking the flow
 
 To deploy a flow to an agent, click on the "Add Deployment" button and the Add deployment screen will be displayed as show below:
 
-image:images/https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/agent-deploy-flow.png[width=520]
+image:https://github.com/JumpMind/metl/blob/master/metl-ui/src/asciidoc/images/screenshots/deploy/agent-deploy-flow.png[width=520]
 
 All projects and flows will be displayed.  Selecting a flow, and clicking the "select" button will deploy the flow to the Metl agent.
 When a flow is first deployed to an agent, its status will be "Disabled."  To enable the flow for the agent, select the flow, and 
