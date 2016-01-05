@@ -1,7 +1,4 @@
 [Introduction](introduction)  
-[System Requirements](system_requirements)  
-[Overview](overview)  
-[Architecture](architecture)  
 [Why metl?](why_metl)  
 [License]  (license)  
 [Installation](installation)  
