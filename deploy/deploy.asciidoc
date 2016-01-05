@@ -110,5 +110,5 @@ that provides the status of the flow run.
 One way to initiate the REST API is to create a .bat file using cURL as shown in the example below.
 
 ----
-Example from Austin
+curl -H "Accept: application/xml" http\://[SERVER]\:8080/metl/api/agents/[AGENT]/deployments/[FLOW_NAME]/invoke?paramName=paramValue | grep '<status>DONE</status>'
 ----
