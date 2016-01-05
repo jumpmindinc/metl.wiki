@@ -1,3 +1,4 @@
+[options="compact"]
 . link:introduction[Introduction]
 . link:installation[Installation]
 . link:ui[User Interface]
