@@ -7,47 +7,47 @@ The following table shows a list of available components.
 |===========================================
 |Icon|Name|Use When
 3+|Readers
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-file-poller-48x48-color.png[]|link:file-poller[File Poller]|A file based resource needs to be checked for the existence of a file or set of files
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-text-file-48x48-color.png[]|link:text-file-reader[Text File Reader]|Data needs read from a text file
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-xml-formatter-out-48x48-color.png[]|link:xml-reader[XML Reader]|An XML file needs to be read and element content of that file sent as individual messages
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-unzip-48x48-color.png[]|link:unzip[Unzip]|A compressed zip file needs to be extracted in order to process its content
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-reader-48x48-color.png[]|link:rdbms-reader[RDBMS Reader]|Data needs read from a relational database
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-text-constant-48x48-color.png[]|link:text-constant[Text Constant]|A text constant is needed in message content in the flow
+|image:images/icons/metl-file-poller-48x48-color.png[]|link:file-poller[File Poller]|A file based resource needs to be checked for the existence of a file or set of files
+|image:images/icons/metl-text-file-48x48-color.png[]|link:text-file-reader[Text File Reader]|Data needs read from a text file
+|image:images/icons/metl-xml-formatter-out-48x48-color.png[]|link:xml-reader[XML Reader]|An XML file needs to be read and element content of that file sent as individual messages
+|image:images/icons/metl-unzip-48x48-color.png[]|link:unzip[Unzip]|A compressed zip file needs to be extracted in order to process its content
+|image:images/icons/metl-reader-48x48-color.png[]|link:rdbms-reader[RDBMS Reader]|Data needs read from a relational database
+|image:images/icons/metl-text-constant-48x48-color.png[]|link:text-constant[Text Constant]|A text constant is needed in message content in the flow
 3+|Processors
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-flow-48x48-color.png[]|link:call-flow[Call Flow]|A flow needs to be called from another flow
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-content-router-48x48-color.png[]|link:content-router[Content Router]|Content within a message needs to be routed to different downstream components in the existing flow
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-diff-48x48-color.png[]|link:data-diff[Data Diff]|A set of model based data needs compared to another set of model based data in order to generate insert/update/delete instructions for a writer component
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-deduper-48x48-color.png[]|link:deduper[DeDupe]|Input model based records must be deduplicated before being sent to downstream components
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-delay-48x48-color.png[]|link:delay[Delay]|A delay is needed when sending data between components
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-execute-48x48-color.png[]|link:execute[Execute]|There is a need to execute an operating system command as part of a flow
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-file-util-48x48-color.png[]|link:file-util[File Util]|Files need to be renamed, copied, moved or deleted
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-delimitedformatter-48x48-color.png[]|link:format-delimited[Format Delimited]|Model based data needs to be formatted into delimited text
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-fixed-length-48x48-color.png[]|link:format-fixed[Format Fixed]|Model based data needs to be formatted into fixed length text
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-xml-formatter-48x48-color.png[]|link:format-xml[Format XML]|Model based data needs to be formatted into xml text
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-merger-48x48-color.png[]|link:merger[Merger]|Different instances of model based records need to be merged into a single instance that combines the attributes from all instances.
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-lookup-48x48-color.png[]|link:lookup[Lookup]|Reference data exists that needs to be looked up / retrieved by a specified key, and another attribute of the the resulting reference data passed to downstream components.
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-mapping-48x48-color.png[]|link:mapping[Mapping]|Data needs to be mapped from one set of entities/attributes (model structure) to another set of entities/attributes
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-message-logger-48x48-color.png[]|link:message-logger[Message Logger]|Messages need to be logged to the Metl console and log file
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-multiplier-48x48-color.png[]|link:multiplier[Multiplier]|Inbound messages need to be multiplied (duplicated n number of times) and the sent to downstream components.
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-puzzle-48x48-color.png[]|link:no-op[No Op]|A message needs to be passed through to another component without any action being taken on the message
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-delimitedformatter-48x48-color.png[]|link:parse-delimited[Parse Delimited]|An inbound text message in some delimited text format needs to be parsed into a model based message structure
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-fixed-length-48x48-color.png[]|link:parse-fixed[Parse Fixed]|An inbound text message in a fixed length text format needs to be parsed into a model based message structure
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-xml-formatter-48x48-color.png[]|link:parse-xml[Parse XML]|An inbound text message in xml text format needs to be parsed into a model based message structure
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-script-48x48-color.png[]|link:script[Script]|A custom action should be performed that can be written using Groovy
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-sequencing-48x48-color.png[]|link:sequence[Sequence]|A sequence number needs to be created for a given attribute in a model based record, and the starting value of the sequence can be derived by an sql statement.
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-sorter-48x48-color.png[]|link:sorter[Sorter]|Data within a model based message needs to be sorted by one of the attributes within the model
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-regex-replace-48x48-color.png[]|link:text-replace[Text Replace]|A piece of text in a text based message needs replaced with alternate text
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-transform-48x48-color.png[]|link:transformer[Transformer]|An attribute in a model based message needs transformed in one way or another (trim, substring, constants, etc.)
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-union-48x48-color.png[]|link:union[Union]|Inbound messages need to be combined into a single message and then sent to downstream components. 
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-web-48x48-color.png[]|link:web[Web]|A web service (either REST or WSDL) needs to be called to perform an action such as retrieving or writing data
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-xslt-48x48-color.png[]|link:xslt-processor[XSLT Processor]|XSLT needs applied to a set of input data in order to transform it into a given output format
+|image:images/icons/metl-flow-48x48-color.png[]|link:call-flow[Call Flow]|A flow needs to be called from another flow
+|image:images/icons/metl-content-router-48x48-color.png[]|link:content-router[Content Router]|Content within a message needs to be routed to different downstream components in the existing flow
+|image:images/icons/metl-diff-48x48-color.png[]|link:data-diff[Data Diff]|A set of model based data needs compared to another set of model based data in order to generate insert/update/delete instructions for a writer component
+|image:images/icons/metl-deduper-48x48-color.png[]|link:deduper[DeDupe]|Input model based records must be deduplicated before being sent to downstream components
+|image:images/icons/metl-delay-48x48-color.png[]|link:delay[Delay]|A delay is needed when sending data between components
+|image:images/icons/metl-execute-48x48-color.png[]|link:execute[Execute]|There is a need to execute an operating system command as part of a flow
+|image:images/icons/metl-file-util-48x48-color.png[]|link:file-util[File Util]|Files need to be renamed, copied, moved or deleted
+|image:images/icons/metl-delimitedformatter-48x48-color.png[]|link:format-delimited[Format Delimited]|Model based data needs to be formatted into delimited text
+|image:images/icons/metl-fixed-length-48x48-color.png[]|link:format-fixed[Format Fixed]|Model based data needs to be formatted into fixed length text
+|image:images/icons/metl-xml-formatter-48x48-color.png[]|link:format-xml[Format XML]|Model based data needs to be formatted into xml text
+|image:images/icons/metl-merger-48x48-color.png[]|link:merger[Merger]|Different instances of model based records need to be merged into a single instance that combines the attributes from all instances.
+|image:images/icons/metl-lookup-48x48-color.png[]|link:lookup[Lookup]|Reference data exists that needs to be looked up / retrieved by a specified key, and another attribute of the the resulting reference data passed to downstream components.
+|image:images/icons/metl-mapping-48x48-color.png[]|link:mapping[Mapping]|Data needs to be mapped from one set of entities/attributes (model structure) to another set of entities/attributes
+|image:images/icons/metl-message-logger-48x48-color.png[]|link:message-logger[Message Logger]|Messages need to be logged to the Metl console and log file
+|image:images/icons/metl-multiplier-48x48-color.png[]|link:multiplier[Multiplier]|Inbound messages need to be multiplied (duplicated n number of times) and the sent to downstream components.
+|image:images/icons/metl-puzzle-48x48-color.png[]|link:no-op[No Op]|A message needs to be passed through to another component without any action being taken on the message
+|image:images/icons/metl-delimitedformatter-48x48-color.png[]|link:parse-delimited[Parse Delimited]|An inbound text message in some delimited text format needs to be parsed into a model based message structure
+|image:images/icons/metl-fixed-length-48x48-color.png[]|link:parse-fixed[Parse Fixed]|An inbound text message in a fixed length text format needs to be parsed into a model based message structure
+|image:images/icons/metl-xml-formatter-48x48-color.png[]|link:parse-xml[Parse XML]|An inbound text message in xml text format needs to be parsed into a model based message structure
+|image:images/icons/metl-script-48x48-color.png[]|link:script[Script]|A custom action should be performed that can be written using Groovy
+|image:images/icons/metl-sequencing-48x48-color.png[]|link:sequence[Sequence]|A sequence number needs to be created for a given attribute in a model based record, and the starting value of the sequence can be derived by an sql statement.
+|image:images/icons/metl-sorter-48x48-color.png[]|link:sorter[Sorter]|Data within a model based message needs to be sorted by one of the attributes within the model
+|image:images/icons/metl-regex-replace-48x48-color.png[]|link:text-replace[Text Replace]|A piece of text in a text based message needs replaced with alternate text
+|image:images/icons/metl-transform-48x48-color.png[]|link:transformer[Transformer]|An attribute in a model based message needs transformed in one way or another (trim, substring, constants, etc.)
+|image:images/icons/metl-union-48x48-color.png[]|link:union[Union]|Inbound messages need to be combined into a single message and then sent to downstream components. 
+|image:images/icons/metl-web-48x48-color.png[]|link:web[Web]|A web service (either REST or WSDL) needs to be called to perform an action such as retrieving or writing data
+|image:images/icons/metl-xslt-48x48-color.png[]|link:xslt-processor[XSLT Processor]|XSLT needs applied to a set of input data in order to transform it into a given output format
 3+|Writers
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-writer-48x48-color.png[]|link:rdbms-writer[RDBMS Writer]|Data needs written to a relational database
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-sql-execute-48x48-color.png[]|link:sql-executor[SQL Executor]|Data needs written to or deleted from a database using a specific sql statement
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-text-writer-48x48-color.png[]|link:text-file-writer[Text File Writer]|Data needs written to a text based file
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-zip-48x48-color.png[]|link:zip[Zip]|Data needs to be put in a compressed file 
+|image:images/icons/metl-writer-48x48-color.png[]|link:rdbms-writer[RDBMS Writer]|Data needs written to a relational database
+|image:images/icons/metl-sql-execute-48x48-color.png[]|link:sql-executor[SQL Executor]|Data needs written to or deleted from a database using a specific sql statement
+|image:images/icons/metl-text-writer-48x48-color.png[]|link:text-file-writer[Text File Writer]|Data needs written to a text based file
+|image:images/icons/metl-zip-48x48-color.png[]|link:zip[Zip]|Data needs to be put in a compressed file 
 3+|Controls
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-gate-48x48-color.png[]|link:gate[Gate]|Flow needs controlled by one input before remaining process continues
-|image:https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/org/jumpmind/metl/core/runtime/component/metl-delay-48x48-color.png[]|link:last-unit-of-work[Last Unit of Work]|Flow needs to be held at this point until all inputs complete before continuing
+|image:images/icons/metl-gate-48x48-color.png[]|link:gate[Gate]|Flow needs controlled by one input before remaining process continues
+|image:images/icons/metl-delay-48x48-color.png[]|link:last-unit-of-work[Last Unit of Work]|Flow needs to be held at this point until all inputs complete before continuing
 |===========================================
 
