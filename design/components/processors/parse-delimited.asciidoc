@@ -18,9 +18,8 @@
 include::../common-properties/output-model.ad[]
 include::../common-properties/unit-of-work.ad[]
 include::../common-properties/enabled.ad[]
-|Delimiter|The character that represents the delimiter in the inbound text message
-|Quote |The string or character that is used to quote string text in the inbound text message.  Delimiters can be specified with a simple character like a , or | or ^, or they can be specified by a hex string (for special characters)
-like \u00fd
+|Delimiter|The character that represents the delimiter in the inbound text message.  Delimiters can be specified with a simple character like a , or | or ^, or they can be specified by a hex string (for special characters) like \u00fd
+|Quote |The string or character that is used to quote string text in the inbound text message.  
 include::../common-properties/encoding.ad[]
 include::../common-properties/log-input.ad[]
 include::../common-properties/log-output.ad[]
