@@ -21,7 +21,7 @@
 |link:enabled[Enabled]|
 |File Pattern|The File Pattern specifies the pattern(s) of files to look for.  Multiple patterns can be specified in a comma delimited
 list.  Wildcards (*) can be used.  See examples below.
-|link:cancel-on-no-files.ad[Cancel On No Files]
+|link:cancel-on-no-files.ad[Cancel On No Files]|
 |File Sort Order|Indicates the order files will be reported.
 |Files/Msg|The number of file paths that should be published per message.  The default value is 1.
 |Min Files to Poll|Files will not be reported unless at least this number of files are found
