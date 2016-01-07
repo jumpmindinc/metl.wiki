@@ -1,6 +1,7 @@
 
 == The Metl User Interface
 
+[discrete]
 === Accessing the Metl User Interface
 
 Once Metl has been started, it can be accessed via a web browser as follows:
@@ -19,6 +20,7 @@ The following home screen will be displayed:
 
 image:images/screenshots/home.png[]
 
+[discrete]
 === Navigation Menu
 
 The navigation menu shown below is the mechanism for traversing the system.  
