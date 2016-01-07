@@ -1,11 +1,9 @@
 
 === Projects
 
-Integrations can be grouped or packaged into one or more projects.  Projects are a means to logically group integrations
-together in some logical way.  As an example, a project might contain all of the integrations in or out of a specific system. 
-Configuration for a project can be exported and imported, and the exported file can be version controlled with your tool
-of choice.  In order to manage projects, click the "Project" - "Manage" menu item in the Navigation pane and the Project Maintenance
-dialog will be displayed in the content pane as shown below.
+Integrations can be grouped or packaged into one or more projects.  Projects are a means to logically group integrations together in some logical way.  As an example, a project might contain all of the integrations in or out of a specific system. 
+
+Configuration for a project can be exported and imported, and the exported file can be version controlled with your tool of choice.  In order to manage projects, click the "Project" - "Manage" menu item in the Navigation pane and the Project Maintenance dialog will be displayed in the content pane as shown below.
 
 image:images/screenshots/design/projects.png[]
 
