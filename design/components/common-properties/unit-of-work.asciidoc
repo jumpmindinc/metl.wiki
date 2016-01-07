@@ -1,3 +1,0 @@
-==== Unit of Work
-
-The Unit of Work specifies how messages sent from this component will be demarcated with the "end of work" flag.  See link:flows-unit-of-work[Unit Of Work]

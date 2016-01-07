@@ -1,1 +1,4 @@
-|Enabled|Whether the component is enabled for the given flow
+====== Enabled
+
+Whether the component is enabled for the given flow
+

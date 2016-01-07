@@ -1,1 +1,4 @@
-|Shared|Whether this component definition is shared across multiple flows
+====== Shared
+
+Whether this component definition is shared across multiple flows
+
