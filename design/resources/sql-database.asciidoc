@@ -1,4 +1,4 @@
-[id="sql-database",reftext="SQL Database"]
+[[sql-database]]
 ==== Database
 
 The following settings are available for the Database resource
