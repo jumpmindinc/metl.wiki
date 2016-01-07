@@ -27,6 +27,7 @@ data store.
 
 In order to deploy Metl to an existing servlet container, simply copy the metl.war file to the deploy directory of the application server.
 
+[discrete]
 === Specifying the Metl configuration directory
 
 The default configuration directory can be set by specifying the system property org.jumpmind.metl.ui.init.config.dir.
