@@ -18,15 +18,15 @@
 |Name|Description
 |Resource|The File based resource on which the File Poller should operate
 |link:unit-of-work[Unit Of Work]|   
-include::../common-properties/enabled.ad[]
+|link:enabled[Enabled]|
 |File Pattern|The File Pattern specifies the pattern(s) of files to look for.  Multiple patterns can be specified in a comma delimited
 list.  Wildcards (*) can be used.  See examples below.
-include::../common-properties/cancel-on-no-files.ad[]
+|link:cancel-on-no-files.ad[Cancel On No Files]
 |File Sort Order|Indicates the order files will be reported.
 |Files/Msg|The number of file paths that should be published per message.  The default value is 1.
 |Min Files to Poll|Files will not be reported unless at least this number of files are found
 |Max Files to Poll|No more than this number of files will be reported during on execution
-include::../common-properties/action-on-success.ad[]
+|link:action-on-success[Action On Success]|
 include::../common-properties/archive-on-success-path.ad[]
 include::../common-properties/action-on-error.ad[]
 include::../common-properties/archive-on-error-path.ad[]
