@@ -23,25 +23,25 @@ like the Parse Delimited and Parse Fixed components.
 |===========================================
 |Name|Description
 |Resource|The file based resource (either local or remote) on which the file to be read resides.
-include::../common-properties/unit-of-work.ad[]
-include::../common-properties/enabled.ad[]
+|link:unit-of-work[Unit Of Work]|
+|link:enabled[Enabled]|
 |Get File Name From Message|If selected, the path and file name to be read will be determined by the payload of the
 incoming message.  This option is used frequently with the File Poller component.  If this setting is not selected,
 the path and file to be read is based on the File Path property below.
 |File Path|The relative path and file of the file to be read.  The relative path and file are concatenated with the 
 absolute path specified in the File based resource 
-include::../common-properties/rows-per-message.ad[] .  Records in the text file reader are defined by a line of data up
+|link:rows-per-message[Rows Per Message]| .  Records in the text file reader are defined by a line of data up
 to the files row delimiter (i.e. <CR> or <CR><LF>)
 include::../common-properties/action-on-success.ad[]
 include::../common-properties/archive-on-success.ad[]
-include::../common-properties/action-on-error.ad[]
-include::../common-properties/archive-on-error-path.ad[]
+|link:action-on-error[Action On Error]|
+|link:archive-on-error-path[Archive On Error Path]|
 include::../common-properties/encoding.ad[]
 |Header Lines to Skip|The number of header lines in the file that should be skipped and not sent to downstream components
-include::../common-properties/log-input.ad[]
-include::../common-properties/log-output.ad[]
-include::../common-properties/inbound-queue-capacity.ad[]
-include::../common-properties/shared.ad[]
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
 |===========================================
 IMPORTANT: Specifying None on the Action on Error does NOT stop the flow from failing when a file cannot be read.  It simply 
 specifies what should be done with the file when the error condition does occur.

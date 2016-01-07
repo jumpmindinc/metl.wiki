@@ -16,8 +16,8 @@
 |===========================================
 |Name|Description
 |Resource|The source file based resource (either local or remote) on which the source file(s) to be manipulated reside
-include::../common-properties/unit-of-work.ad[]
-include::../common-properties/enabled.ad[]
+|link:unit-of-work[Unit Of Work]|
+|link:enabled[Enabled]|
 |Action|Either Copy, Rename, Move, Delete or Touch.  Copy will copy the file, move will move the file, delete will delete the file, and touch will update the files last updated date/time.
 |Source Path|The path and file name of the source file(s) to be manipulated.  Wildcard character (*) can be used.
 |Target Path|The target path used to write files if the Action is Copy, Move, or Rename.  This path will be appended to the path of specified Resource
@@ -25,9 +25,9 @@ be specified as a path only, and the target file names will be derived from the 
 |Get Input File Name From Message|Whether to get input file name from the payload of inbound messages or from the Source Path parameter.  If selected, source file names come from the payload of inbound messages
 |Target File Name|The name to use for the target file.  If not set, the original name will be used.
 |Append To Name|A text string that will be appended to the end of each target file name (before the extension).
-include::../common-properties/log-input.ad[]
-include::../common-properties/log-output.ad[]
-include::../common-properties/inbound-queue-capacity.ad[]
-include::../common-properties/shared.ad[]
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
 |===========================================
 

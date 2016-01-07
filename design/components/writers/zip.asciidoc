@@ -17,14 +17,14 @@
 |===========================================
 |Name|Description
 |Resource|The file based resource (either local or remote) on which the compressed file will be written.  
-include::../common-properties/unit-of-work.ad[]
-include::../common-properties/enabled.ad[]
+|link:unit-of-work[Unit Of Work]|
+|link:enabled[Enabled]|
 |File Path|The relative path and file of the zip file to be written.  The relative path and file are concatenated with the 
 absolute path specified in the File based resource.
 |Delete Source Files|Whether to delete the source files upon completion of creating the compressed file
 |Encoding|File encoding type, defaults to UTF-8
-include::../common-properties/log-input.ad[]
-include::../common-properties/log-output.ad[]
-include::../common-properties/inbound-queue-capacity.ad[]
-include::../common-properties/shared.ad[]
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
 |===========================================

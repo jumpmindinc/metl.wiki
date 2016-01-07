@@ -16,13 +16,13 @@
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
-include::../common-properties/unit-of-work.ad[]
-include::../common-properties/enabled.ad[]
+|link:unit-of-work[Unit Of Work]|
+|link:enabled[Enabled]|
 |Command|The operating system command to be executed for every inbound message to the component
 |Continue on Error|Whether the flow should continue if the Command fails to execute properly
 |Success Code|The code that should be returned in the text based outbound message if the Command is successful
-include::../common-properties/log-input.ad[]
-include::../common-properties/log-output.ad[]
-include::../common-properties/inbound-queue-capacity.ad[]
-include::../common-properties/shared.ad[]
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
 |===========================================

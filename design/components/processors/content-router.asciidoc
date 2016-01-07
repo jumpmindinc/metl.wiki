@@ -16,15 +16,15 @@
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
-include::../common-properties/input-model.ad[]
-include::../common-properties/unit-of-work.ad[]
-include::../common-properties/enabled.ad[]
-include::../common-properties/rows-per-message.ad[]
+|link:input-model[Input Model]|
+|link:unit-of-work[Unit Of Work]|
+|link:enabled[Enabled]|
+|link:rows-per-message[Rows Per Message]|
 |Only Route First Match|If checked, the content router will only route an inbound content to the first criteria in the criteria list that evaluates to true, not all criteria in the list that evaluate to true.
-include::../common-properties/log-input.ad[]
-include::../common-properties/log-output.ad[]
-include::../common-properties/inbound-queue-capacity.ad[]
-include::../common-properties/shared.ad[]
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
 |===========================================
 
 ====== Routing Criteria

@@ -27,9 +27,9 @@ list.  Wildcards (*) can be used.  See examples below.
 |Min Files to Poll|Files will not be reported unless at least this number of files are found
 |Max Files to Poll|No more than this number of files will be reported during on execution
 |link:action-on-success[Action On Success]|
-include::../common-properties/archive-on-success-path.ad[]
-include::../common-properties/action-on-error.ad[]
-include::../common-properties/archive-on-error-path.ad[]
+|link:archive-on-success-path[Archive On Success Path]|
+|link:action-on-error[Action On Error]|
+|link:archive-on-error-path[Archive On Error Path]|
 |Use Trigger File|Many systems post a single trigger file to designate that other data files are ready to process.  The existence of the trigger
 file indicates the other files are ready to process.  If "Use Trigger File" is true, the File Poller will first check for the existence of a file
 named the same as the Relative Trigger File Path parameter.  If that file exists, the File Poller will then check for files matching the File Pattern
@@ -37,10 +37,10 @@ parameter.  If the trigger file does not exist, the File Poller will send a shut
 is set to false, no file triggering mechanism will be used
 |Relative Trigger File Path|The relative path and file name of a trigger file that will be used to indicate the files that match the File Pattern 
 parameter are ready for processing.
-include::../common-properties/log-input.ad[]
-include::../common-properties/log-output.ad[]
-include::../common-properties/inbound-queue-capacity.ad[]
-include::../common-properties/shared.ad[]
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
 |===========================================
 
 ====== Example 1.  Search for all .csv files

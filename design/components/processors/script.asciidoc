@@ -21,16 +21,16 @@ for use in your script.
 |===========================================
 |Name|Description
 |Resource|A resource that can be accessed and utilized by the script.    
-include::../common-properties/input-model.ad[]
-include::../common-properties/output-model.ad[]
-include::../common-properties/enabled.ad[]
+|link:input-model[Input Model]|
+|link:output-model[Output Model]|
+|link:enabled[Enabled]|
 |Import Statements|Import statements for external dependencies
 |Init Script|The script to be executed upon component initialization
 |Handle Msg Script|The script to be executed upon receipt of an inbound message
 |Ended with Success Script|The script to be executed upon successful completion of the flow
 |Ended with Error Script|The script to be executed upon a failed completion of the flow
-include::../common-properties/log-input.ad[]
-include::../common-properties/log-output.ad[]
-include::../common-properties/inbound-queue-capacity.ad[]
-include::../common-properties/shared.ad[]
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
 |===========================================

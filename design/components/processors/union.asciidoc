@@ -19,14 +19,14 @@ Messages option is selected.  In this case the flow will fail.
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
-include::../common-properties/input-model.ad[]
-include::../common-properties/unit-of-work.ad[]
-include::../common-properties/enabled.ad[]
+|link:input-model[Input Model]|
+|link:unit-of-work[Unit Of Work]|
+|link:enabled[Enabled]|
 |Error on Mismatched Messages|Whether the flow should fail if there are a different number of inbound messages received from different 
 inbound links.  I.E. if there are two messages received from inbound link 1 and four messages received from inbound link 2 the flow will
 fail if selected.
-include::../common-properties/log-input.ad[]
-include::../common-properties/log-output.ad[]
-include::../common-properties/inbound-queue-capacity.ad[]
-include::../common-properties/shared.ad[]
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
 |===========================================

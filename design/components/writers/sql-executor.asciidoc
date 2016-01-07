@@ -20,15 +20,15 @@ one time per message received, Per Entity - for every entity record in an input 
 |===========================================
 |Name|Description
 |Resource|The SQL Database Resource on which the SQL query should be run to write the data.  
-include::../common-properties/input-model.ad[]
-include::../common-properties/unit-of-work.ad[]
-include::../common-properties/enabled.ad[]
+|link:input-model[Input Model]|
+|link:unit-of-work[Unit Of Work]|
+|link:enabled[Enabled]|
 |Run When|Timing of when to run the defined sql.  Whether the sql executes after each message received, once per entity record in a message or on flow
 completion. 
 |Sql|Sql statement(s) to run.  Could be an insert, update or delete statement.  Multiple statements can be executed by including a semi-colon (;) between 
 sql statements.
-include::../common-properties/log-input.ad[]
-include::../common-properties/log-output.ad[]
-include::../common-properties/inbound-queue-capacity.ad[]
-include::../common-properties/shared.ad[]
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
 |===========================================

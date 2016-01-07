@@ -23,16 +23,16 @@ it into an xml formatted text message.
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Resource|A web (http url) resource where the service resides and can be called 
-include::../common-properties/unit-of-work.ad[]
-include::../common-properties/enabled.ad[]
+|link:unit-of-work[Unit Of Work]|
+|link:enabled[Enabled]|
 |Append to URL|Text that will be appended to to the Connection url forming the base url for the web service call
 |Body From|Either 'Message' or 'Provided'.  If Message the body of the web service request message will come from 
 the inbound message.  If 'Provided" the body of the web service request message will come from the Body Text parameter
 |Body Text|If the Body From parameter is 'Provided', this parameter is used to specify the body of the text message for the 
 web service request
 |Parameter replacement|
-include::../common-properties/log-input.ad[]
-include::../common-properties/log-output.ad[]
-include::../common-properties/inbound-queue-capacity.ad[]
-include::../common-properties/shared.ad[]
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
 |===========================================

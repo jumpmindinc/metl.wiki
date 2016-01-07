@@ -23,9 +23,9 @@ or a combination of an update and insert in either order depending on selections
 |===========================================
 |Name|Description
 |Resource|The SQL Database Resource on which the SQL query should be run to write the data.  
-include::../common-properties/input-model.ad[]
-include::../common-properties/unit-of-work.ad[]
-include::../common-properties/enabled.ad[]
+|link:input-model[Input Model]|
+|link:unit-of-work[Unit Of Work]|
+|link:enabled[Enabled]|
 |Catalog|The catalog where the target table resides 
 |Schema|The schema where the target table resides
 |Replace rows if they exist|Whether to execute an update sql if a unique key exception occurs on the default insert sql attempt
@@ -36,10 +36,10 @@ include::../common-properties/enabled.ad[]
 |Continue on Error|Whether to continue processing records on a failure and count the error record in the ignore count
 |Batch Mode|Whether to execute the insert and/or update as a transaction allowing rollback capability upon failure (assuming the RDBMS is not an auto 
 commit system) 
-include::../common-properties/log-input.ad[]
-include::../common-properties/log-output.ad[]
-include::../common-properties/inbound-queue-capacity.ad[]
-include::../common-properties/shared.ad[]
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
 |===========================================
 IMPORTANT: Specifying both a Catalog and Schema, the flow will only use the Catalog value and ignore the Schema
 Specifying 'Fallback to insert...' has no affect unless 'Update rows first...' is also selected
