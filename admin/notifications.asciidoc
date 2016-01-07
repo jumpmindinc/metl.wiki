@@ -32,6 +32,7 @@ with an error condition.
 |Enabled|Whether this notification is enabled or not.  If not enabled, the notification will not be sent
 |===========================================
 
+[discrete]
 ==== Notification variables that can be used in Subject or Message
 
 There are several variables that can be used in the notification subject and message.  These are specifically helpful when the
