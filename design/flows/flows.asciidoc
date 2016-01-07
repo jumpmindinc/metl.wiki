@@ -19,21 +19,16 @@ A typical component (the rdbms-reader) component is shown below.
 
 image:images/screenshots/design/flows-component.png[width=150]
 
-Each component has an input port and an output port (blue circles in the image above).  The input and output ports are used to connect the 
-component to other components with component links.  Each port has a designation that dictates the type of message that can be sent into
-the component and the type of message that the component generates.  The designations are:
+Each component has an input port and an output port (blue circles in the image above).  The input and output ports are used to connect the component to other components with component links.  Each port has a designation that dictates the type of message that can be sent into the component and the type of message that the component generates.  The designations are:
 
 * *E* - A model based message
 * *T* - A text based message
 * *B* - A binary based message
 * *** - Any message type 
 
-Each component completes some action when an input message is received and sends one or more resultant messages when it is complete.  The 
-RDBMS-Reader as an example takes any input message type and produces model based message types.  When an input message is received, the
-RDBMS-Reader executes a configured sql script and returns the resultant rows from execution of the script out as model based messages. 
+Each component completes some action when an input message is received and sends one or more resultant messages when it is complete.  The RDBMS-Reader as an example takes any input message type and produces model based message types.  When an input message is received, the RDBMS-Reader executes a configured sql script and returns the resultant rows from execution of the script out as model based messages. 
 
-The following shows a simple flow that reads a table from a database and writes it to three different flat files, a delimited 
-file, a fixed length file and an xml file.
+The following shows a simple flow that reads a table from a database and writes it to three different flat files, a delimited file, a fixed length file and an xml file.
 
 image:images/screenshots/design/sample-flow.png[width=650]
 
@@ -52,12 +47,9 @@ In the flow above, each component completes a specific task as follows:
 |XML File Writer|Text File Writer|Writes the delimited formatted data to a text file
 |===========================================
 
-When a flow executes, all components in the flow are initialized in parallel and begin waiting for messages to process.  Any 
-component with NO inbound component links receives a Control Message from the Metl framework telling it to perform its action.
-The outbound messages from those components started by the Metl framework are fed to downstream components, and the flow runs
-until completion. In the example above, when the flow is run, all components are initialized and wait for inbound messages.
-The Setup Person Database component receives a startup message, executes its sql script to create the initial database used in the
-sample flow, and then sends an output message to the Person Table Reader component which runs its sql statement to select the 
-person records from the database.  The output of the RDMBS reader is messages that contain rows which are sent to the Formatters,
-and so forth down the chain until all components are complete, and then the flow ends.  
+When a flow executes, all components in the flow are initialized in parallel and begin waiting for messages to process.  Any component with NO inbound component links receives a Control Message from the Metl framework telling it to perform its action.
+
+The outbound messages from those components started by the Metl framework are fed to downstream components, and the flow runs until completion. In the example above, when the flow is run, all components are initialized and wait for inbound messages.
+
+The Setup Person Database component receives a startup message, executes its sql script to create the initial database used in the sample flow, and then sends an output message to the Person Table Reader component which runs its sql statement to select the person records from the database.  The output of the RDMBS reader is messages that contain rows which are sent to the Formatters, and so forth down the chain until all components are complete, and then the flow ends.  
 
