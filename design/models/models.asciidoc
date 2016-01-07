@@ -27,6 +27,7 @@ to the given entity.
 
 image:images/screenshots/design/models-edit-model.png[]
 
+[discrete]
 ==== Importing Models from a Relational Database
 
 Similarly when dealing with data in a relational database, there is an inherent model defined in the relational database itself.  I.E. 

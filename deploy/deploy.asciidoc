@@ -68,6 +68,7 @@ run on a scheduled cron basis that can be maintained by double clicking the flow
 |Start Expression|If Start Type is set to "SCHEDULED_CRON", this is the cron expression that will determine the run time of the job
 |===========================================
 
+[discrete]
 === Deploying a flow
 
 To deploy a flow to an agent, click on the "Add Deployment" button and the Add deployment screen will be displayed as show below:
@@ -78,6 +79,7 @@ All projects and flows will be displayed.  Selecting a flow, and clicking the "s
 When a flow is first deployed to an agent, its status will be "Disabled."  To enable the flow for the agent, select the flow, and 
 click the "Enable" button.  The flow status will be changed to "REQUEST_DEPLOY" and once deployed will be changed to "DEPLOYED."
 
+[discrete]
 === Running a flow
 
 Once a flow has been deployed to an agent and enabled, the flow can be run from the deploy screen.  Select the flow to be run, and 
@@ -101,6 +103,7 @@ Selecting the component in the top pane will result in run information for that 
 for the component can be filtered by typing a filter expression in the Filter box. 
 
 [id="enterprise-scheduler",reftext="Running a flow from an enterprise scheduler"]
+[discrete]
 === Running a flow from an enterprise scheduler
 
 Metl has a REST API that can be used to call a deployed flow from an external enterprise scheduler.  Information about the Rest
