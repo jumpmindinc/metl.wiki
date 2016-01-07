@@ -17,8 +17,8 @@
 |===========================================
 |Name|Description
 |Resource|The File based resource on which the File Poller should operate
-|link:unit-of-work[Unit Of Work]|   
 |link:enabled[Enabled]|
+|link:run-when[Run When]|
 |File Pattern|The File Pattern specifies the pattern(s) of files to look for.  Multiple patterns can be specified in a comma delimited
 list.  Wildcards (*) can be used.  See examples below.
 |link:cancel-on-no-files.ad[Cancel On No Files]|
