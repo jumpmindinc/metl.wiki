@@ -24,6 +24,7 @@ it into an xml formatted text message.
 |===========================================
 |Resource|A web (http url) resource where the service resides and can be called 
 |link:enabled[Enabled]|
+|link:run-when[Run When]|
 |Append to URL|Text that will be appended to to the Connection url forming the base url for the web service call
 |Body From|Either 'Message' or 'Provided'.  If Message the body of the web service request message will come from 
 the inbound message.  If 'Provided" the body of the web service request message will come from the Body Text parameter

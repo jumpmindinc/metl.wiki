@@ -30,6 +30,7 @@ entity and attribute.  See <<rdbms-reader-example-2>> below.
 |link:input-model[Input Model]|
 |link:output-model[Output Model]|
 |link:enabled[Enabled]|
+|link:run-when[Run When]|This component also has the option of *PER ENTITY*.  This means that the component will execute SQL for each entity.
 |Sql|The sql query or script that will be executed for this reader
 |link:run-when[Run When]|
 |link:rows-per-message[Rows Per Message]|

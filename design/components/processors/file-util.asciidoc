@@ -17,6 +17,7 @@
 |Name|Description
 |Resource|The source file based resource (either local or remote) on which the source file(s) to be manipulated reside
 |link:enabled[Enabled]|
+|link:run-when[Run When]|
 |Action|Either Copy, Rename, Move, Delete or Touch.  Copy will copy the file, move will move the file, delete will delete the file, and touch will update the files last updated date/time.
 |Source Path|The path and file name of the source file(s) to be manipulated.  Wildcard character (*) can be used.
 |Target Path|The target path used to write files if the Action is Copy, Move, or Rename.  This path will be appended to the path of specified Resource

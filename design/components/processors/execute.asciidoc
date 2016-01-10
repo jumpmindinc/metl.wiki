@@ -17,6 +17,7 @@
 |===========================================
 |Name|Description
 |link:enabled[Enabled]|
+|link:run-when[Run When]|
 |Command|The operating system command to be executed for every inbound message to the component
 |Continue on Error|Whether the flow should continue if the Command fails to execute properly
 |Success Code|The code that should be returned in the text based outbound message if the Command is successful

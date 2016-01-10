@@ -17,6 +17,7 @@
 |===========================================
 |Name|Description
 |link:enabled[Enabled]|
+|link:run-when[Run When]|
 |Text|The text constant that will be placed into the message payload and sent to downstream systems
 |link:rows-per-message[Rows Per Message]|
 |link:log-input[Log Input]|
