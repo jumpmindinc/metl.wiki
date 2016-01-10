@@ -1,0 +1,9 @@
+[run-when]
+====== Run When 
+
+Indicates when the component will run.  Most components have options of:
+
+|===========================================
+|*PER UNIT OF WORK*|The component will run when it receives a control message.
+|*PER MESSAGE*|The component will run when it receives a content message.
+|===========================================
