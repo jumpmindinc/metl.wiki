@@ -1,1 +1,5 @@
-== TODO
+
+== Explore
+
+The explore screen is for users to explore deployed resources.  Metl currently supports 
+exploring Sql Datasources via a _Sql Explorer_ and Directory based resources via a _Directory Explorer_.
