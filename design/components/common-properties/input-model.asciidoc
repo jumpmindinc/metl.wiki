@@ -1,4 +1,5 @@
+[[input-model]]
 ====== Input Model
 
-The input model that describes input data sent to this component
+The input <<models,model>> that describes input data sent to this component.
 

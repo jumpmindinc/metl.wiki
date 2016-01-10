@@ -1,4 +1,5 @@
+[[shared]]
 ====== Shared
 
-Whether this component definition is shared across multiple flows
+Whether this component definition is shared across multiple flows.
 

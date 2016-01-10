@@ -1,5 +1,6 @@
+[[encoding]]
 ====== Encoding
 
-The encoding of the file
+The encoding to use when reading or writing of text data.
 
 

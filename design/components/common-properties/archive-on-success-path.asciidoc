@@ -1,5 +1,6 @@
+[[archive-on-success-path]]
 ====== Archive On Success Path
 
 If Action on Success is set to Archive, this property sets the archive location where the input file
-should be archived once successfully read
+should be archived once successfully read.
 

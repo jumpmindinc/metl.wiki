@@ -1,4 +1,5 @@
+[[enabled]]
 ====== Enabled
 
-Whether the component is enabled for the given flow
+Whether the component is enabled for the given flow.
 

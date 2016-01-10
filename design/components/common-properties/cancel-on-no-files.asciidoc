@@ -1,2 +1,5 @@
+[[cancel-on-no-files]]
 ====== Cancel On No Files
+
+If there are not files to process then cancel the entire flow (versus putting the flow in ERROR status.)
 

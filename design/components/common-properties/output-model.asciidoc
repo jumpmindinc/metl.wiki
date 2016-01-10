@@ -1,4 +1,5 @@
+[[output-model]]
 ====== Output Model
 
-The output model that describes data sent from this component
+The output <<models,model>> that describes data sent from this component.
 

@@ -1,4 +1,5 @@
+[[rows-per-message]]
 ====== Rows/Msg
 
-The number of entity rows that will be packaged into a single message
+The number of entity rows that will be packaged into a single message.
 
