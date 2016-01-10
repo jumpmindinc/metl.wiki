@@ -21,7 +21,6 @@ processing component like the Format Delimited and Format Fixed components.
 |===========================================
 |Name|Description
 |Resource|The file based resource (either local or remote) on which the file will be written.
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Path and File|The relative path and file of the file to be written.  The relative path and file are concatenated with the 
 absolute path specified in the File based resource 

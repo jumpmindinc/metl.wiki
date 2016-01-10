@@ -18,8 +18,8 @@
 |Name|Description
 |link:input-model[Input Model]|
 |link:output-model[Output Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
+|link:run-when[Run When]|
 |Delay (ms)|The amount of time in milliseconds that the messages will be delayed before being passed to downstream components
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|

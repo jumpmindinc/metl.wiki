@@ -16,7 +16,6 @@
 |===========================================
 |Name|Description
 |Resource|The source file based resource (either local or remote) on which the source file(s) to be manipulated reside
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Action|Either Copy, Rename, Move, Delete or Touch.  Copy will copy the file, move will move the file, delete will delete the file, and touch will update the files last updated date/time.
 |Source Path|The path and file name of the source file(s) to be manipulated.  Wildcard character (*) can be used.

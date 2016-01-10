@@ -17,7 +17,6 @@
 |===========================================
 |Name|Description
 |Resource|The file based resource (either local or remote) on which the file to be read resides.
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Expect fully qualified file names in incoming messages|Whether input messages that specify files to read include fully qualified file names, or relative file names
 based on the Relative path to a resource based file parameter.  If checked the component will expect fully qualified file names

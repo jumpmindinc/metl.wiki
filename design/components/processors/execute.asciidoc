@@ -16,7 +16,6 @@
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Command|The operating system command to be executed for every inbound message to the component
 |Continue on Error|Whether the flow should continue if the Command fails to execute properly

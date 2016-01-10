@@ -23,7 +23,6 @@ like the Parse Delimited and Parse Fixed components.
 |===========================================
 |Name|Description
 |Resource|The file based resource (either local or remote) on which the file to be read resides.
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Get File Name From Message|If selected, the path and file name to be read will be determined by the payload of the
 incoming message.  This option is used frequently with the File Poller component.  If this setting is not selected,

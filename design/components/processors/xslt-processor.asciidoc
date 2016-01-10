@@ -17,7 +17,6 @@ messgaes to downstream components.
 [options="header" cols="<25%,<75%"]
 |===========================================
 |link:input-model[Input Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Output all attributes|
 |XML Format|

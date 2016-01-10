@@ -18,7 +18,6 @@
 |Name|Description
 |link:input-model[Input Model]|
 |link:output-model[Output Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Set Unmapped Attributes To Null|Whether attributes in the output model that don't have a mapping specified from the input model should be set to null.
 If set, the output model will have null values for every entity/attribute combination that is in the output model but not mapped from the input model. 

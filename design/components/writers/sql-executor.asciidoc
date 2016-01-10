@@ -21,7 +21,6 @@ one time per message received, Per Entity - for every entity record in an input 
 |Name|Description
 |Resource|The SQL Database Resource on which the SQL query should be run to write the data.  
 |link:input-model[Input Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Run When|Timing of when to run the defined sql.  Whether the sql executes after each message received, once per entity record in a message or on flow
 completion. 

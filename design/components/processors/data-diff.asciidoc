@@ -18,7 +18,6 @@ the model based data sets to match.
 |===========================================
 |Name|Description
 |link:input-model[Input Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Source of Old Version|The source component that is sending data to the data diff component that represents the old or prior data for the compare
 |Source of New Version|The source component that is sending data to the data diff component that represents the new or current data for the compare

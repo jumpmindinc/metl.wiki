@@ -23,7 +23,6 @@ it into an xml formatted text message.
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Resource|A web (http url) resource where the service resides and can be called 
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Append to URL|Text that will be appended to to the Connection url forming the base url for the web service call
 |Body From|Either 'Message' or 'Provided'.  If Message the body of the web service request message will come from 

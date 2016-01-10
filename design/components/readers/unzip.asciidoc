@@ -16,7 +16,6 @@
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Zip Source Directory Resource|The directory where the zip file will be polled at
 |Unzip Target Directory Resource|The target file resource where extracted files will be written

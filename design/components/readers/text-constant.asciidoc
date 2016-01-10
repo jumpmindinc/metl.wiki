@@ -16,7 +16,6 @@
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Text|The text constant that will be placed into the message payload and sent to downstream systems
 |link:rows-per-message[Rows Per Message]|

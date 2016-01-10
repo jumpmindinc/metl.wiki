@@ -16,7 +16,6 @@
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description 
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Search For (regex)|A regular expression that describes the text for which to search
 |Replace With|A text string that should be used to replace the text found by the Search For (regex) parameter

@@ -17,7 +17,6 @@
 |===========================================
 |Name|Description
 |link:input-model[Input Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Header line|Whether a header line should be created that contains attribute column names
 |link:log-input[Log Input]|

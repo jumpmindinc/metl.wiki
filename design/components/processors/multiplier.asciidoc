@@ -17,7 +17,6 @@
 |===========================================
 |Name|Description
 |link:input-model[Input Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Multiplier Source|The component that provides the multiplier.  I.E. if an inbound record from another component should be multiplied n
 times, the Multiplier Source is the component that would send n records into the Muliplier component.  The Multiplier Source are NOT the 

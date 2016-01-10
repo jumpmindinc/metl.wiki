@@ -17,7 +17,6 @@
 |===========================================
 |Name|Description
 |link:output-model[Output Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Delimiter|The character that represents the delimiter in the inbound text message
 |Quote |The character that is used to quote string text in the inbound text message

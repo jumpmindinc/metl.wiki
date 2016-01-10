@@ -20,7 +20,6 @@ Messages option is selected.  In this case the flow will fail.
 |===========================================
 |Name|Description
 |link:input-model[Input Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Error on Mismatched Messages|Whether the flow should fail if there are a different number of inbound messages received from different 
 inbound links.  I.E. if there are two messages received from inbound link 1 and four messages received from inbound link 2 the flow will

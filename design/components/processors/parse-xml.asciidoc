@@ -17,7 +17,6 @@
 |===========================================
 |Name|Description
 |link:output-model[Output Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Ignore namespaces for XPath matching|
 |link:log-input[Log Input]|

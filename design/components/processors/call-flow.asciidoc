@@ -18,7 +18,6 @@
 |Name|Description
 |link:input-model[Input Model]|
 |link:output-model[Output Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Flow|The flow to be called
 |link:log-input[Log Input]|

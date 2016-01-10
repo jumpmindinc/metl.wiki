@@ -21,7 +21,6 @@ that comes into the component gets an incremented sequence number placed in the 
 |Name|Description
 |Resource|The Database Resource that will be used to execute the Starting Sequence Sql    
 |link:input-model[Input Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Sequence Attribute Name|The name of the attribute in form [entity].[attribute] that should be filled in with the sequence number generated
 |Select Starting Sequence Sql|The Sql statement that will be executed in order to retrieve the starting sequence value.  This sql will be run

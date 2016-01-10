@@ -17,7 +17,6 @@
 |===========================================
 |Name|Description
 |link:input-model[Input Model]|
-|link:unit-of-work[Unit Of Work]|
 |link:enabled[Enabled]|
 |Qualify Entity Attributes with Entity Name|Whether attributes passed in a Model Based Message should be displayed with the Entity Name.  If checked, 
 the Entity Name will be displayed.
