@@ -20,6 +20,7 @@
 |link:output-model[Output Model]|
 |link:enabled[Enabled]|
 |Set Unmapped Attributes To Null|Whether attributes in the output model that don't have a mapping specified from the input model should be set to null.
+|Entity Per Record|Determines whether inbound records will be split into multiple output records, one for each entity.  Defaults to false. 
 If set, the output model will have null values for every entity/attribute combination that is in the output model but not mapped from the input model. 
 If not set, the output model will not contain entities/attributes that are not mapped from the input model.
 |link:log-input[Log Input]|
