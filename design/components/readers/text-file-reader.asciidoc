@@ -32,13 +32,10 @@ the path and file to be read is based on the File Path property below.
 absolute path specified in the File based resource.
 |link:rows-per-message[Rows Per Message]|Records in the text file reader are defined by a line of data up
 to the files row delimiter (i.e. <CR> or <CR><LF>)
-|include::../common-properties/action-on-success.ad[]|
-|include::../common-properties/archive-on-success.ad[]|
 |link:action-on-success[Action On Success]|
-|link:archive-on-success[Archive On Success]|
+|link:archive-on-success-path[Archive On Success Path]|
 |link:action-on-error[Action On Error]|
 |link:archive-on-error-path[Archive On Error Path]|
-|include::../common-properties/encoding.ad[]|
 |link:encoding[Encoding]|
 |Header Lines to Skip|The number of header lines in the file that should be skipped and not sent to downstream components
 |link:log-input[Log Input]|
