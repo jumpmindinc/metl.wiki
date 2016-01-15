@@ -2,7 +2,7 @@
 ===== Text File Reader
 [cols="<25%h,<75%"]
 |===========================================
-|Icon|image:images/icons/metl-text-file-48X48-color.png[]
+|Icon|image:images/icons/metl-text-file-48x48-color.png[]
 |Use When|Data needs read from a text file
 |Samples|Flat File to Relational Database 
 |Description|The Text File Reader is used to read data from one or more text based files.
@@ -29,14 +29,17 @@ like the Parse Delimited and Parse Fixed components.
 incoming message.  This option is used frequently with the File Poller component.  If this setting is not selected,
 the path and file to be read is based on the File Path property below.
 |File Path|The relative path and file of the file to be read.  The relative path and file are concatenated with the 
-absolute path specified in the File based resource 
-|link:rows-per-message[Rows Per Message]| .  Records in the text file reader are defined by a line of data up
+absolute path specified in the File based resource.
+|link:rows-per-message[Rows Per Message]|Records in the text file reader are defined by a line of data up
 to the files row delimiter (i.e. <CR> or <CR><LF>)
-include::../common-properties/action-on-success.ad[]
-include::../common-properties/archive-on-success.ad[]
+|include::../common-properties/action-on-success.ad[]|
+|include::../common-properties/archive-on-success.ad[]|
+|link:action-on-success[Action On Success]|
+|link:archive-on-success[Archive On Success]|
 |link:action-on-error[Action On Error]|
 |link:archive-on-error-path[Archive On Error Path]|
-include::../common-properties/encoding.ad[]
+|include::../common-properties/encoding.ad[]|
+|link:encoding[Encoding]|
 |Header Lines to Skip|The number of header lines in the file that should be skipped and not sent to downstream components
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
