@@ -19,10 +19,12 @@
 |link:enabled[Enabled]|
 |Zip Source Directory Resource|The directory where the zip file will be polled at
 |Unzip Target Directory Resource|The target file resource where extracted files will be written
+|Target Path|The path to where the unzipped files will be written
 |Create Sub Dir From File Name|Whether to create a root sub-directory for the extracted files that will match the zip file name
-|Delete Source File|Whether the source zip file should be deleted after its contents have been extracted
+|Extract Empty Files|Whether to extract empty files
 |Overwrite|Whether to overwrite the target file if it already exists
 |link:encoding[Encoding]|
+|Delete Source File|Whether the source zip file should be deleted after its contents have been extracted
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
