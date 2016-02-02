@@ -48,7 +48,7 @@ Model with Entity DENORMALIZED_PERSON having the following attributes:
 * WORK_PHONE
 ----
 
-A joiner component with two sources, Person and Address Mapper which sends the following columns:
+A merger component with two sources, Person and Address Mapper which sends the following columns:
 
 ----
 * ADDRESS1
@@ -61,7 +61,7 @@ A joiner component with two sources, Person and Address Mapper which sends the f
 * STATE
 ----
 
-The second source to the joiner is the Home Phone Mapper which sends the following columns:
+The second source to the merger is the Home Phone Mapper which sends the following columns:
 
 ----
 * FIRST_NAME
