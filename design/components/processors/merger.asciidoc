@@ -41,7 +41,7 @@ Model with Entity DENORMALIZED_PERSON having the following attributes:
 * CITY
 * FIRST_NAME
 * GENDER
-* HOOME_PHONE
+* HOME_PHONE
 * LAST_NAME
 * POSTAL_CODE
 * STATE
