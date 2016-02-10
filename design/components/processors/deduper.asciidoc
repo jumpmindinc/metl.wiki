@@ -36,6 +36,7 @@ Double clicking on the Deduper component in the flow will result in the Deduper 
 image:images/editors/deduper-editor.png[]
 
 The Deduper editor displays the entities contained within the input model in a list.  To selected which attribute to dedupe on, select the Entity the attribute desired belongs to and click the 'Edit Columns' button at the top.
-Next click the box next to the attribute(s) to use as the dedupe key shown below.
+
+In the window that appears, click the checkbox next to the attribute(s) to use as the dedupe key shown below.
 
 image:images/editors/deduper-attribute-editor.png[]
