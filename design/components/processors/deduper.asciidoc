@@ -33,7 +33,7 @@ to downstream component(s).  Records may be deduped by Entity (full record) or A
 ====== Component Editor
 Double clicking on the Deduper component in the flow will result in the Deduper editor being displayed as shown below.  
 
-image:images/editors/deduper-editor.png[]**
+image:images/editors/deduper-editor.png[]
 
 The Deduper editor displays the entities contained within the input model in a list.  To selected which attribute to dedupe on, select the Entity the attribute desired belongs to and click the 'Edit Columns' button at the top.
 Next click the box next to the attribute(s) to use as the dedupe key shown below.
