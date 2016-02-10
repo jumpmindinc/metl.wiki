@@ -8,7 +8,7 @@
 |Description|The Deduper removes duplicate records from a message or set of messages in a given unit of work.  
 Once the complete unit of work has been received by the deduper, the unit of work will repackage the records from the inbound
 message(s) to a set of output messages based on the configured number of records per message, and send those deduped outbound messages
-to downstream component(s).
+to downstream component(s).  Records may be deduped by Entity (full record) or Attribute (selected column(s)).
    
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
@@ -21,6 +21,8 @@ to downstream component(s).
 |Name|Description
 |link:input-model[Input Model]|
 |link:enabled[Enabled]|
+|Dedupe Type|This is the type of dedupe to execute.  Options are ENTITY or ATTRIBUTE.  Entity will execute a full record compare and Attribute will only look for duplicate records based on selected attributes defined through the component editor screen.
+|Preserve Record|Applicable only when dedupe type is Attribute.  Options are first record or last record.  If duplicate record is found and 'first record' is chosen then the first found record is forwarded.  If 'last record' is chosen then the final record matching the selected attribute(s) is forwarded and the earlier records are dropped.
 |link:rows-per-message[Rows Per Message]|
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
