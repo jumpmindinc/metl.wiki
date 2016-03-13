@@ -1,0 +1,29 @@
+[id="format-fixed",reftext="Format Fixed"]
+===== Format Fixed
+[cols="<25%h,<75%"]
+|===========================================
+|Icon|image:images/icons/metl-temp-rdbms-48x48-color.png[]
+|Use When|Model based data needs to be staged and queried.
+|Samples|
+|Description|The Temp RDBMS component stages model based message data in a temporary database to be queried. This component is the same as the link:temp-rdbms[Temp RDBMS] but instead of providing a data source, the data source is automatically created using the entities on the input link.
+
+|Inbound Message Type|Model Based Message
+|Output Message Type|Model Based Message
+|===========================================
+
+====== Parameters
+
+[options="header" cols="<25%,<75%"]
+|===========================================
+|Name|Description
+|link:input-model[Input Model]|
+|link:enabled[Enabled]|
+|link:run-when[Run When]|
+|Sql|The sql query or script that will be executed for this reader. SQL hints are supported.
+|link:rows-per-message[Rows Per Message]|
+|In Memory Database|Whether the temporary database should be created in memory on on the file system.
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
+|===========================================
