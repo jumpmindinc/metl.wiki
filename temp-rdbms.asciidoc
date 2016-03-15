@@ -5,7 +5,9 @@
 |Icon|image:images/icons/metl-temp-rdbms-48x48-color.png[]
 |Use When|Model based data needs to be staged and queried.
 |Samples|
-|Description|The Temp RDBMS component stages model based message data in a temporary database to be queried. This component is the same as the link:rdbms-reader[RDBMS Reader] but instead of providing a data source, the data source is automatically created using the entities on the input link.
+|Description|The Temp RDBMS component stages model based message data in a temporary database to be queried. This component is the same as the link:rdbms-reader[RDBMS Reader] but instead of providing a data source, the data source is automatically created using the user provided link:input-model[Input Model]. As model messages are received, they are loaded into the temporary database.
+
+If the link:run-when[Run When] parameter is configured to 'PER UNIT OF WORK', only one database is created and the SQL expression is executed after all model based messages have been received. If the link:run-when[Run When] parameter is configured to 'PER MESSAGE', each new model based message will initiate the creation of a new temporary database. The provided SQL will be executed after each message has been loaded into the database. Once the SQL has been executed against the temporary database, the database is cleaned up and removed from memory or the file system.
 
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
