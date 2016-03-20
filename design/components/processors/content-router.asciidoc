@@ -49,6 +49,8 @@ if (ENTITY.ATTRIBUTE=='Value 1') return true;
 if (ENTITY.ATTRIBUTE=='Value 2') return true;
 ----
 
+TIP: If an entity based message has multiple entities within a single record, the record will be treated as a whole, not as its individual entities within the record.  This means that the entire record (including all of its entities) will be delivered to a downstream component if the groovy expression evaluates to true, and NONE Of the entities will be delivered to the downstream component if the expression evaluates to false.  For example, if the Person model contains entities NAME and ADDRESS, and the groovy expression is something like "NAME.FIRST_NAME='TOM'", a record with NAME.FIRST_NAME='TOM' will send both the NAME and ADDRESS entities to the downstream component.  A record with NAME.FIRST_NAME='BOB' will send NEITHER the NAME nor ADDRESS entities of the record to the downstream component.
+
 [id="content-router-example-2",reftext="Example 2"]
 ====== Example 2.  Sample groovy expressions for a text based message
 ----
