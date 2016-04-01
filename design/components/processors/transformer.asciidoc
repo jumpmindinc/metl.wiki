@@ -55,6 +55,7 @@ to each.  The following transform functions are available:
 |parseLong()|Parses the string attribute into a Long
 |parsedate(pattern)|Parses the string into a Date based on the pattern.  See <<date-format-expression>> for details on the parse pattern
 |sequence(seedValue, incrementValue, breakField)|Increments a sequence by incrementValue starting at seedValue.  Restarts at seedValue when breakField changes.  breakField is an attribute name for the current entity record.
+
 |===========================================
 
 [id="date-format-expression",reftext="Date Format Expression"]
