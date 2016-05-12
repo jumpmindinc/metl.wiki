@@ -23,7 +23,7 @@ If the link:run-when[Run When] parameter is configured to 'PER UNIT OF WORK', on
 |link:run-when[Run When]|
 |Sql|The sql query or script that will be executed for this reader. SQL hints are supported.
 |link:rows-per-message[Rows Per Message]|
-|In Memory Database|Whether the temporary database should be created in memory on on the file system.
+|In Memory Database|Whether the temporary database should be created in memory or on the file system.
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
