@@ -38,9 +38,11 @@ to each.  The following transform functions are available:
 |abbreviate(maxwidth)|Abbreviates the attribute using ellipses. This will turn "Now is the time for all good men" into "Now is the time for..."
 |currentdate()|Replaces the attribute with the current date and time
 |currentdate(format)|Replaces the attribute with the current system date and time formatted based on the format expression.  See <<date-format-expression>> for details on the date format specification.
+|daysFromNow(numberDays)|Replaces the attribute with the date of current date + numberDays
 |flowParameter(parameterName)|Replaces the attribute wih the flow parameter specified by name parameterName
 |format(spec)|Formats the attribute into a string according to the provided spec.  See Java Formatter class for details on the specification string
 |formatdate(pattern)|Formats the date attribute according to the pattern parameter.  See <<date-format-expression>> for details on the date format specification.
+|getAttributeValueByName(attributeName)|Replaces the attribute with the value from the specified attribute
 |integer()|Converts the attribute to an integer
 |left(length)|Truncates the attribute to the left-most legnth digits
 |lower()|Converts the attribute to lower case
