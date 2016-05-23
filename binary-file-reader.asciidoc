@@ -11,7 +11,7 @@ The Binary File Reader can read one or more files and pass the data read to down
 The file name(s) and path(s) of the file(s) to be read can be specified in the File Path parameter
 below, or can be specified in the payload of the inbound message.
 
-|Inbound Message Type|Binary Based Message
+|Inbound Message Type|Text Based Message
 |Output Message Type|Binary Based Message
 |===========================================
 
