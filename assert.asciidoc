@@ -1,0 +1,37 @@
+[id="assert",reftext="Assert"]
+===== Assert
+[cols="<25%h,<75%"]
+|===========================================
+|Icon|image:images/icons/metl-assert-48x48-color.png[]
+|Use When|A flow needs to check for certain assumptions
+|Samples|
+|Description|The Assert component is used to test certain assumptions about the flow.
+
+The Assert can check for a specified number of messages by the various types or by a count of records from a defined SQL statement.
+
+|Inbound Message Type|Any Message Type
+|Output Message Type|Any Message Type
+|===========================================
+
+====== Parameters
+
+[options="header" cols="<25%,<75%"]
+|===========================================
+|Name|Description
+|link:input-model[Input Model]|
+|link:output-model[Output Model]|
+|link:enabled[Enabled]|
+|Expected Number of Entity Messages|Number of entity messages expected.
+|Expected Number of Entities Per Entity Message|Number of entities per entity message expected.
+|Expected Number of Text Messages|Number of empty payload messages expected.
+|Expected Number of Binary Messages|Number of binary messages expected.
+|Expected Number of Control Messages|Number of control messages expected.
+|Expected Number of Empty Payload Messages|Number of empty payload messages expected.
+|Assert DataSource|The SQL Database Resource on which the SQL query should be run to read data.
+|Assert Sql|The SQL query used to check for assertion.
+|Expected Count from Assert Sql|Number of records expected returned from the Assert Sql.
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
+
