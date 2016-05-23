@@ -1,0 +1,34 @@
+[id="binary-file-writer",reftext="Binary File Writer"]
+===== Binary File Writer
+[cols="<25%h,<75%"]
+|===========================================
+|Icon|image:images/icons/metl-binary-writer-48x48-color.png[]
+|Use When|Data needs written to a binary based file
+|Samples|
+|Description|The Binary File Writer is used to write data to a binary based file.
+
+The Binary File Writer can write to one output file either locally or to a remote destination.  
+
+|Inbound Message Type|Binary Based Message
+|Output Message Type|Text Based Message
+|===========================================
+
+====== Parameters
+
+[options="header" cols="<25%,<75%"]
+|===========================================
+|Name|Description
+|Resource|The file based resource (either local or remote) on which the file will be written.
+|link:enabled[Enabled]|
+|Path and File|The relative path and file of the file to be written.  The relative path and file are concatenated with the 
+absolute path specified in the File based resource 
+|Must Exist|Requires the file to exist prior to writing
+|Append|Add input data to the end of an existing file
+|Get File Name From Message|If selected, the path and file name to be written will be determined by the payload of the incoming message. 
+If this setting is not selected, the path and file to be read is based on the File Path property.
+|Param Name For Msg Based File Name|If 'Get File Name From Message' property is checked, this is the name of parameter to pull the filename from.
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
+|===========================================
