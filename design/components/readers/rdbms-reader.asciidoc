@@ -7,9 +7,7 @@
 |Samples|Relational Database to Flat File, Normalized Table to Denormalized File, Normalized Table to Denormalized File v2
 |Description|The RDBMS Reader is used to read data from a sql compliant relational database by specifying an SQL query.
 
-The RDBMS Reader can take one or more input messages.  The reader will be executed (i.e. the sql query run) for every input message and
-every entity record within an input message that it receives.  Any entity/attribute within an input message can
-be used as a parameter in the SQL parameter by specifying the input model entity and attribute name in the query prefaced with a colon.
+The RDBMS Reader can take one or more input messages.  The reader will be executed (i.e. the sql query run) based on the 'Run When' option.  One time, once for every input message or once for every entity record within an input message that it receives.  Any entity/attribute within an input message can be used as a parameter in the SQL parameter by specifying the input model entity and attribute name in the query prefaced with a colon.
 See <<rdbms-reader-example-1>> below.  
 
 By default, the sql results will be mapped directly to the output model based on the table and column name of the 
@@ -30,13 +28,21 @@ entity and attribute.  See <<rdbms-reader-example-2>> below.
 |link:input-model[Input Model]|
 |link:output-model[Output Model]|
 |link:enabled[Enabled]|
+|Sql|The sql query or script that will be executed for this reader.  May have one or more statements to execute.
 |link:run-when[Run When]|This component also has the option of *PER ENTITY*.  This means that the component will execute SQL for each entity.
-|Sql|The sql query or script that will be executed for this reader
-|link:run-when[Run When]|
+|Unit of Work|When the 'Run When' option is PER UNIT OF WORK this defines when an 'end of transaction' (control message) is forwarded to downstream components.  
+
+COMPONENT LIFETIME - Send one final control message after the entire SQL content has been completed
+
+SQL SCRIPT - Send a control message once per SQL script completed
+
+SQL STATEMENT - Send a control message after each SQL statement completed
+
 |link:rows-per-message[Rows Per Message]|
 |Trim Columns|Whether leading and trailing spaces should be trimmed from character fields after being selected from the database and 
 before they are placed in the output model format
 |Match On Column Name|Whether when matching SQL results to the output model, you match on table and column or column name only
+|Pass Input Rows Through|Whether to forward input messages along with the output SQL results
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
