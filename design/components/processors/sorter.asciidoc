@@ -3,9 +3,11 @@
 [cols="<25%h,<75%"]
 |===========================================
 |Icon|image:images/icons/metl-sorter-48x48-color.png[]
-|Use When|Data within a model based message needs to be sorted by one of the attributes within the model
+|Use When|Data within a model based message needs to be sorted by one of the attributes within the model or data needs to be sorted by multiple attributes within an entity in the model
 |Samples| 
-|Description|The Sorter is used to sort data elements within a message that is being processed through a flow.
+|Description|The Sorter is used to sort data elements within a message that is being processed through a flow.  
+
+The sort can be defined at either the message level or by entity attribute using the component editor screen.
 
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
@@ -18,8 +20,9 @@
 |Name|Description 
 |link:input-model[Input Model]|
 |link:enabled[Enabled]|
-|Sort Entity.Attribute|The model Entity and Attribute to sort the data by.  The entity and attribute must be 
-concatenated with a period (entity.attribute)
+|Sort Entity.Attribute (optional)|The single model entity and attribute to sort the data by.  The entity and attribute must be concatenated with a period (entity.attribute).  
+
+NOTE: Either an entry must be defined here or attributes selected in the Component Editor screen for the component to function.  A value in this field overrides any attribute(s) selected on the Component Editor screen.
 |link:rows-per-message[Rows Per Message]|
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
@@ -27,4 +30,11 @@ concatenated with a period (entity.attribute)
 |link:Shared[Shared]|
 |===========================================
 
+====== Component Editor
+Double clicking on the Sorter component in the flow or clicking the Component Editor button will result in the Sorter editor being displayed as shown below.  
 
+image:images/editors/sorter-editor.png[]
+
+The Sorter editor displays a row for every entity/attribute contained within the input model and allows the selection of the attributes on which to use as the sort along with the ability to order them.
+
+When a sort checkbox for an attribute is selected, the screen will re-sort all selected attributes to the top by entity.  To change the sort order, select one or more attributes within an entity and use the buttons at the top to Move the selected item(s) up, down, to the top or to the bottom.  
