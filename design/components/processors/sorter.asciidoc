@@ -7,7 +7,7 @@
 |Samples| 
 |Description|The Sorter is used to sort data elements within a message that is being processed through a flow.  
 
-The sort can be defined at either the message level or by entity attribute using the component editor screen.
+The sort can be defined at either the message level or by entity/attribute using the component editor screen.  When sorting by entity/attribute the data will be sorted per entity, where each entity will be treated as though it is a separate database table and the ordering occurs across the selected attributes (columns).
 
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
@@ -38,3 +38,5 @@ image:images/editors/sorter-editor.png[]
 The Sorter editor displays a row for every entity/attribute contained within the input model and allows the selection of the attributes on which to use as the sort along with the ability to order them.
 
 When a sort checkbox for an attribute is selected, the screen will re-sort all selected attributes to the top by entity.  To change the sort order, select one or more attributes within an entity and use the buttons at the top to Move the selected item(s) up, down, to the top or to the bottom.  
+
+NOTE: You can only re-order the attributes within a single entity at any one time.
