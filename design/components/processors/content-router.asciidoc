@@ -59,10 +59,14 @@ if (text.indexOf("Some other text string") > 0) return true;
 ----
 
 [id="content-router-example-3",reftext="Example 3"]
-====== Example 2.  Sample groovy expressions for routing based on a message header.  This example tests to see if the header variable is available before testing it
+====== Example 3.  Sample groovy expressions for routing based on a message header.  This example tests to see if the header variable is available before testing it
 ----
 binding.variables.containsKey('chainId') && chainId.equals('001')
 ----
 
+[id="content-router-example-4",reftext="Example 4]
+----
+CHANGE_TYPE == 'DEL'
+----
 
-
+TIP: Note that the expression can explicitly return true or false or can simply evaluate to true or false as shown in the examples above.
