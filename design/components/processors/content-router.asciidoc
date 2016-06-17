@@ -66,6 +66,7 @@ binding.variables.containsKey('chainId') && chainId.equals('001')
 
 [id="content-router-example-4",reftext="Example 4]
 ====== Example 4.  Sample groovy expressions for routing based on the change type of an entity message (whether the entity message is passed to downstream components as in Add, Change or Delete ('ADD', 'CHG', or 'DEL')
+
 ----
 CHANGE_TYPE == 'DEL'
 ----
