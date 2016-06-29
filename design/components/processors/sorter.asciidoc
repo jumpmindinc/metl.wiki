@@ -9,6 +9,8 @@
 
 The sort can be defined at either the message level or by entity/attribute using the component editor screen.  When sorting by entity/attribute the data will be sorted per entity, where each entity will be treated as though it is a separate database table and the ordering occurs across the selected attributes (columns).
 
+NOTE: Using the entity/attribute sort option will use an H2 database to load the records into using the model entity as a table and the attributes as columns.  Then it will perform an 'order by' in a sql statement to re-order the records.  The tables will determine the key structure based on the way the entity is modeled in Metl and will use the key to load the H2 table(s).  Word of caution, the key needs to be unique otherwise if your flow allows duplicate records this sort will remove these duplicates.  Also, you may not have null values in the attributes you select as the key to the table.
+
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
 |===========================================
