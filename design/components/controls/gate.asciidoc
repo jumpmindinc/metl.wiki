@@ -4,7 +4,7 @@
 |===========================================
 |Icon|image:images/icons/metl-gate-48x48-color.png[]
 |Use When|A component(s) needs to wait until another component has completely finished 
-|Samples|
+|Samples|Service Get All Persons, Service Get All Persons Custom XML, Service Get Person By Id, Service Upsert Persons
 |Description|The Gate component passes all incoming messages except for messages from the control source component to a downstream component once the gate component
 receives the final unit of work control message from the control source.
    

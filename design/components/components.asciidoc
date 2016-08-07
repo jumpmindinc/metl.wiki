@@ -50,6 +50,9 @@ The following table shows a list of available components.
 |image:images/icons/metl-sql-execute-48x48-color.png[]|link:sql-executor[SQL Executor]|Data needs written to or deleted from a database using a specific sql statement
 |image:images/icons/metl-text-writer-48x48-color.png[]|link:text-file-writer[Text File Writer]|Data needs written to a text based file
 |image:images/icons/metl-zip-48x48-color.png[]|link:zip[Zip]|Data needs to be put in a compressed file 
+3+|Services
+|image:images/icons/metl-web-48x48-color.png[]|link:http-request[Http Request]|A RESTful service needs to be created and hosted by the Metl server
+|image:images/icons/metl-web-48x48-color.png[]|link:http-response[Http Response]|A RESTful service needs to be created and hosted by the Metl server
 3+|Controls
 |image:images/icons/metl-gate-48x48-color.png[]|link:gate[Gate]|Flow needs controlled by one input before remaining process continues
 |image:images/icons/metl-delay-48x48-color.png[]|link:last-unit-of-work[Last Unit of Work]|Flow needs to be held at this point until all inputs complete before continuing
