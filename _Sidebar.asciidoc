@@ -14,4 +14,4 @@
 . link:Explore[Explore]
 . link:Admin[Admin]
 . link:Examples[Examples]
-.. link:Creating RESTful Services[Creating RESTful Services]
+.. link:create-restful-services[Creating RESTful Services]
