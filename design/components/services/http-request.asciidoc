@@ -1,0 +1,93 @@
+[id="http-request",reftext="Http Request"]
+===== Http Request
+[cols="<25%h,<75%"]
+|===========================================
+|Icon|image:images/icons/metl-web-48x48-color.png[]
+|Use When|A RESTful service needs to be created and hosted by the Metl server
+|Samples|Service Get All Persons, Service Get All Persons Custom XML, Service Get Person By Id, Service Upsert Persons
+|Description|The HTTP Request component is used to define the expected inbound HTTP Request for a RESTful service that will be hosted by the Metl server
+|Inbound Message Type|None
+|Output Message Type|Any
+|===========================================
+
+====== Parameters
+
+[options="header" cols="<25%,<75%"]
+|===========================================
+|Name|Description
+|Output Model|If an output model is specified, Metl will attempt to automatically unmarshal the payload of the inbound message (either xml or json) 
+into the structure specified by the output model definition.  See <<http-request-example-1>> below.   
+|link:enabled[Enabled]|
+|HTTP Method|The http method for which http requests will be directed to this component.  Either, GET, PUT, POST or DELETE.
+|Path|The path definition for which http requests will be directed to this component.  This is a partial path that will be used in conjunction
+with the base metl path.  I.E. if Metl is accessed at http://myserver:42000/metl and the path specIfied is /customer/listAll, then HTTP requests to
+http://myserver:42000/metl/api/ws/customer/listAll will be directed to this component and flow.  
+
+Parameters for a service request can be specified in one of two ways.  The first is with a standard http request parameter.  For example, with a path of 
+/customer/getById and a base Metl url of http://myserver:42000/metl, http requests to http://myserver/api/ws/customer/getById?customerId=1234 will pass
+http requests to the component with customerId available as a parameter.  Parameters can be accessed by enclosing them in $().  I.E. $(customerId).
+
+The second way to specify a parameter is within the url itself.  I.E. with the following path /customer/getById/{customerId} and base metl url of 
+http://myserver:42000/metl, requets to http://myserver/api/ws/customer/getById/1234 will also pass http requests to the component with customerId available
+as a parameter.
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:Shared[Shared]|
+|===========================================
+
+[id="http-request-example-1",reftext="Example 1"]
+====== Example 1.  Automatic unmarshelling of xml or json in the http request component
+
+As discussed above, the http request component will attempt to automatically unmarshal the payload of the inbound message (either xml or json) if the 
+Output Model is specified.  The format of the xml or json must look as follows to be successfully unmarshalled.
+
+XML Example
+----
+<ArrayList>
+	<item>
+		<name>PERSON</name>   <!-- The model entity -->
+		<data>
+			<GENDER>M</GENDER>  <!== The model attributes -->
+			<ID>1</ID>
+			<LAST_NAME>Arbuckle</LAST_NAME>
+			<FIRST_NAME>Garfield</FIRST_NAME>
+		</data>
+	</item>
+	<item>
+		<name>PERSON</name>		<!-- The second row of entity and attributes -->
+		<data>
+			<GENDER>M</GENDER>
+			<ID>2</ID>
+			<LAST_NAME>Arbuckle</LAST_NAME>
+			<FIRST_NAME>Odie</FIRST_NAME>
+		</data>
+	</item>
+</ArrayList>	
+----
+
+JSON Example
+----
+[
+	{
+		"name":"PERSON",
+		"data":
+		{
+			"GENDER":"M",
+			"ID":"1",
+			"LAST_NAME":"Arbuckle",
+			"FIRST_NAME":"Garfield"
+		}
+	},
+	{
+		"name":"PERSON",
+		"data":
+		{
+			"GENDER":"M",
+			"ID":"2",
+			"LAST_NAME":"Arbuckle",
+			"FIRST_NAME":"Odie"
+		}
+	}
+]
+----
