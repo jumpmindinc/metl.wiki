@@ -55,7 +55,7 @@ XML Example
 		</data>
 	</item>
 	<item>
-		<name>PERSON</name>		<!-- The second row of entity and attributes -->
+		<name>PERSON</name>	<!-- The second row of entity and attributes -->
 		<data>
 			<GENDER>M</GENDER>
 			<ID>2</ID>
