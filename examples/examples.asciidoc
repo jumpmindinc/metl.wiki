@@ -1,0 +1,10 @@
+== Examples
+Metl comes packaged with a Samples project that has many sample integrations (flows) to demonstrate some of the capabilities of the platform.
+In addition, the following sections of documentation describe how to complete specific types of tasks with Metl.
+
+|===========================================
+|Type|Description|Sample Flows
+|ETL|Extract, Transform, Load|
+|Calling Services|Using external services to integrate data|DB request to WSDL to DB results, WSDL Service Call
+|link:[Creating RESTful Services]|Creating and Hosting REST based services|Service Get All Persons, Service Get All Persons Custom XML, Service Get Person By Id, Service Upsert Persons
+|===========================================
