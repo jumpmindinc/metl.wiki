@@ -35,7 +35,7 @@ simply to make it run stand-alone without the need for predefined database resou
 
 Next, let's look at the Http Request component and its associated properties.
 
-image:images/screenshots/examples/http-request-properties.png[]
+image:images/screenshots/examples/http-request-properties.png[width=350]
 
 Each property above is described in the link:http-request[Http Request] component definition.  For this example, the "HTTP Method" of 
 type "GET" and the "Path" of "/person/getAll" tells the flow to listen for HTTP GET requests to a URL of http://myserver:port/metl/api/ws/person/getAll,
