@@ -12,7 +12,7 @@ the logic of the flow, and then using the Http response component to return the 
 creating the sample REST service above is to create the resource that will be used to gather the person data from the database.
 For this sample, an in memory H2 database will be used and is configured as follows:
 
-image:images/screenshots/examples/sample-database-resource.png[]
+image:images/screenshots/examples/sample-database-resource.png[width=300]
 
 Next, a model must be created to represent the structure of the data of a person.  In this example, the structure of the data
 of a person will be the same in the relational database source and the response of the REST service, so the same model will be
