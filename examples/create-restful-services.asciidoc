@@ -46,7 +46,7 @@ Once the request hits the flow, the "Setup Person" SQL Executor would run and se
 the SQL Executor is finished setting up the database before sending the HTTP request to the RDBMS Reader labeled "Read From Database".  The RDBMS Reader
 component is set up as follows:
 
-image:images/screenshots/examples/rdbms-reader-person-getall.png[]
+image:images/screenshots/examples/rdbms-reader-person-getall.png[width=350]
  
 Note the output model of "Person" and the Sql of "select * from person".  The RDBMS Reader will simply read all rows from the person table and return
 the results based on the Person model.  Once the data has been read from the database, it will be forwarded to the HTTP response component configured
