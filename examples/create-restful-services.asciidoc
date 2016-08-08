@@ -52,7 +52,7 @@ Note the output model of "Person" and the Sql of "select * from person".  The RD
 the results based on the Person model.  Once the data has been read from the database, it will be forwarded to the HTTP response component configured
 as follows:
 
-image:images/screenshots/examples/http-response-properties.png[]
+image:images/screenshots/examples/http-response-properties.png[width=350]
 
 Each property above is described in the link:http-response[Http Response] component definition.  Note the "Input Model" specification of "Person".  
 The HTTP Response component can take two different types of input messages, either Entity based (structured) or Text (unstructured).  If an Entity
