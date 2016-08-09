@@ -28,6 +28,11 @@ absolute path specified in the File based resource
 |Append|Add input data to the end of an existing file
 |Line Terminator|String to append to the end of each line written to the file
 include::../common-properties/encoding.ad[]
+|Get File Name From Message|If selected, the path and file name to be read will be determined by the payload of the
+incoming message.  If this setting is not selected,
+the path and file to be read is based on the File Path property.
+|Param Name For Msg Based File Name|Name of the parameter containing the file to be read.
+|Empty File On No Input|Output an empty file if no input messages occur
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
