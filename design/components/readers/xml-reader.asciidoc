@@ -18,8 +18,9 @@
 |Resource|The file based resource (either local or remote) on which the file to be read resides.
 |link:enabled[Enabled]|
 |link:run-when[Run When]|
-|Expect fully qualified file names in incoming messages|Whether input messages that specify files to read include fully qualified file names, or relative file names
-based on the Relative path to a resource based file parameter.  If checked the component will expect fully qualified file names
+|Get File Name From Message|If selected, the path and file name to be read will be determined by the payload of the
+incoming message.  This option is used frequently with the File Poller component.  If this setting is not selected,
+the path and file to be read is based on the File Path property below.
 |File Path|The relative path and file name for the file to read unless relative path and file name come from the inbound message
 |Tag to find and send, defaults to root|The tag that encloses data to be sent as individual messages
 |Number of read tags to send together|The number of instances of tags from above to be packed into a single message before sending the message
