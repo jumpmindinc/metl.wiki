@@ -17,6 +17,7 @@
 |===========================================
 |Name|Description
 |Resource|The File based resource on which the File Poller should operate
+|link:input-model[Input Model]|
 |link:enabled[Enabled]|
 |link:run-when[Run When]|
 |Get File Pattern From Message|Get the file pattern from an inbound text message versus the File Pattern parameter below.
@@ -24,6 +25,7 @@
 list.  Wildcards (*) can be used.  See examples below.
 |link:cancel-on-no-files.ad[Cancel On No Files]|
 |File Sort Order|Indicates the order files will be reported.
+|Sort Descending|Order the sort in descending order.
 |Files/Msg|The number of file paths that should be published per message.  The default value is 1.
 |Min Files to Poll|Files will not be reported unless at least this number of files are found
 |Max Files to Poll|No more than this number of files will be reported during on execution
