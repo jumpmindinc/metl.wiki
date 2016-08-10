@@ -28,6 +28,7 @@ like the Parse Delimited and Parse Fixed components.
 |Get File Name From Message|If selected, the path and file name to be read will be determined by the payload of the
 incoming message.  This option is used frequently with the File Poller component.  If this setting is not selected,
 the path and file to be read is based on the File Path property below.
+|Must Exist|Whether the file to read must exist for the flow to execute.
 |File Path|The relative path and file of the file to be read.  The relative path and file are concatenated with the 
 absolute path specified in the File based resource.
 |link:rows-per-message[Rows Per Message]|Records in the text file reader are defined by a line of data up
@@ -38,6 +39,7 @@ to the files row delimiter (i.e. <CR> or <CR><LF>)
 |link:archive-on-error-path[Archive On Error Path]|
 |link:encoding[Encoding]|
 |Header Lines to Skip|The number of header lines in the file that should be skipped and not sent to downstream components
+|Send Control Message on EOF|Whether to send a control message after receiving an EOF
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
