@@ -78,3 +78,5 @@ In the example above, the results from the query execution will be mapped to:
 1.  field1 => MYTABLE.FIELD1
 2.  field2 => MYTABLE.FIELD2
 3.  count(*) => OUTPUTMODEL_ENTITY_NAME.OUTPUT_MODEL_ATTRIBUTE_NAME
+
+TIP: If a single result set / query results from several queries using the union operator, only place the sql column hints on the first query's columns, not each set of columns in every sql.
