@@ -71,4 +71,10 @@ binding.variables.containsKey('chainId') && chainId.equals('001')
 CHANGE_TYPE == 'DEL'
 ----
 
+====== Example 5.  Sample groovy expressions for whether a specific entity exists in a given message
+
+----
+ENTITY_NAMES.contains("my_entity_name")
+----
+
 TIP: Note that the expression can explicitly return true or false or can simply evaluate to true or false as shown in the examples above.
