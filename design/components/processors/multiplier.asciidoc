@@ -21,7 +21,7 @@
 |Multiplier Source|The component that provides the multiplier.  I.E. if an inbound record from another component should be multiplied n
 times, the Multiplier Source is the component that would send n records into the Muliplier component.  The Multiplier Source are NOT the 
 messages to be multiplied, but the messages that dictate how many times messgaes from other components will be multiplied.
-include::../rows-per-message.ad[]
+|link:rows-per-message[Rows Per Message]|
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
