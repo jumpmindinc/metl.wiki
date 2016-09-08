@@ -35,6 +35,7 @@ or a combination of an update and insert in either order depending on selections
 |Continue on Error|Whether to continue processing records on a failure and count the error record in the ignore count
 |Batch Mode|Whether to execute the insert and/or update as a transaction allowing rollback capability upon failure (assuming the RDBMS is not an auto 
 commit system) 
+|Create table if missing|Whether to create the target table if it does not exist on the database.
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
