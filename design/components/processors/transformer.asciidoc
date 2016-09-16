@@ -56,6 +56,7 @@ to each.  The following transform functions are available:
 |parseInt()|Parses the string attribute into an Integer
 |parseLong()|Parses the string attribute into a Long
 |parsedate(pattern)|Parses the string into a Date based on the pattern.  See <<date-format-expression>> for details on the parse pattern
+|replace(searchString,replacement)|Find and replace searchString with replacement. Tip: You can chain replace() calls. e.g., replace("1","a").replace("2","b")
 |right(length)|Truncates the attribute to the right-most length digits
 |rpad(padChar,length)|Right pads the attribute with length padChar characters
 |sequence(seedValue, incrementValue, breakField)|Increments a sequence by incrementValue starting at seedValue.  Restarts at seedValue when breakField changes.  breakField is an attribute name for the current entity record.
