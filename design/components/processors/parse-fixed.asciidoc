@@ -20,7 +20,7 @@
 |link:enabled[Enabled]|
 |Delimiter|The character that represents the delimiter in the inbound text message
 |Quote |The character that is used to quote string text in the inbound text message
-include::../common-properties/encoding.ad[]
+|link:encoding[Encoding]|
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|

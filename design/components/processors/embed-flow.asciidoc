@@ -1,5 +1,5 @@
-[id="call-flow",reftext="Call Flow"]
-===== Text Constant
+[id="embed-flow",reftext="Embed Flow"]
+===== Embed Flow
 [cols="<25%h,<75%"]
 |===========================================
 |Icon|image:images/icons/metl-flow-48X48-color.png[]

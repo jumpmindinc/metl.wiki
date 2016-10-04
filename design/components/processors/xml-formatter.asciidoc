@@ -1,7 +1,7 @@
 ===== XML Formatter
 [cols="<25%h,<75%"]
 |===========================================
-|Icon|image:images/icons/xmlformatter.png[]
+|Icon|image:images/icons/metl-xml-formatter-out-48x48-color.png[]
 |Description|The XML Formatter component takes an inbound model based message and formats into an xml formatted text message.
    
 |Inbound Message Type|Model Based Message
