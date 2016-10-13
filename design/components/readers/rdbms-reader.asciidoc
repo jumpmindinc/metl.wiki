@@ -63,6 +63,8 @@ where
 In the example above, the SQL Reader query will be run for each input record within each input message.
 Each time the query is run, field3 will be restricted by the incoming row's INPUT_MODEL_ENTITY_NAME.INPUT_MODEL_ATTRIBUTE field. 
 
+TIP: All parameters in the sql statement should be prefixed with a colon.  Parameters prefixed with a colon will use a prepared statement parameter to execute the query with the parameter.  Using the deprecated $(parameter_name) will use string substitution versus a prepared statement parameter and is not recommended.
+
 [id="rdbms-reader-example-2",reftext="Example 2"]
 ====== Example 2.  Using Hints to Map to the Output Model
 ----
