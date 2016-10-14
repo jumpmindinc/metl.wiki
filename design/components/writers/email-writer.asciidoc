@@ -1,5 +1,5 @@
 [id="email-writer",reftext="Email Writer"]
-===== RDBMS Writer
+===== Email Writer
 [cols="<25%h,<75%"]
 |===========================================
 |Icon|image:images/icons/metl-email-48x48-color.png[]
