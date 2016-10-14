@@ -27,7 +27,7 @@ to downstream component(s).  Records may be deduped by Entity (full record) or A
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
-|link:Shared[Shared]|
+
 |===========================================
 
 ====== Component Editor

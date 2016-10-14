@@ -32,5 +32,5 @@ for use in your script.
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
-|link:Shared[Shared]|
+
 |===========================================

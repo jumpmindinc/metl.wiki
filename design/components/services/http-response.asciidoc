@@ -25,7 +25,7 @@ is specified and the flow is formatting the outbound message as part of the flow
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
-|link:Shared[Shared]|
+
 |===========================================
 
 [id="http-response-example-1",reftext="Example 1"]

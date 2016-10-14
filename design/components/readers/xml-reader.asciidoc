@@ -27,5 +27,5 @@ the path and file to be read is based on the File Path property below.
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
-|link:Shared[Shared]|
+
 |===========================================

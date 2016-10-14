@@ -29,7 +29,7 @@ another source component.
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
-|link:Shared[Shared]|
+
 |===========================================
 
 TIP:  Ensure Lookup Key Attribute and Replacement Key Attribute are of the same data type, or the lookup will not work.  I.E. model based messages are passed into the lookup component.  These two keys must have the same data type in order to compare properly.

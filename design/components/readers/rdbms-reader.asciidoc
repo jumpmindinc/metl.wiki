@@ -46,7 +46,7 @@ before they are placed in the output model format
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
-|link:Shared[Shared]|
+
 |===========================================
 
 [id="rdbms-reader-example-1",reftext="Example 1"]

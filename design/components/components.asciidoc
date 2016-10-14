@@ -48,6 +48,7 @@ The following table shows a list of available components.
 |image:images/icons/metl-binary-writer-48x48-color.png[]|link:binary-file-writer[Binary File Writer]|Data needs write to a binary file
 |image:images/icons/metl-writer-48x48-color.png[]|link:rdbms-writer[RDBMS Writer]|Data needs written to a relational database
 |image:images/icons/metl-sql-execute-48x48-color.png[]|link:sql-executor[SQL Executor]|Data needs written to or deleted from a database using a specific sql statement
+|image:images/icons/metl-email-48x48-color.png[]|link:email-writer[Email Writer]|An email needs to be sent
 |image:images/icons/metl-text-writer-48x48-color.png[]|link:text-file-writer[Text File Writer]|Data needs written to a text based file
 |image:images/icons/metl-zip-48x48-color.png[]|link:zip[Zip]|Data needs to be put in a compressed file 
 3+|Services

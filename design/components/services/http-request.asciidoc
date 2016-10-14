@@ -33,7 +33,7 @@ as a parameter.
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
-|link:Shared[Shared]|
+
 |===========================================
 
 [id="http-request-example-1",reftext="Example 1"]

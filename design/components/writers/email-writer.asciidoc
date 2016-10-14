@@ -1,0 +1,37 @@
+[id="email-writer",reftext="Email Writer"]
+===== RDBMS Writer
+[cols="<25%h,<75%"]
+|===========================================
+|Icon|image:images/icons/metl-email-48x48-color.png[]
+|Use When|An email needs to be sent
+|Samples|Detect a situation or business event where someone needs to be notified.
+|Description|The Email Writer is used to send one or multiple emails to one or multiple recipients.
+
+The Email Writer can take one or more input messages.  The writer will be executed according to the 'Run When' setting.  Depending on the setting and the type of input message the email settings (subject, body, to ...) that have tokens will be filled out. 
+
+|Inbound Message Type|Any
+|Output Message Type|Text Based Message
+|===========================================
+
+====== Parameters
+
+[options="header" cols="<25%,<75%"]
+|===========================================
+|Name|Description
+|Resource|An mail server session.  If this is left blank, then the global mail server session will be used  
+|link:input-model[Input Model]|
+|link:enabled[Enabled]|
+|Subject|The subject line for the email.  This can be templated
+|Body|The body text for the email.  This can be templated
+|FROM:|The from line for the email.  If this is not set, the value will be used that is configured in the resource
+|TO:|The TO line for the email.  This can be templated.  The TO values can also be provided from a source step
+|CC:|The CC line for the email.  This can be templated.  The CC values can also be provided from a source step
+|BCC:|The BCC line for the email.  This can be templated.  The BCC values can also be provided from a source step
+|Source Step For Email Addresses|This is optional.  If the recipients come from a database or source file this can be used to feed them to the component
+|Source Step Email Addresses Type|How to use the source recipients.  Values can be TO, CC, and BCC
+|One Email per Recipient|Setting that indicates if multiple emails should be sent or just one
+|Run When|When this component should send email
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+|===========================================

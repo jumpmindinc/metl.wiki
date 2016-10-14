@@ -30,5 +30,5 @@ If this setting is not selected, the path and file to be read is based on the Fi
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
-|link:Shared[Shared]|
+
 |===========================================

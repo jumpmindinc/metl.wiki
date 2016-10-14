@@ -28,6 +28,6 @@ be specified as a path only, and the target file names will be derived from the 
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
-|link:Shared[Shared]|
+
 |===========================================
 

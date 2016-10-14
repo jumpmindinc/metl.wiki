@@ -25,5 +25,5 @@ messages to be multiplied, but the messages that dictate how many times messgaes
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
-|link:Shared[Shared]|
+
 |===========================================

@@ -26,7 +26,7 @@ If not set, the output model will not contain entities/attributes that are not m
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
-|link:Shared[Shared]|
+
 |===========================================
 
 ====== Component Editor

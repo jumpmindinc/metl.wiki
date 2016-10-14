@@ -39,7 +39,7 @@ commit system)
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
-|link:Shared[Shared]|
+
 |===========================================
 IMPORTANT: Specifying both a Catalog and Schema, the flow will only use the Catalog value and ignore the Schema
 Specifying 'Fallback to insert...' has no affect unless 'Update rows first...' is also selected
