@@ -4,7 +4,7 @@
 |===========================================
 |Icon|image:images/icons/metl-email-48x48-color.png[]
 |Use When|An email needs to be sent
-|Samples|Detect a situation or business event where someone needs to be notified.
+|Samples|You have a situation or business event where someone needs to be notified via email.
 |Description|The Email Writer is used to send one or multiple emails to one or multiple recipients.
 
 The Email Writer can take one or more input messages.  The writer will be executed according to the 'Run When' setting.  Depending on the setting and the type of input message the email settings (subject, body, to ...) that have tokens will be filled out. 
