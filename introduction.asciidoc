@@ -10,15 +10,14 @@ by the existing Metl infrastructure.
 === Overview
 
 Metl is a web application. 
-It can be deployed as a web application archive (war) file under an existing Servlet container (Tomcat, JBoss, 
-Websphere, etc.) or can be deployed stand-alone as a war file deployed under a bundled Jetty Servlet container.  
+It can be deployed as a web application archive (war) file to an application server (i.e. Tomcat, JBoss, 
+Websphere) or can be deployed stand-alone as a war file deployed under a bundled Jetty Servlet container.  
 See link:installation[installation] section for details.
 
-Once installed, the web application (agent) is accessed via a web browser and is used to 
+Once installed, the web application is accessed via a web browser and is used to 
 link:design[design], link:deploy[deploy] and link:manage[manage] integrations.
 
-Integrations can be grouped or packaged into one or more projects.  Projects are a means to logically group integrations
-together in some logical way.  As an example, a project might contain all of the integrations in or out of a specific system. 
+Integrations can be grouped or packaged into one or more projects.  Projects are a means to logically group integrations together in some logical way.  As an example, a project might contain all of the integrations in or out of a specific system. 
 See link:projects[projects] for additional details.   
 
 Projects contain Flows, Models and Resources.  
