@@ -21,14 +21,12 @@ Integrations can be grouped or packaged into one or more projects.  Projects are
 together in some logical way.  As an example, a project might contain all of the integrations in or out of a specific system. 
 See link:projects[projects] for additional details.   
 
-Each project has a set of Resources, Models and Flows.  Resources represent connections to physical endpoints where data is 
-read from or written to.  The following resource types are available in Metl:
+Each project has a set of Resources, Models and Flows.  Resources represent connections to physical endpoints where data is read from or written to.  The following resource types are available in Metl:
 
-* Database - A jdbc connection to a jdbc compliant relational database  
-* FTP - An FTP connection to a file system
-* SFtp - An SFtp connection to a file system
-* Local File System - A connection to a local file system
-* Web Resource  - An HTTP connection to REST or SOAP based services
+* Database - A JDBC connection to a JDBC compliant relational database  
+* Directories - Connections to file systems.  Local, FTP, SFTP and SMB are all supported
+* HTTP Resource  - An HTTP connection to REST or SOAP based services
+* Mail Session - An SMTP connection that can be used to send and receive email
 
 See link:resources[resources] for additional details.
 
