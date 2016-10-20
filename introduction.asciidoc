@@ -23,18 +23,17 @@ See link:projects[projects] for additional details.
 
 Projects contain Flows, Models and Resources.  
 
-*Flows* - The integrations themselves.  That is, flows allow the definition of data be retrieved from source systems, transformed, and 
+*Flows* are the integrations themselves.  That is, flows allow the definition of data be retrieved from source systems, transformed, and 
 written to target systems.  Flows are graphical in nature and allow the developer to configure data movement.  
 
 Flows are constructed of components connected by links that describe the path of data through the flow.  The are various components available, and custom components can be built and integrated in to the existing Metl infrastructure.  
 
 See link:flows[flows] for additional details.
 
-*Models* - Data integrated with Metl can be structured or unstructured data.  When dealing with Structured data, the structured
-data can be defined by modeling the data.  Metl Models allow you to describe that structured data.  Models can either be relational
-or hierarchical in nature.  See link:models[models] for additional details.
+*Models* provide structure to your data.  When dealing with Structured data, the structured
+data can be defined by modeling the data.  Metl Models allow you to describe that structured data.  Models can either be relational or hierarchical in nature.  See link:models[models] for additional details.
 
-*Resources* - Represent connections to physical endpoints where data is read from or written to.  The following resource types are available in Metl:
+*Resources* represent connections to physical endpoints where data is read from or written to.  The following resource types are available in Metl:
 
 * _Database_ - A JDBC connection to a JDBC compliant relational database  
 * _Directories_ - Connections to file systems.  Local, FTP, SFTP and SMB are all supported
