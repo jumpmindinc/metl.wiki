@@ -1,35 +1,23 @@
 
 === Projects
 
-Integrations can be grouped or packaged into one or more projects.  Projects are a means to logically group integrations together in some logical way.  As an example, a project might contain all of the integrations in or out of a specific system. 
+Projects are a means to group integrations together in some logical way.  As an example, a project might contain all of the integrations in or out of a specific system. 
 
-Configuration for a project can be exported and imported, and the exported file can be version controlled with your tool of choice.  In order to manage projects, click the "Project" - "Manage" menu item in the Navigation pane and the Project Maintenance dialog will be displayed in the content pane as shown below.
+A new project can be added via the menu.  
 
 image:images/screenshots/design/projects.png[]
 
-From the Project Maintenance dialog, the following actions can be completed:
-
-* *Open Project* - Opens the current project and displays it in the Navigation pane
-* *New Project* - Create a new, blank project
-* *New Version* - Create a new version of an existing project
-* *Edit* - Edit the name or description of a project
-* *Remove* - Delete a project
-
 ==== Versions
 
-Projects can be versioned.  Clicking the New Version button in the Project Maintenance dialog will create a new version of the
-selected project.  Typically, a new version of the project is created anytime a change is deployed to a production environment
-and you want the ability to track the versions that have been deployed on different dates.  Expanding the project in the Project
-Maintenance dialog will display the versions of a project as shown below.  Any version of a project can be opened in the navigation
-panel by selecting the version and clicking "Open".  If the high level project row is opened, the latest version of the project 
-will be opened.
+Projects can have multiple versions.  When a project is first created it has a 1.0.0 version.  Versions can be renamed.  After a specific version is deployed, then a new version should be created from the deployed version.
+
+A project is versioned by selecting the source version and then selecting the _Edit_ _Copy_ option from the menu.
 
 image:images/screenshots/design/projects-versions.png[]
 
 ==== Import/Export
 
-Project configuration can be exported and imported, and the exported file can be version controlled with your tool
-of choice.  To export a project configuration, click on the project in the navigation pane and then
+Project configuration can be exported and imported, and the exported file can be version controlled with your tool of choice.  To export a project configuration, click on the project in the navigation pane and then
 click "Project" = "Export".  An SQL script file will be generated and downloaded that contains all of the configuration 
 for the project.  
 
