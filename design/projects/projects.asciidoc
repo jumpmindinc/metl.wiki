@@ -15,13 +15,14 @@ A project is versioned by selecting the source version and then selecting the _E
 
 image:images/screenshots/design/projects-versions.png[]
 
+
+==== Project Version Dependencies
+One project version can be dependent on another project version.  A project dependency can be added with _File_ _New_ _Project Dependency_.  When a project is dependent on another it gains access to Resources, Models and Flows in the child project.  A good use case for adding Project Dependencies is for sharing common resources.
+
 ==== Import/Export
 
-Project configuration can be exported and imported, and the exported file can be version controlled with your tool of choice.  To export a project configuration, click on the project in the navigation pane and then
-click "Project" = "Export".  An SQL script file will be generated and downloaded that contains all of the configuration 
-for the project.  
+Project configuration can be exported and imported.  Use _File_ _Export..._ and _File_ _Import..._.  The export is to a JSON file.  Import and Export are used to migrate from one environment to another or to backup your configuration.
 
-In order to Import a project configuration, execute the downloaded SQL script in the Explorer tab against the configured
-Metl database.
+Also note that a subset of your project can be exported if need be.
 
 image:images/screenshots/design/projects-import-export.png[]
