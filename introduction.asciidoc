@@ -30,8 +30,7 @@ Flows are constructed of components connected by links that describe the path of
 
 See link:flows[flows] for additional details.
 
-*Models* provide structure to your data.  When dealing with Structured data, the structured
-data can be defined by modeling the data.  Metl Models allow you to describe that structured data.  Models can either be relational or hierarchical in nature.  See link:models[models] for additional details.
+*Models* provide structure to your data.  When dealing with structured data, the data can be defined by modeling.  Metl Models allow you to describe your data.  Models can either be relational or hierarchical in nature.  See link:models[models] for additional details.
 
 *Resources* represent connections to physical endpoints where data is read from or written to.  The following resource types are available in Metl:
 
