@@ -21,7 +21,18 @@ Integrations can be grouped or packaged into one or more projects.  Projects are
 together in some logical way.  As an example, a project might contain all of the integrations in or out of a specific system. 
 See link:projects[projects] for additional details.   
 
-Each project has a set of Resources, Models and Flows.  
+Projects contain Flows, Models and Resources.  
+
+*Flows* - The integrations themselves.  That is, flows allow the definition of data be retrieved from source systems, transformed, and 
+written to target systems.  Flows are graphical in nature and allow the developer to configure data movement.  
+
+Flows are constructed of components connected by links that describe the path of data through the flow.  The are various components available, and custom components can be built and integrated in to the existing Metl infrastructure.  
+
+See link:flows[flows] for additional details.
+
+*Models* - Data integrated with Metl can be structured or unstructured data.  When dealing with Structured data, the structured
+data can be defined by modeling the data.  Metl Models allow you to describe that structured data.  Models can either be relational
+or hierarchical in nature.  See link:models[models] for additional details.
 
 *Resources* - Represent connections to physical endpoints where data is read from or written to.  The following resource types are available in Metl:
 
@@ -31,17 +42,6 @@ Each project has a set of Resources, Models and Flows.
 * _Mail Session_ - An SMTP connection that can be used to send and receive email
 
 See link:resources[resources] for additional details.
-
-*Models* - Data integrated with Metl can be structured or unstructured data.  When dealing with Structured data, the structured
-data can be defined by modeling the data.  Metl Models allow you to describe that structured data.  Models can either be relational
-or hierarchical in nature.  See link:models[models] for additional details.
-
-*Flows* - The integrations themselves.  That is, flows allow the definition of data be retrieved from source systems, transformed, and 
-written to target systems.  Flows are graphical in nature and allow the developer to configure data movement.  See 
-link:flows[flows] for additional details.
-
-*Components* - Flows are constructed of components connected by links that describe the path of data through the flow.  The are various 
-components available, and custom components can be built and integrated in to the existing Metl infrastructure.  
 
 === Why Metl?
 
