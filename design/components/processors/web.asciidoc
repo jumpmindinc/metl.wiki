@@ -1,5 +1,5 @@
 [id="web",reftext="Web"]
-===== Web
+===== Web Request
 [cols="<25%h,<75%"]
 |===========================================
 |Icon|image:images/icons/metl-web-48x48-color.png[]
@@ -22,7 +22,7 @@ it into an xml formatted text message.
 
 [options="header" cols="<25%,<75%"]
 |===========================================
-|Resource|A web (http url) resource where the service resides and can be called 
+|Resource|An Http resource where the service resides and can be called 
 |link:enabled[Enabled]|
 |link:run-when[Run When]|
 |Append to URL|Text that will be appended to to the Connection url forming the base url for the web service call
@@ -30,6 +30,8 @@ it into an xml formatted text message.
 the inbound message.  If 'Provided" the body of the web service request message will come from the Body Text parameter
 |Body Text|If the Body From parameter is 'Provided', this parameter is used to specify the body of the text message for the 
 web service request
+|Http Headers|A list of line feed separated Http Headers that will be passed in the web request.  The name value pairs should be separated by a colon (:).
+|Http Parameters|A list of line feed separated Http Parameters that will be passed on the URL of the web request.  The name value pairs should be separated by a colon (:).
 |Parameter replacement|
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
