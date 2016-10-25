@@ -20,6 +20,7 @@ The following table shows a list of available components.
 |image:images/icons/metl-content-router-48x48-color.png[]|link:content-router[Content Router]|Content within a message needs to be routed to different downstream components in the existing flow
 |image:images/icons/metl-deduper-48x48-color.png[]|link:deduper[DeDupe]|Input model based records must be deduplicated before being sent to downstream components
 |image:images/icons/metl-delay-48x48-color.png[]|link:delay[Delay]|A delay is needed when sending data between components
+|image:images/icons/testtube-green-48.png[]|link:deserializer[Deserializer]|A component that will parse XML or JSON to a Model
 |image:images/icons/metl-execute-48x48-color.png[]|link:execute[Execute]|There is a need to execute an operating system command as part of a flow
 |image:images/icons/metl-file-util-48x48-color.png[]|link:file-util[File Util]|Files need to be renamed, copied, moved or deleted
 |image:images/icons/metl-delimitedformatter-out-48x48-color.png[]|link:format-delimited[Format Delimited]|Model based data needs to be formatted into delimited text
@@ -36,13 +37,14 @@ The following table shows a list of available components.
 |image:images/icons/metl-fixed-length-48x48-color.png[]|link:parse-fixed[Parse Fixed]|An inbound text message in a fixed length text format needs to be parsed into a model based message structure
 |image:images/icons/metl-xml-formatter-in-48x48-color.png[]|link:parse-xml[Parse XML]|An inbound text message in xml text format needs to be parsed into a model based message structure
 |image:images/icons/metl-script-48x48-color.png[]|link:script[Script]|A custom action should be performed that can be written using Groovy
+|image:images/icons/testtube-orange-48.png[]|link:serializer[Serializer]|A component that will format an entity to XML or JSON
 |image:images/icons/metl-sequencing-48x48-color.png[]|link:sequence[Sequence]|A sequence number needs to be created for a given attribute in a model based record, and the starting value of the sequence can be derived by an sql statement.
 |image:images/icons/metl-sorter-48x48-color.png[]|link:sorter[Sorter]|Data within a model based message needs to be sorted by one of the attributes within the model
 |image:images/icons/metl-temp-rdbms-48x48-color.png[]|link:temp-rdbms[Temp RDBMS]|Entity message data needs to be staged and queried using SQL.
 |image:images/icons/metl-regex-replace-48x48-color.png[]|link:text-replace[Text Replace]|A piece of text in a text based message needs replaced with alternate text
 |image:images/icons/metl-transform-48x48-color.png[]|link:transformer[Transformer]|An attribute in a model based message needs transformed in one way or another (trim, substring, constants, etc.)
 |image:images/icons/metl-union-48x48-color.png[]|link:union[Union]|Inbound messages need to be combined into a single message and then sent to downstream components. 
-|image:images/icons/metl-web-48x48-color.png[]|link:web[Web]|A web service (either REST or WSDL) needs to be called to perform an action such as retrieving or writing data
+|image:images/icons/metl-web-48x48-color.png[]|link:web[Web Request]|A web service (either REST or WSDL) needs to be called to perform an action such as retrieving or writing data
 |image:images/icons/metl-xslt-48x48-color.png[]|link:xslt-processor[XSLT Processor]|XSLT needs applied to a set of input data in order to transform it into a given output format
 3+|Writers
 |image:images/icons/metl-binary-writer-48x48-color.png[]|link:binary-file-writer[Binary File Writer]|Data needs write to a binary file
