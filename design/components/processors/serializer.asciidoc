@@ -22,7 +22,6 @@
 |Structure|Options for how to format the document.  Options are: BY_TABLE and BY_INBOUND_ROW
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
-|link:inbound-queue-capacity[Inbound Queue Capacity]
-
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
 |===========================================
 
