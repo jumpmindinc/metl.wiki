@@ -4,17 +4,18 @@ a flow and deploying it to one of the configured agents.  Metl comes with severa
 of RESTful services.  The samples can be reviewed and run from the Samples project.
 
 The core of Metl's service capabilities come from the link:http-request[Http Request] and link:http-response[Http Response] 
-components.  These component definitions can be reviewed in the link:components[Components] section of the documentation. 
+components.   
 
-The following shows the steps needed to create and host a REST service that lists all persons from a relational database.
+Following are instructions on how to create and host a REST service that lists all persons from a relational database.
 Metl REST services are created by configuring a Metl flow to accept the Http request, using other components to complete 
-the logic of the flow, and then using the Http response component to return the results to the caller.  The first step in 
-creating the sample REST service above is to create the resource that will be used to gather the person data from the database.
+the logic of the flow, and then using the Http response component to return the results to the caller.  
+
+The first step in creating the sample REST service is to create the resource that will be used to gather the person data from the database.
 For this sample, an in memory H2 database will be used and is configured as follows:
 
 image:images/screenshots/examples/sample-database-resource.png[width=350]
 
-Next, a model must be created to represent the structure of the data of a person.  In this example, the structure of the data
+Next, a model must be created to represent a person.  In this example, the structure of the data
 of a person will be the same in the relational database source and the response of the REST service, so the same model will be
 used for both.  Different models for each could be used and mapped within the flow, but for this sample, we'll keep things simple.
 The person model looks as follows:
@@ -48,19 +49,19 @@ component is set up as follows:
 
 image:images/screenshots/examples/rdbms-reader-person-getall.png[width=350]
  
-Note the output model of "Person" and the Sql of "select * from person".  The RDBMS Reader will simply read all rows from the person table and return
-the results based on the Person model.  Once the data has been read from the database, it will be forwarded to the HTTP response component configured
+Note the output model of "Person" and the Sql of `select * from person`.  The RDBMS Reader will simply read all rows from the person table and return
+the results based on the Person model.  Once the data has been read from the database, it will be forwarded to the link:serializer[Serializer] component configured
 as follows:
+
+image:images/screenshots/examples/serializer-properties.png[width=350]
+
+Now that the response has been formatted it send to the link:http-response[Http Response] configured as follows: 
 
 image:images/screenshots/examples/http-response-properties.png[width=350]
 
-Each property above is described in the link:http-response[Http Response] component definition.  Note the "Input Model" specification of "Person".  
-The HTTP Response component can take two different types of input messages, either Entity based (structured) or Text (unstructured).  If an Entity
-based messages is passed to the HTTP Response component, an input model must be specified that tells the component what type of entity message to expect.  
-If an entity based message is passed in and an input model is specified, Metl will attempt to automatically marshal the payload of the entity based inbound message 
-into a json or xml outbound message depending on the "Accept" header of the inbound HTTP Request.
+Each property above is described in the link:http-response[Http Response] component definition.  
 
-The following shows the results of a GET request to the service with an "Accept" header of "appliation/xml".
+The following shows the results of a GET request to the service with an `Accept` header of `application/xml`.
 ----
 <ArrayList>
 	<item>
@@ -85,7 +86,7 @@ The following shows the results of a GET request to the service with an "Accept"
 	...
 </ArrayList>
 ----
-With an "Accept" header of "application/json", the result would look as follows:
+With an `Accept` header of `application/json`, the result would look as follows:
 ----
 [
    {
@@ -112,13 +113,17 @@ With an "Accept" header of "application/json", the result would look as follows:
 ]
 ----
 
-If different xml or json formatting is desired, the flow can be configured to format entity based data into xml or json using
-the XML Formatter or JSON formatter and the resulting text messages from the formatters can be passed to the HTTP Response component.
-The HTTP Response component will return the pre-formatted text (xml, json, or other) accordingly.  
+If different XML or JSON formatting is desired, the flow can be configured to format entity based data into XML or JSON using
+the XML Formatter or custom scripts and the resulting text messages from the formatters can be passed to the HTTP Response component.
+The HTTP Response component will return the pre-formatted text (XML, JSON, or other) accordingly.  
 
 TIP: If the flow formats its own output, the HTTP Response component should be configured to communicate the content-type to the caller.
-This can be done by setting the HTTP Response "Content Type" accordingly (i.e. applicatin/xml, etc.)
+This can be done by setting the HTTP Response "Content Type" accordingly (i.e. application/xml, etc.)
 
 In order for a REST service flow to be used (run), it must be deployed to an existing Metl agent.  See the link:Deploy[Deploy] section
 for details on creating agents and deploying flows.
+
+To test the flow in the design mode, use the Run button and the flow will be auto-deployed to the design agent and a user interface will be presented for testing the web services.
+
+image:images/screenshots/examples/test-webservices.png[width=600]
 

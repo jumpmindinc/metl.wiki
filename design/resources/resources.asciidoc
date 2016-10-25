@@ -2,8 +2,11 @@
 === Resources
 
 Resources represent connections to physical end-points where data is 
-read from or written to.  The following resource types are available in Metl:
-  
+read from or written to.  A resource is configurable per environment (agent). This allows a flow to be tested against a 
+resource configured for testing and then deployed to an agent with resources configured for production.
+
+
+The following resource types are available in Metl:  
 * link:sql-database[Database] - A JDBC connection to a JDBC compliant relational database  
 * link:ftp[FTP] - An FTP connection to a file system
 * link:sftp[SFTP] - An SFTP connection to a file system
