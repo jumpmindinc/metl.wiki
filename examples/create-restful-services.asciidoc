@@ -125,5 +125,5 @@ for details on creating agents and deploying flows.
 
 To test the flow in the design mode, use the Run button and the flow will be auto-deployed to the design agent and a user interface will be presented for testing the web services.
 
-image:images/screenshots/examples/test-webservices.png
+image:images/screenshots/examples/test-webservices.png[]
 
