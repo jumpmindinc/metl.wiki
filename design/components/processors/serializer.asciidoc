@@ -1,0 +1,28 @@
+[id="serializer",reftext="Serializer"]
+===== Serializer
+[cols="<25%h,<75%"]
+|===========================================
+|Icon|image:images/icons/testtube-orange-48.png[]
+|Use When|An entity message needs to be automatically formatted to JSON or XML
+|Samples|Format a model object to JSON prior to sending to an link:http-response(Http Response) for a web service
+|Description|Formats entity messages based on the input model
+   
+|Inbound Message Type|Model Based Message
+
+|===========================================
+
+====== Parameters
+
+[options="header" cols="<25%,<75%"]
+|===========================================
+|Name|Description
+|link:input-model[Input Model]
+|link:enabled[Enabled]
+|Format|Can have values of AUTOMATIC, JSON or XML.  Default is AUTOMATIC.  If AUTOMATIC is chosen, then the serializer will attempt to look at the flow parameters to determine what format should be used.  If an Http Request started the flow, then the Accept header, the Content-Type header and the format parameter will all be inspected in order to determine the type.
+|Structure|Options for how to format the document.  Options are: BY_TABLE and BY_INBOUND_ROW
+|link:log-input[Log Input]
+|link:log-output[Log Output]
+|link:inbound-queue-capacity[Inbound Queue Capacity]
+
+|===========================================
+
