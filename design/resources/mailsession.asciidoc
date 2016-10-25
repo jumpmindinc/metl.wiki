@@ -1,0 +1,18 @@
+
+==== Mail Session
+
+A Mail Session is typically used in conjunction with the Email Writer component.  The following settings are available for Mail Sessions.
+
+[options="header" cols="<25%,<75%"]
+|===========================================
+|Setting|Description
+|Transport|Choose one of the following: SMTP, SMTPS, or MOCK_SMTP.  MOCK_SMTP publishes to an in memory SMTP server for testing purposes
+|Hostname|The name of the server
+|Port Number|The server port to use. Defaults to 25
+|Use TLS|Whether to use transport layer security.  Defaults to false
+|Use Auth|Enables authorization.  Defaults to false
+|Username|If Use Auth is true, the user name to be used to authenticate requests sent to this resource
+|Password|If Use Auth is true, the password to be used to authenticate requests sent to this resource
+|From Address|The from address to use if it isn't specified in the component
+|===========================================
+
