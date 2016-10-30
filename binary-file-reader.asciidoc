@@ -15,7 +15,7 @@ below, or can be specified in the payload of the inbound message.
 |Output Message Type|Binary Based Message
 |===========================================
 
-====== Parameters
+====== Properties
 
 [options="header" cols="<25%,<75%"]
 |===========================================

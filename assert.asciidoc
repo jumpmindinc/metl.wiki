@@ -13,7 +13,7 @@ The Assert can check for a specified number of messages by the various types or 
 |Output Message Type|Any Message Type
 |===========================================
 
-====== Parameters
+====== Properties
 
 [options="header" cols="<25%,<75%"]
 |===========================================

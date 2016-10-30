@@ -12,7 +12,7 @@ another source component.
 |Output Message Type|Model Based Message
 |===========================================
 
-====== Parameters
+====== Properties
 
 [options="header" cols="<25%,<75%"]
 |===========================================

@@ -11,7 +11,7 @@ hosted by the Metl server
 |Output Message Type|Any
 |===========================================
 
-====== Parameters
+====== Properties
 
 [options="header" cols="<25%,<75%"]
 |===========================================

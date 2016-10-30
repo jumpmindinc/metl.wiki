@@ -13,7 +13,7 @@ The Email Writer can take one or more input messages.  The writer will be execut
 |Output Message Type|Text Based Message
 |===========================================
 
-====== Parameters
+====== Properties
 
 [options="header" cols="<25%,<75%"]
 |===========================================

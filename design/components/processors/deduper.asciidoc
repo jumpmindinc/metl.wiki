@@ -14,7 +14,7 @@ to downstream component(s).  Records may be deduped by Entity (full record) or A
 |Output Message Type|Model Based Message
 |===========================================
 
-====== Parameters
+====== Properties
 
 [options="header" cols="<25%,<75%"]
 |===========================================

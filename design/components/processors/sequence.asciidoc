@@ -14,7 +14,7 @@ that comes into the component gets an incremented sequence number placed in the 
 |Output Message Type|Model Based Message
 |===========================================
 
-====== Parameters
+====== Properties
 
 [options="header" cols="<25%,<75%"]
 |===========================================

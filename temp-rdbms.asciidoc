@@ -13,7 +13,7 @@ If the link:run-when[Run When] parameter is configured to 'PER UNIT OF WORK', on
 |Output Message Type|Model Based Message
 |===========================================
 
-====== Parameters
+====== Properties
 
 [options="header" cols="<25%,<75%"]
 |===========================================

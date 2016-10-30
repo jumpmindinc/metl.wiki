@@ -10,7 +10,7 @@
 |Inbound Message Type|Any Message Type
 |===========================================
 
-====== Parameters
+====== Properties
 
 [options="header" cols="<25%,<75%"]
 |===========================================

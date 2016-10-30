@@ -17,7 +17,7 @@ like the Parse Delimited and Parse Fixed components.
 |Output Message Type|Text Based Message
 |===========================================
 
-====== Parameters
+====== Properties
 
 [options="header" cols="<25%,<75%"]
 |===========================================

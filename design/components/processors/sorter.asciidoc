@@ -15,7 +15,7 @@ NOTE: Using the entity/attribute sort option will use an H2 database to load the
 |Output Message Type|Model Based Message
 |===========================================
 
-====== Parameters
+====== Properties
 
 [options="header" cols="<25%,<75%"]
 |===========================================

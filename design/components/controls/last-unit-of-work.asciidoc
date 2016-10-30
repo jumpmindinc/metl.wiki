@@ -12,7 +12,7 @@ message is forwarded to the remaining downstream components.
 |Output Message Type|Model Based Message
 |===========================================
 
-====== Parameters
+====== Properties
 
 [options="header" cols="<25%,<75%"]
 |===========================================
