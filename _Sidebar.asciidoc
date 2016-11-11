@@ -15,4 +15,4 @@
 . link:Admin[Admin]
 . link:Examples[Examples]
 .. link:create-restful-services[Creating RESTful Services]
-. link:design[Advanced]
+. link:advanced[Advanced]
