@@ -7,6 +7,5 @@ The Metl configuration is by default stored in a local H2 database on the applic
 
 image::images/diagrams/metl_erd.png[METL ERD]
 
-Todo: Document model.
 
 
