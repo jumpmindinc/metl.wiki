@@ -4,4 +4,4 @@ Selecting "About" in the Admin navigation panel shows information about the runn
 
 image:images/screenshots/admin/admin-about.png[]
 
-The log file can be filtered or downloaded by using the appropriate fields on the logging screen.
+Clicking the "Garbage Collect" button will force Java garbage collection to run for Metl processes.  This will force memory (heap) cleanup.
