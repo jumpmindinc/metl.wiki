@@ -2,6 +2,6 @@
 
 Selecting "About" in the Admin navigation panel shows information about the running Metl instance as shown below.
 
-image:images/screenshots/admin/about/admin-about.png[]
+image:images/screenshots/admin/admin-about.png[]
 
 The log file can be filtered or downloaded by using the appropriate fields on the logging screen.
