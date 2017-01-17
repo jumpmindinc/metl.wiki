@@ -34,8 +34,10 @@ In the tabular representation, the following data is available:
 |Thread|The number of threads that were used when running the component
 |Status|The completion status of the component.  Either "DONE", "ERROR", or "CANCEL".  If "DONE", the component completed all of its
 work successfully.  If "ERROR", the component finished in error.  If "CANCEL" the component was cancelled before it could complete its work
-|Msgs Rcvd|The number of messages this component received during the run of the flow.
+|Msgs Rcvd|The number of messages this component received during the run of the flow
+|Payload Rcvd|The number of records this component received (across messages) during the run of the flow
 |Msgs Sent|The number of messages this component sent during the run of the flow
+|Payload Sent|The number of records this component sent during the run of the flow
 |Entities Prcd|The number of entities processed (if the component takes a model based inbound message)
 |Start|The start run time of the component
 |End|The end run time of the component
