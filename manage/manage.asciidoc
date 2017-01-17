@@ -15,9 +15,15 @@ The Manage screen is split into two panels, the navigation panel on the left han
 |Flows|Allows selection of flows to be viewed based on flow name.  When a flow name is selected, every run of the given flow will be listed in the navigation panel.
 |===========================================
 
-Double clicking a row/run in the content panel will display the run statistics for that run of the flow as shown below.
+Double clicking a row/run in the content panel will display the run statistics for that run of the flow.  There are two modes for displaying run statistics for a flow, _table_ and _graphical_.  If the _Show Diagram_ checkbox is checked, a graphical representation of statistics for the flow will be displayed.  If it is not checked, a table based listing of the stats will be displayed.  Both representations are shown below.
+
+Table Based
 
 image:images/screenshots/deploy/agent-run.png[]
+
+Graphical
+
+image:images/screenshots/deploy/agent-run-graphical.png[]
 
 In the top pane, each component that is part of the flow will be listed.  The following data is available:
 
