@@ -17,12 +17,12 @@ The following resource types are available in Metl:
 |link:localfilesystem[Local File System]|A connection to a local file system
 |link:ftp[FTP]|An FTP connection to a file system
 |link:sftp[SFTP]|An SFTP connection to a file system 
+|link:smb[SMB]|An SMB connetion to a server
+|link:jms[JMS]|A JMS connection to a specified queue and topic
 2+|HTTP(S)
 |link:webresources[Web Resources]|An HTTP(S) connection to REST or SOAP based services
 2+|Mail Session
 |link:mailsession[Mail Session]|An SMTP connection to a Mail server
-|link:smb[SMB]|An SMB connetion to a server
-|link:jms[JMS]|A JMS connection to a specified queue and topic
 |===========================================
 
 Resources are defined on a project by project basis.  In order to create a new resource, Click on the "Resources" folder
