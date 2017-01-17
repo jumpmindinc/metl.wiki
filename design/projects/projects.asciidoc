@@ -1,7 +1,7 @@
 
 === Projects
 
-Projects are a means to group integrations together in some logical way.  Typically, the boundaries of a project should equate to a deployable unit.  That means the scope or context of the project should be those flows that must be bundled together when deployed.  I.E. if two flows depend on each other and are so tightly coupled that changes to one dictate changes in the other, then those flows should be bundled together in a single project.  The project is the level at which flows and their associated resources and models are versioned (see link:Versions[Versions]) and imported/exported (see link:Import/Export[Import/Export])
+Projects are a means to group integrations together in some logical way.  Typically, the boundaries of a project should equate to a deployable unit.  That means the scope or context of the project should be those flows that must be bundled together when deployed.  I.E. if two flows depend on each other and are so tightly coupled that changes to one dictate changes in the other, then those flows should be bundled together in a single project.  The project is the level at which flows and their associated resources and models are versioned (see link:versions[versions]) and imported/exported (see link:Import/Export[Import/Export])
 
 A new project can be added via the menu.  
 
