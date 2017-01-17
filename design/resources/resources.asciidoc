@@ -8,7 +8,7 @@ resource configured for testing and then deployed to an agent with resources con
 
 The following resource types are available in Metl:  
 
-[options="header" cols="<5%,<25%,<70%"]
+[options="header"]
 |===========================================
 |Rsource Type|Description
 2+|Database
