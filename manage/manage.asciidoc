@@ -4,10 +4,17 @@ The Manage screen allows viewing run information for flows.  The manage screen i
 
 image:images/screenshots/manage/manage-home.png[]
 
-The Manage screen is split into two panels, the navigation panel and the main panel.  The navigation panel allows selection of an Agent 
-or a Flow for which to display run information.  Selecting either an agent or a flow in the navigation panel results in a list of 
-runs of the given agent or flow to be display in the content panel.  If an agent is selected, all runs of every flow that have been run
-on that agent will be displayed.  If a flow is selected, the content panel will list all of the runs for that flow on the given agent.  
+The Manage screen is split into two panels, the navigation panel on the left hand side of the screen and the main panel on the right hand side of the screen.  The navigation panel allows selection of the flows to be viewed.  The following options are available.
+
+[options="header"]
+|===========================================
+|Option|Description
+|_Currently Running_|Displays all flows that are currently executing on any Metl run-time agent in this Metl instance
+|In Error|Displays all flows that are currently in an error status on any Metl run-time agent in this Metl instance
+|Agents|Allows selection of flows to be viewed based on the run-time agent to which they are deployed
+|Flows|Allows selection of flows to be viewed based on flow name
+|===========================================
+
 Double clicking a row/run in the content panel will display the run statistics for that run of the flow as shown below.
 
 image:images/screenshots/deploy/agent-run.png[]
