@@ -15,8 +15,6 @@ This file represents people including their last name, first name, gender and da
 way, you must model the data contents of the file.  I.E. define an entity named something like Person, and then define attributes for that person 
 (lastName, firstName, gender, dateOfBirth).
 
-image:images/screenshots/design/models-person-model.png[]
-
 To create a new model, click on the "Models" folder in the navigation pane, and then click "New" - "Model" as shown below.  
 
 image:images/screenshots/design/models-new-model.png[width=300]
