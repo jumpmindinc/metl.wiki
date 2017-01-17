@@ -13,6 +13,6 @@
 . link:Manage[Manage]
 . link:Explore[Explore]
 . link:Admin[Admin]
-. link:Examples[Examples]
+. link:Samples[Samples]
 .. link:create-restful-services[Creating RESTful Services]
 . link:advanced[Advanced]
