@@ -9,9 +9,10 @@ image:images/screenshots/design/projects.png[]
 
 ==== Versions
 
-Projects can have multiple versions.  When a project is first created it has a 1.0.0 version.  Versions can be renamed.  After a specific version is deployed, then a new version should be created from the deployed version.
+Projects can have multiple versions.  When a project is first created an initial version is also created with name 1.0.0.  
+After the 1.0.0 project is deployed to production, future changes to the project can be completed in new a new version such that each production migration of the project can be tracked.  By making each production release of a project under a new project version visibility to differences between versions is also available.  New versions of a project can be created from any subsequent version.  I.E. if you have versions 1.0.0, 1.1.0, and 1.2.0, a new version can be created from ANY of the previous 3 versions.  A patch release (1.1.1) version can be created from the 1.1.0 version while simultaneously making changes to the 1.2.0 version for some future release date.  This is very similar to branching and merging concepts that are available in most source control systems.
 
-A project is versioned by selecting the source version and then selecting the _Edit_ _Copy_ option from the menu.
+To create a new version of a project from an existing version, first select the source version from which the new version should be created and then click File -> New -> Project Version as shown below.
 
 image:images/screenshots/design/projects-versions.png[]
 
