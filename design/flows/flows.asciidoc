@@ -5,6 +5,8 @@ An integration is called a flow.  A flow defines the input to be read, the proce
 
 Flows are a graphical set of instructions for how data is integrated (flows) from a source system to a target system.  
 
+=== Components
+
 Flows consist of a set of link:components[components] (readers, processors or writers) connected together with component links.  Data flows between components over the component links in a series of messages that are generated and consumed by each component.  There are three different types of messages.
 
 * *Model based message* - A message that contains records in model format.  I.E. data parsed and stored according to a given Metl Model
