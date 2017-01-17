@@ -22,8 +22,8 @@ To create a new model, click on the "Models" folder in the navigation pane, and 
 image:images/screenshots/design/models-new-model.png[width=300]
 
 Once the model has been created, double click the model in the navigation pane in order to edit the model.  From the content editor pane, 
-there are buttons for adding and entities and attributes.  Highlighting an entity and clicking the "Add Attribute" button will add an attribute
-to the given entity.  
+there are buttons for adding and entities and attributes as well as positing those attributes within the model.  
+Highlighting an entity and clicking the "Add Attribute" button will add an attribute to the given entity.  
 
 image:images/screenshots/design/models-edit-model.png[]
 
