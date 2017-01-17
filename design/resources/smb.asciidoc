@@ -1,0 +1,12 @@
+
+==== SMB (Server Message Block)
+
+[options="header" cols="<25%,<75%"]
+|===========================================
+|Setting|Description
+|Base URL|The share name of the directory on the server to which you would like this connection to attach
+|User|The domain user id used to authenticate to the server
+|Password|The domain password used to authenticate to the server
+|Domain|The domain used to authenticate to the server
+|===========================================
+

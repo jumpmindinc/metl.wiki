@@ -1,0 +1,23 @@
+
+==== JMS (Java Messaging Service)
+
+[options="header" cols="<25%,<75%"]
+|===========================================
+|Setting|Description
+|Create Mode|Only JNDI is currently supported
+|JMS Type|Either Topic or Queue
+|java.naming.factory.initial|
+|java.naming.provider.url|
+|java.naming.security.principal|
+|java.naming.security.credentials|
+|Connection Factory Name|
+|Queue Name|
+|Topic Name|
+|Durable Subscription Name|
+|Client ID|
+|Message Type|
+|Acknowledge Type|
+|Map Message Key|
+|Message JMS Type|
+|===========================================
+
