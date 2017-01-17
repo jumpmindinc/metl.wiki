@@ -40,6 +40,13 @@ See link:flows[flows] for additional details.
 
 See link:resources[resources] for additional details.
 
+=== Use Cases
+
+* Flat File Data Integrations
+* RDBMS Data Integrations
+* Pub / Sub (Queue based) Data Integrations
+* API / Service Based Data Integrations
+
 === Why Metl?
 
 * Integrations can be configured in hours vs coding them in days or weeks

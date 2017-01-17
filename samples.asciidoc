@@ -1,5 +1,5 @@
 
-== Examples
+== Samples
 
 Metl comes packaged with a Samples project that has many sample integrations (flows) to demonstrate some of the capabilities of the platform.
 In addition, the following sections of documentation describe how to complete specific types of tasks with Metl.
