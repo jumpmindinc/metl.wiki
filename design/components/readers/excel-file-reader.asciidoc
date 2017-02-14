@@ -46,3 +46,16 @@ absolute path specified in the File based resource.
 |===========================================
 IMPORTANT: Specifying None on the Action on Error does NOT stop the flow from failing when a file cannot be read.  It simply 
 specifies what should be done with the file when the error condition does occur.
+
+|===========================================
+
+====== Component Editor
+Double clicking on the Excel File Reader component in the flow will result in the Excel File Reader editor being displayed as shown below.
+
+image:images/editors/excel-file-reader-editor.png[]
+
+The editor displays a row for every entity and attribute of the output model, and allows setting the Sheet:Column of each.
+The syntax is: *Sheet Name:Column Letter*
+*Sheet Name* is the exact name as it appears on the tab to be imported.
+*Column Letter* is the corresponding column the desired data exists in.
+
