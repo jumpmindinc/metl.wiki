@@ -1,0 +1,48 @@
+[id="excel-file-reader",reftext="Excel File Reader"]
+===== Excel File Reader
+[cols="<25%h,<75%"]
+|===========================================
+|Icon|image:images/icons/excel-48x48-color.png[]
+|Use When|Data needs read from an Excel file
+|Samples| 
+|Description|The Excel File Reader is used to read data from one or more Excel based files.
+
+The Excel File Reader can read one or more files and pass the data read to downstream components.
+The file name(s) and path(s) of the file(s) to be read can be specified in the File Path parameter
+below, or can be specified in the payload of the inbound message.   Excel files that are read are 
+parsed as defined within the component editor.
+
+|Inbound Message Type|Text Based Message
+|Output Message Type|Entity Based Message
+|===========================================
+
+====== Properties
+
+[options="header" cols="<25%,<75%"]
+|===========================================
+|Name|Description
+|Resource|The file based resource (either local or remote) on which the file to be read resides.
+|link:output-model[Output Model]|
+|link:enabled[Enabled]|
+|link:run-when[Run When]|
+|Get File Name From Message|If selected, the path and file name to be read will be determined by the payload of the
+incoming message.  This option is used frequently with the File Poller component.  If this setting is not selected,
+the path and file to be read is based on the File Path property below.
+|Must Exist|Whether the file to read must exist for the flow to execute.
+|Ignore on Formula Error|Whether to substitute null values for cells containing an error.
+|File Path|The relative path and file of the file to be read.  The relative path and file are concatenated with the 
+absolute path specified in the File based resource.
+|link:rows-per-message[Rows Per Message]|Records in the Excel file reader are defined by a row of data.
+|link:action-on-success[Action On Success]|
+|link:archive-on-success-path[Archive On Success Path]|
+|link:action-on-error[Action On Error]|
+|link:archive-on-error-path[Archive On Error Path]|
+|Header Lines to Skip|The number of header lines in the file that should be skipped and not sent to downstream components
+|Send Control Message on EOF|Whether to send a control message after receiving an EOF
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+
+|===========================================
+IMPORTANT: Specifying None on the Action on Error does NOT stop the flow from failing when a file cannot be read.  It simply 
+specifies what should be done with the file when the error condition does occur.
