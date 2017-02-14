@@ -8,6 +8,7 @@ The following table shows a list of available components.
 |Icon|Name|Use When
 3+|Readers
 |image:images/icons/metl-binary-reader-48x48-color.png[]|link:binary-file-reader[Binary File Reader]|Data needs read from a binary file
+|image:images/icons/excel-48x48-color.png[]|link:excel-file-reader[Excel File Reader]|Data needs read from an Excel file
 |image:images/icons/metl-file-poller-48x48-color.png[]|link:file-poller[File Poller]|A file based resource needs to be checked for the existence of a file or set of files
 |image:images/icons/metl-reader-48x48-color.png[]|link:rdbms-reader[RDBMS Reader]|Data needs read from a relational database
 |image:images/icons/metl-text-constant-48x48-color.png[]|link:text-constant[Text Constant]|A text constant is needed in message content in the flow
@@ -47,10 +48,11 @@ The following table shows a list of available components.
 |image:images/icons/metl-web-48x48-color.png[]|link:web[Web Request]|A web service (either REST or WSDL) needs to be called to perform an action such as retrieving or writing data
 |image:images/icons/metl-xslt-48x48-color.png[]|link:xslt-processor[XSLT Processor]|XSLT needs applied to a set of input data in order to transform it into a given output format
 3+|Writers
-|image:images/icons/metl-binary-writer-48x48-color.png[]|link:binary-file-writer[Binary File Writer]|Data needs write to a binary file
+|image:images/icons/metl-binary-writer-48x48-color.png[]|link:binary-file-writer[Binary File Writer]|Data needs written to a binary file
+|image:images/icons/metl-email-48x48-color.png[]|link:email-writer[Email Writer]|An email needs to be sent
+|image:images/icons/metl-excel-writer-48x48-color.png[]|link:excel-file-writer[Excel File Writer]|Data needs written to an Excel file
 |image:images/icons/metl-writer-48x48-color.png[]|link:rdbms-writer[RDBMS Writer]|Data needs written to a relational database
 |image:images/icons/metl-sql-execute-48x48-color.png[]|link:sql-executor[SQL Executor]|Data needs written to or deleted from a database using a specific sql statement
-|image:images/icons/metl-email-48x48-color.png[]|link:email-writer[Email Writer]|An email needs to be sent
 |image:images/icons/metl-text-writer-48x48-color.png[]|link:text-file-writer[Text File Writer]|Data needs written to a text based file
 |image:images/icons/metl-zip-48x48-color.png[]|link:zip[Zip]|Data needs to be put in a compressed file 
 3+|Services
