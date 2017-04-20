@@ -1,0 +1,24 @@
+[id="subscriber",reftext="Subscriber"]
+===== Subscriber
+[cols="<25%h,<75%"]
+|===========================================
+|Icon|image:images/icons/metl-subscriber-48x48-color.png[]
+|Use When|You need to consume messages from a Pub/Sub system (like JMS)
+|Samples|
+|Description|This component requires a resource that supports subscriptions.  When enabled, it will subscribe with the resource.  Each message it receives results in an execution of a flow.
+|Inbound Message Type|None
+|Output Message Type|Text
+|===========================================
+
+====== Properties
+
+[options="header" cols="<25%,<75%"]
+|===========================================
+|Name|Description
+|link:enabled[Enabled]|
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+
+|===========================================
+

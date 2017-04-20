@@ -58,6 +58,7 @@ The following table shows a list of available components.
 3+|Services
 |image:images/icons/metl-web-48x48-color.png[]|link:http-request[Http Request]|A RESTful service needs to be created and hosted by the Metl server
 |image:images/icons/metl-web-48x48-color.png[]|link:http-response[Http Response]|A RESTful service needs to be created and hosted by the Metl server
+|image:images/icons/metl-subscriber-48x48-color.png[]|link:subscriber[Subscriber]|A component that registers with a pub/sub system (like JMS).  Works with resources that support subscriptions
 3+|Controls
 |image:images/icons/metl-gate-48x48-color.png[]|link:gate[Gate]|Flow needs controlled by one input before remaining process continues
 |image:images/icons/metl-delay-48x48-color.png[]|link:last-unit-of-work[Last Unit of Work]|Flow needs to be held at this point until all inputs complete before continuing
