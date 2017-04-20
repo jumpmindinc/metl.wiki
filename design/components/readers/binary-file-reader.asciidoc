@@ -38,5 +38,7 @@ absolute path specified in the File based resource.
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
+|===========================================
+
 
 
