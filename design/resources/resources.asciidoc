@@ -23,6 +23,8 @@ The following resource types are available in Metl:
 |link:webresources[Web Resources]|An HTTP(S) connection to REST or SOAP based services
 2+|Mail Session
 |link:mailsession[Mail Session]|An SMTP connection to a Mail server
+2+|Subscribe
+|link:jms[JMS]|A JMS connection to a specified queue or topic that can be subscribed to
 |===========================================
 
 Resources are defined on a project by project basis.  In order to create a new resource, Click on the "Resources" folder
