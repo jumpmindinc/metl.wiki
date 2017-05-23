@@ -5,7 +5,7 @@
 |Icon|image:images/icons/metl-reader-48x48-color.png[]
 |Use When|Data needs read from a relational database 
 |Samples|Relational Database to Flat File, Normalized Table to Denormalized File, Normalized Table to Denormalized File v2
-|Description|The RDBMS Reader is used to read data from a sql compliant relational database by specifying an SQL query.
+|Description|The RDBMS Reader is used to read data from a sql compliant relational database by specifying a SQL query.
 
 The RDBMS Reader can take one or more input messages.  The reader will be executed (i.e. the sql query run) based on the 'Run When' option.  One time, once for every input message or once for every entity record within an input message that it receives.  Any entity/attribute within an input message can be used as a parameter in the SQL parameter by specifying the input model entity and attribute name in the query prefaced with a colon.
 See <<rdbms-reader-example-1>> below.  
