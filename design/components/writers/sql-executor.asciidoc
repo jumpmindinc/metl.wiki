@@ -5,7 +5,7 @@
 |Icon|image:images/icons/metl-writer-48x48-color.png[]
 |Use When|Data needs written to or deleted from a database using a specific sql statement 
 |Samples|
-|Description|The Sql Executor is used to write data to a SQL compliant relational database by specifying an sql query.
+|Description|The Sql Executor is used to write data to a SQL compliant relational database by specifying a sql query.
 
 The Sql Executor can take one or more input messages.  The sql will be executed based on the 'Run When' option, either Per Message - 
 one time per message received, Per Entity - for every entity record in an input message or On Success - one time at flow completion.
