@@ -4,7 +4,7 @@
 |===========================================
 |Icon|image:images/icons/metl-sequencing-48x48-color.png[]
 |Use When|A sequence number needs to be created for a given attribute in a model based record, and the starting value of the sequence can 
-be derived by an sql statement.
+be derived by a sql statement.
 |Samples|
 |Description|The sequence component allows an attribute in a model based message to be filled with a generated sequence number.  The initial 
 value for the sequence is derived based on an sql statement configured in the component.  From that point forward, every new message/record
