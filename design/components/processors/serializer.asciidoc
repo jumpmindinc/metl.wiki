@@ -4,7 +4,7 @@
 |===========================================
 |Icon|image:images/icons/testtube-orange-48.png[]
 |Use When|An entity message needs to be automatically formatted to JSON or XML
-|Samples|Format a model object to JSON prior to sending to an link:http-response(Http Response) for a web service
+|Samples|Format a model object to JSON prior to sending to a link:http-response(Http Response) for a web service
 |Description|Formats entity messages based on the input model
    
 |Inbound Message Type|Model Based Message
