@@ -18,7 +18,7 @@ The Email Writer can take one or more input messages.  The writer will be execut
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
-|Resource|An mail server session.  If this is left blank, then the global mail server session will be used  
+|Resource|A mail server session.  If this is left blank, then the global mail server session will be used  
 |link:input-model[Input Model]|
 |link:enabled[Enabled]|
 |Subject|The subject line for the email.  This can be templated
