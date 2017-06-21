@@ -4,7 +4,16 @@
 |===========================================
 |Icon|image:images/icons/testtube-green-48.png[]
 |Use When|An entity message needs to be automatically parsed into a model from XML or JSON
-|Samples|Format a model object to JSON prior to sending to an link:http-response(Http Response) for a web service
+|Samples|Parse JSON into a model.   
+
+If the structure is BY_TABLE, then the expected format will be as follows:
+
+[{"name":"PERSON","rows":[{"GENDER":"M","ID":"1","LAST_NAME":"Arbuckle","FIRST_NAME":"Garfield"},{"GENDER":"M","ID":"2","LAST_NAME":"Arbuckle","FIRST_NAME":"Odie"},{"GENDER":"M","ID":"3","LAST_NAME":"Arbuckle","FIRST_NAME":"Jon"},{"GENDER":"F","ID":"4","LAST_NAME":"Wilson","FIRST_NAME":"Liz"},{"GENDER":"F","ID":"5","LAST_NAME":"Cat","FIRST_NAME":"Arlene"}]}]
+
+If the structure is BY_INBOUND_ROW, then the expected format will be as follows:
+
+[{"name":"PERSON","data":{"GENDER":"M","ID":"1","LAST_NAME":"Arbuckle","FIRST_NAME":"Garfield"}},{"name":"PERSON","data":{"GENDER":"M","ID":"2","LAST_NAME":"Arbuckle","FIRST_NAME":"Odie"}},{"name":"PERSON","data":{"GENDER":"M","ID":"3","LAST_NAME":"Arbuckle","FIRST_NAME":"Jon"}},{"name":"PERSON","data":{"GENDER":"F","ID":"4","LAST_NAME":"Wilson","FIRST_NAME":"Liz"}},{"name":"PERSON","data":{"GENDER":"F","ID":"5","LAST_NAME":"Cat","FIRST_NAME":"Arlene"}}]
+
 |Description|Formats entity messages based on the input model
    
 |Outbound Message Type|Model Based Message
