@@ -32,7 +32,7 @@ the inbound message.  If 'Provided" the body of the web service request message 
 web service request
 |Http Headers|A list of line feed separated Http Headers that will be passed in the web request.  The name value pairs should be separated by a colon (:).
 |Http Parameters|A list of line feed separated Http Parameters that will be passed on the URL of the web request.  The name value pairs should be separated by a colon (:).
-|Parameter replacement|
+|Parameter replacement|Enables token replacement for the Command.  Inbound model entities and flow parameters can be token replaced.  The following token formats  can be used:  $(Entity.Attribute) or $(FlowParameter)
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|

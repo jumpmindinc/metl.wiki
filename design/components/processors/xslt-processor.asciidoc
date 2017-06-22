@@ -20,6 +20,7 @@ messgaes to downstream components.
 |link:enabled[Enabled]|
 |Output all attributes|
 |XML Format|
+|Parameter replacement|Enables token replacement for the Command.  Inbound model entities and flow parameters can be token replaced.  The following token formats  can be used:  $(Entity.Attribute) or $(FlowParameter)
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
