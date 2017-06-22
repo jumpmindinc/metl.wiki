@@ -21,7 +21,7 @@
 |Command|The operating system command to be executed for every inbound message to the component
 |Continue on Error|Whether the flow should continue if the Command fails to execute properly
 |Success Code|The code that should be returned in the text based outbound message if the Command is successful
-|Parameter replacement|Enables token replacement for the Command.  Inbound model entities and flow parameters can be token replaced.  The following token formats  can be used:  $(Entity.Attribute) or $(FlowParameter)
+|Parameter replacement|Enables token replacement for the Command.  Message headers and flow parameters can be token replaced.  The following token formats can be used:  $(HeaderKey) or $(FlowParameter).   Note that you can link:Stamp entity and text message values in a message header if you want to use message values.
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
