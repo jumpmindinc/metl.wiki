@@ -51,7 +51,9 @@ The project should contain the following parts:
 * *One or more java class(es) that implements the component(s)* - Used to implement the component methods
 
 ===== Create the Component Definition
-The component definition is created by creating a plugin.xml file.  This xml file must conform to the components.xsd which can be found https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/components.xsd[here].  An example plugin.xml is shown below.
+The component definition is created by creating a plugin.xml file.  This xml file must conform to the components.xsd which can be found https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/components.xsd[here].  
+
+An example plugin.xml is shown below.
 
 plugin.xml
 [source,xml]
