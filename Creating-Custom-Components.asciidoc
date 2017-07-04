@@ -46,9 +46,9 @@ image:images/diagrams/Custom Component Project Structure.png[role="left",width=3
 
 The project should contain the following parts:
 
-* plugin.xml
-* ui.xml
-* One or more java class(es) that implements the component(s)
+* plugin.xml - Used to create the component definition
+* ui.xml - Used to create the ui definition
+* One or more java class(es) that implements the component(s) - Used to implement the component methods
 
 
 ===== Create the Component Definition
