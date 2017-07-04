@@ -7,9 +7,10 @@ Metl comes with a large set of prepackaged components.  These components cover a
 * <<Create the Component User Interface Definition>> - The user interface definition defines aspects of the user interface including icons, and if needed, custom ui java classes
 * <<Implement the Component Methods>> - Every component implements an interface that tells the component what to do on startup, when a message is received, and on shutdown
 * <<Package the component>> - Files in the java project are packaged into .jar files or .zip files for deployment
-* <<Deploy the Component>> - Provide the packaged component to Metl via uploading it directly to running Metl instance or loading it into a maven repository accessible to that Metl instance.
+* <<Deploy the Component>> - Provide the packaged component to Metl via uploading it directly to the running Metl instance or loading it into a maven repository accessible to that Metl instance.
 
-===== Create the Java Project
+===== Create a Java Project
+The core Metl engine including its prepackaged projects are built in java.  
 
 ===== Create the Component Definition
 
