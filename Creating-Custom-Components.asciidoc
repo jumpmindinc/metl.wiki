@@ -39,7 +39,141 @@ pom.xml
   <dependency org="org.jumpmind.metl" name="metl-core" rev="2.0.6.r.65" />
 </dependencies>
 ----
+
+A typical Metl custom component project structure is depicted below.
+
+image:images/diagrams/Custom Component Project Structure.png[role="left",width=300]
+
+The project should contain the following parts:
+
+* *plugin.xml* - Used to create the component definition
+* *ui.xml* - Used to create the ui definition
+* *One or more java class(es) that implements the component(s)* - Used to implement the component methods
+
 ===== Create the Component Definition
+The component definition is created by creating a plugin.xml file.  This xml file must conform to the components.xsd which can be found https://github.com/JumpMind/metl/blob/master/metl-core/src/main/resources/components.xsd[here].  
+
+An example plugin.xml is shown below.
+
+plugin.xml
+[source,xml]
+----
+<definitions>
+  <component category='PROCESSOR'
+             id='Pushover'
+             inputMessageType='any'
+             inputOutputModelsMatch='false'
+             outputMessageType='any'
+             supportsMultipleThreads='false'
+             resourceCategory='none'>
+    <name>Pushover Message</name>
+    <className>org.jumpmind.metl.core.runtime.component.Pushover</className>
+    <keywords>message,notification</keywords>
+    <description></description>
+    <settings>
+    <setting id='run.when'
+               required='false'
+               type='choice'>
+        <name>Run When</name>
+        <defaultValue>PER UNIT OF WORK</defaultValue>
+        <choices>
+          <choice>PER UNIT OF WORK</choice>
+          <choice>PER MESSAGE</choice>
+        </choices>
+      </setting>
+      <setting id='token'
+               required='true'
+               type='text'>
+        <name>Token</name>
+      </setting>
+      <setting id='user'
+               required='true'
+               type='text'>
+        <name>User Key</name>
+      </setting>
+      <setting id='message'
+               required='false'
+               type='multiline_text'>
+        <name>Message</name>
+        <defaultValue>Message</defaultValue>
+      </setting>      
+      <setting id='device'
+               required='false'
+               type='text'>
+        <name>device</name>
+      </setting>
+      <setting id='title'
+               required='false'
+               type='text'>
+        <name>Title</name>
+      </setting>
+      <setting id='url'
+         required='false'
+         type='text'>
+         <name>URL</name>
+      </setting>                  
+      <setting id='url.title'
+               required='false'
+               type='text'>
+        <name>URL title</name>
+      </setting>
+      <setting id='priority'
+               required='false'
+               type='choice'>
+        <name>Priority</name>
+        <defaultValue>1</defaultValue>
+        <choices>
+        	<choice>-2</choice>
+        	<choice>-1</choice>
+        	<choice>0</choice>
+        	<choice>1</choice>
+        	<choice>2</choice>
+        </choices>
+      </setting>
+      <setting id='retry'
+               required='false'
+               type='text'>
+        <name>Retry</name>
+      </setting>
+      <setting id='expire'
+               required='false'
+               type='text'>
+        <name>Expire</name>
+      </setting>
+      <setting id='sound'
+               required='false'
+               type='choice'>
+        <name>Sound</name>
+        <defauldValue>pushover</defauldValue>
+        <choices>
+        	<choice>pushover</choice>
+        	<choice>bike</choice>
+        	<choice>bugle</choice>
+        	<choice>cashregister</choice>
+        	<choice>classical</choice>
+        	<choice>cosmic</choice>
+        	<choice>falling</choice>
+        	<choice>gamelan</choice>
+        	<choice>incoming</choice>
+        	<choice>intermission</choice>
+        	<choice>magic</choice>
+        	<choice>mechanical</choice>
+        	<choice>pianobar</choice>
+        	<choice>siren</choice>
+        	<choice>spacealarm</choice>
+        	<choice>tugboat</choice>
+        	<choice>alien</choice>
+        	<choice>climb</choice>
+        	<choice>persistent</choice>
+        	<choice>echo</choice>
+        	<choice>updown</choice>
+        	<choice>none</choice>
+        </choices>
+      </setting>
+    </settings>
+  </component>
+</definitions>
+----
 
 ===== Create the Component User Interface Definition
 
