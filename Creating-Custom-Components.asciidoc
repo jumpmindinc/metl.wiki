@@ -12,12 +12,20 @@ Metl comes with a large set of prepackaged components.  These components cover a
 ===== Create a Java Project
 The core Metl engine including its prepackaged projects are built in java.  In order to create a custom component, first create a java project to hold the source code and related files for the component.  The java project will need to have a dependency on the metl-core library which can be found in the JumpMind maven repository (http://maven.jumpmind.com/repo).  Sample gradle and maven dependencies are s follows:
 
-.gradle
+build.gradle
 [source,gradle]
 ----
 dependencies {
     compileOnly 'org.jumpmind.metl:metl-core:2.0.6.r.65'
 }
+----
+
+pom.xml
+[source,maven]
+----
+<dependencies>
+  <dependency org="org.jumpmind.metl" name="metl-core" rev="2.0.6.r.65" />
+</dependencies>
 ----
 ===== Create the Component Definition
 
