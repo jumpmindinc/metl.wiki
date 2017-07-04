@@ -39,6 +39,8 @@ pom.xml
   <dependency org="org.jumpmind.metl" name="metl-core" rev="2.0.6.r.65" />
 </dependencies>
 ----
+
+image:images/diagrams/Custom Component Project Structure.png[role="left",width=300]
 ===== Create the Component Definition
 
 ===== Create the Component User Interface Definition
