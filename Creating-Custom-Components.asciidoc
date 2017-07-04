@@ -1,5 +1,9 @@
 ==== Creating Custom Components
 ===== Overview
-Metl comes prepackaged with a large set of pre-packaged component.  These components cover a broad set of functional capabilities commonly used in etl/elt and service based integration scenarios.  However, if a specialized need aries, custom components can be created to implement specialized needs.
+Metl comes with a large set of prepackaged components.  These components cover a broad set of functional capabilities commonly used in etl/elt and service based integration scenarios.  However, if a unique need aries, custom components can be created to implement specialized needs. Building custom components is straight forward and done in the same manner as Metl's prepackaged components.  The basic steps to build a component are as follows:
+
+.Steps to Build a Component
+* Create the java project that will contain the source code and related files for the custom component
+* Create the component definition that defines the 
 
 
