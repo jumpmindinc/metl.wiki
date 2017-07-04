@@ -1,3 +1,5 @@
 ==== Creating Custom Components
+===== Overview
+Metl comes prepackaged with a large set of pre-packaged component.  These components cover a broad set of functional capabilities commonly used in etl/elt and service based integration scenarios.  However, if a specialized need aries, custom components can be created to implement specialized needs.
 
 
