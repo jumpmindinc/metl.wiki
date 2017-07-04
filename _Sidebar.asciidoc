@@ -16,3 +16,5 @@
 . link:Samples[Samples]
 .. link:create-restful-services[Creating RESTful Services]
 . link:advanced[Advanced]
+.. link:er-diagram[ER Diagram]
+.. link:creating-custom-components[Creating Custom Components]
