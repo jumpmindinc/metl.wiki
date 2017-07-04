@@ -7,7 +7,7 @@ Metl comes with a large set of prepackaged components.  These components cover a
 * <<Create the Component User Interface Definition>>
 * <<Implement the Component Methods>>
 * <<Package the component>>
-* <Deploy the Component<>>
+* <<Deploy the Component>>
 
 ===== Create the Java Project
 
