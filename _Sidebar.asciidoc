@@ -15,6 +15,6 @@
 . link:Admin[Admin]
 . link:Samples[Samples]
 .. link:create-restful-services[Creating RESTful Services]
-. link:advanced[Advanced]
+. link:advanced[Advanced Topics]
 .. link:er-diagram[ER Diagram]
 .. link:creating-custom-components[Creating Custom Components]
