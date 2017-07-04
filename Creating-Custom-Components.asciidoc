@@ -27,13 +27,14 @@ dependencies {
 pom.xml
 [source,maven]
 ----
-  <repositories>
-    <repository>
-      <id>JumpMind</id>
-      <name>JumpMind Repo</name>
-      <url>http://maven.jumpmind.com/repo</url>
-    </repository>
+<repositories>
+  <repository>
+    <id>JumpMind</id>
+    <name>JumpMind Repo</name>
+    <url>http://maven.jumpmind.com/repo</url>
+  </repository>
 </repositories>
+
 <dependencies>
   <dependency org="org.jumpmind.metl" name="metl-core" rev="2.0.6.r.65" />
 </dependencies>
