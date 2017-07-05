@@ -179,12 +179,23 @@ plugin.xml
 
 The ui definition for the component is created by creating a ui.xml file.  A custom component can use the standard Metl component ui which displays all settings defined in the plugin.xml, or it can create its own custom ui by implementing its own java ui class.  Two sample ui.xml files are shown below, one using the standard metl component ui, and the other using a custom ui.
 
-ui.xml
+ui.xml (using standard Metl component UI)
 [source,xml]
 ----
 <ui>
     <component-ui id="Pushover Message" componentId="Pushover">
         <iconImage>org/jumpmind/metl/core/runtime/component/Pushover.png</iconImage>
+    </component-ui>
+</ui>
+----
+
+ui.xml (using a custom UI)
+[source,xml]
+----
+<ui>
+    <component-ui id="Mapping UI" componentId="Mapping">
+        <iconImage>org/jumpmind/metl/core/runtime/component/metl-mapping-48x48-color.png</iconImage>
+        <className>org.jumpmind.metl.ui.mapping.EditMappingPanel</className>
     </component-ui>
 </ui>
 ----
