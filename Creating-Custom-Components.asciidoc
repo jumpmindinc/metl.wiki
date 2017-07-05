@@ -202,6 +202,8 @@ ui.xml (using a custom UI)
 
 ===== Implement the Component Methods
 
+Component methods are implemented by creating a java class that implements the https://github.com/JumpMind/metl/blob/master/metl-core/src/main/java/org/jumpmind/metl/core/runtime/component/IComponentRuntime.java[IComponentRuntime interface], usually by extending the https://github.com/JumpMind/metl/blob/master/metl-core/src/main/java/org/jumpmind/metl/core/runtime/component/AbstractComponentRuntime.java[AbstractComponentRuntime class].
+
 ===== Package the component
 
 ===== Deploy the Component
