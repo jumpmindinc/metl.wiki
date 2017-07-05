@@ -9,6 +9,8 @@
 
 The Assert can check for a specified number of messages by the various types or by a count of records from a defined SQL statement.
 
+If any of the checks fail in the Assert it will Fail the flow.
+
 |Inbound Message Type|Any Message Type
 |Output Message Type|Any Message Type
 |===========================================
