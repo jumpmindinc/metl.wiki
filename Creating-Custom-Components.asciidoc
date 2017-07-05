@@ -276,7 +276,7 @@ The handle method will vary greatly depending on the function of the custom comp
 
 ===== Package the component
 
-The start and handle methods for the custom component should be packaged into either a .jar or .zip file.  The file should contain the required classes, as well as the start, handle, and other methods required for the proper function of the component.  
+The project for the custom component should be packaged into either a .jar or .zip file.  The file should contain all the project artifacts.  
 
 ===== Deploy the Component
 
