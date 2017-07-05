@@ -208,7 +208,7 @@ The methods defined in the IComponentRuntime interface are as follows:
 
 * *create* - Method executed when component instance is created by the Metl framework
 * *start* - Method executed when the component is started
-* *handle* - Method executed when the component is given an input message that defines the components functionality
+* *handle* - Method executed when the component is given an input message. This method also defines the components functionality
 * *flowCompleted* - Method executed when the flow is completed successfully
 * *flowCompletedWithErrors* - Method executed when the flow results in error(s)
 * *stop* - Method executed when the component stops running
