@@ -277,6 +277,10 @@ In order to deploy the component, you can either provide the packaged component 
 
 In order to upload the component directly to the running Metl instance navigate to the *Admin* tab and select *Plugins* and click the *Add* button
 
-insert image here
+image:images/screenshots/admin/plugins.png[role="left",width=300]
 
-In the popup window click on the *Upload* tab and fill in the required fields with the Group, Component name, and Software Version.  Click the upload button and navigate to the components class file.  Once the class file has been uploaded click *Add* to finish adding the custom component to the Metl instance.  
+In the popup window click on the *Upload* tab and fill in the required fields with the Group, Component name, and Software Version.  
+
+image:images/screenshots/admin/add-new-plugin.png[role="left",width=300]
+
+Click the upload button and navigate to the components class file.  Once the class file has been uploaded click *Add* to finish adding the custom component to the Metl instance.
