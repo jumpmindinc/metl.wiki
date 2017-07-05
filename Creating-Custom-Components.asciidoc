@@ -293,3 +293,10 @@ image:images/screenshots/admin/add-new-plugin.png[role="left",width=300]
 Click the upload button and navigate to the components class file.  Once the class file has been uploaded click *Add* to finish adding the custom component to the Metl instance.
 
 In order to upload the component via a maven repository navigate to the *Admin* tab and select *Plugin Repositories* then click *add*.
+
+image:images/screenshots/admin/add-new-plugin-from-repository.png[role="left",width=800]
+
+In the edit tab fill in the fields with the name of the component as well as the URL of the repository.
+
+image:images/screenshots/admin/edit-repository.png[role="left",width=300]
+
