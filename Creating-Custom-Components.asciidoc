@@ -204,7 +204,79 @@ ui.xml (using a custom UI)
 
 Component methods are implemented by creating a java class that implements the https://github.com/JumpMind/metl/blob/master/metl-core/src/main/java/org/jumpmind/metl/core/runtime/component/IComponentRuntime.java[IComponentRuntime interface], usually by extending the https://github.com/JumpMind/metl/blob/master/metl-core/src/main/java/org/jumpmind/metl/core/runtime/component/AbstractComponentRuntime.java[AbstractComponentRuntime class].
 
+Metl components should implement a start and a handle method.
+
+An example start method is shown below.
+
+Pushover.java
+[source,java]
+----
+@Override
+    public void start() {
+        Component component = getComponent();
+        runWhen = properties.get(RUN_WHEN, PER_MESSAGE);
+        token = component.get(TOKEN);
+        user = component.get(USER);
+        message = component.get(MESSAGE);
+        device = component.get(DEVICE);
+        title = component.get(TITLE);
+        url = component.get(URL);
+        urlTitle = component.get(URL_TITLE);
+        priority = component.get(PRIORITY);
+        if (priority.equals("2")) {
+        	retry = component.get(RETRY);
+        	expire = component.get(EXPIRE);
+        }
+        if (!priority.equals("-2") || !priority.equals("-1")){
+        	sound = component.get(SOUND);
+        }
+    }
+----
+The start method should implement the definitions given in the plugin.xml file
+
+An example handle method is shown below.
+
+exampleComponent.java
+[source,java]
+----
+@Override
+	public void handle(Message inputMessage, ISendMessageCallback callback, boolean unitOfWorkBoundaryReached) {
+		
+		if (inputMessage instanceof ControlMessage && PER_UNIT_OF_WORK.equals(runWhen)) {
+			if (message.isEmpty()) {
+				throw new MisconfiguredException("A message must be provided for the pushover notifaction");				
+			}
+			pushoverNotification();
+			if (outboundPayload.size() > 0) {
+				callback.sendTextMessage(inputMessage.getHeader(), outboundPayload);
+			}
+		} else if (inputMessage instanceof TextMessage && PER_MESSAGE.equals(runWhen)) {
+			TextMessage msg = (TextMessage)inputMessage;
+			if (msg.getPayload().size() > 0) {
+				for (int i = 0; i < msg.getPayload().size(); i++) {
+					message = msg.getPayload().get(i);
+					pushoverNotification();
+				}
+				if (outboundPayload.size() > 0) {
+					callback.sendTextMessage(inputMessage.getHeader(), outboundPayload);
+				}
+			}
+		}
+	}
+----
+
+The handle method will vary greatly depending on the function of the custom component but should contain all the code necessary for the component to run.
+
 ===== Package the component
+
+The start and handle methods for the custom component should be packaged into either a .jar or .zip file.  The file should contain the required classes, as well as the start, handle, and other methods required for the proper function of the component.  
 
 ===== Deploy the Component
 
+In order to deploy the component, you can either provide the packaged component to Metl via uploading it directly to the running Metl instance or load it into a maven repository accessible to that Metl instance.
+
+In order to upload the component directly to the running Metl instance navigate to the *Admin* tab and select *Plugins* and click the *Add* button
+
+insert image here
+
+In the popup window click on the *Upload* tab and fill in the required fields with the Group, Component name, and Software Version.  Click the upload button and navigate to the components class file.  Once the class file has been uploaded click *Add* to finish adding the custom component to the Metl instance.  
