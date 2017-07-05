@@ -298,5 +298,5 @@ image:images/screenshots/admin/add-new-plugin-from-repository.png[role="left",wi
 
 In the edit tab fill in the fields with the name of the component as well as the URL of the repository.
 
-image:images/screenshots/admin/edit-repository.png[role="left",width=300]
+image:images/screenshots/admin/edit-repository.png[role="left",width=800]
 
