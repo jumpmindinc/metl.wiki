@@ -177,7 +177,7 @@ plugin.xml
 
 ===== Create the Component User Interface Definition
 
-The ui definition for the component is created by creating a ui.xml file.  A custom component can use the standard Metl component ui which displays all settings defined in the plugin.xml, or it can create its own custom ui by implementing its own java ui class.  Two sample ui.xml files are shown below, one using the standard metl component ui, and the other using a custom ui.
+The ui definition for the component including the icon used for the component as well as the component editor for the component is created by creating a ui.xml file.  A custom component can use the standard Metl component ui which displays all settings defined in the plugin.xml, or it can create its own custom ui by implementing its own java ui class.  Two sample ui.xml files are shown below, one using the standard metl component ui, and the other using a custom ui.
 
 ui.xml (using standard Metl component UI)
 [source,xml]
