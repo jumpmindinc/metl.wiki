@@ -282,7 +282,7 @@ The project for the custom component should be packaged into either a .jar or .z
 
 In order to deploy the component, you can either provide the packaged component to Metl via uploading it directly to the running Metl instance or load it into a maven repository accessible to that Metl instance.
 
-In order to upload the component directly to the running Metl instance navigate to the *Admin* tab and select *Plugins* and click the *Add* button
+In order to upload the component directly to the running Metl instance navigate to the *Admin* tab and select *Plugins* then click the *Add* button
 
 image:images/screenshots/admin/plugins.png[role="left",width=800]
 
@@ -291,3 +291,5 @@ In the popup window click on the *Upload* tab and fill in the required fields wi
 image:images/screenshots/admin/add-new-plugin.png[role="left",width=300]
 
 Click the upload button and navigate to the components class file.  Once the class file has been uploaded click *Add* to finish adding the custom component to the Metl instance.
+
+In order to upload the component via a maven repository navigate to the *Admin* tab and select *Plugin Repositories* then click *add*.
