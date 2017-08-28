@@ -38,6 +38,6 @@ for use in your script.
 
 
 ====== Example 1.  Send Text Message
+----
 String body = "My Text Message Body";
 callback.sendTextMessage(null, body);
-----
