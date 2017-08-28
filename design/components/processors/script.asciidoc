@@ -34,3 +34,10 @@ for use in your script.
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
 
 |===========================================
+
+
+
+====== Example 1.  Send Text Message
+String body = "My Text Message Body";
+callback.sendTextMessage(null, body);
+----
