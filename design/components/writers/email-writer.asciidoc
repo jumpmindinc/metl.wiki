@@ -9,7 +9,7 @@
 
 The Email Writer can take one or more input messages.  The writer will be executed according to the 'Run When' setting.  Depending on the setting and the type of input message the email settings (subject, body, to ...) that have tokens will be filled out. 
 
-Attachmentes can also be included with the email message.  The file(s) to be attached must be located on the local server of the Metl instance.
+Attachments can also be included with the email message.  The file(s) to be attached must be located on the local server of the Metl instance.
 
 |Inbound Message Type|Any
 |Output Message Type|Text Based Message
