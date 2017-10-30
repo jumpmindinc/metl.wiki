@@ -34,7 +34,7 @@ Attachments can also be included with the email message.  The file(s) to be atta
 |One Email per Recipient|Setting that indicates if multiple emails should be sent or just one
 |Run When|When this component should send email
 |Include Attachment|Setting that indicates if an attachment should be included with the email sent
-|Attachment File Full Path|Fully qualified local server file path.  To include multiple attachments include a pipe '|' between files.  For example: C:\Temp\testfile.txt|C:\Some Folder\My Filename Here.pdf
+|Attachment File Full Path|Fully qualified local server file path.  To include multiple attachments include a pipe '\|' between files.  For example: C:\Temp\testfile.txt\|C:\Some Folder\My Filename Here.pdf
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
