@@ -9,6 +9,8 @@
 
 The Email Writer can take one or more input messages.  The writer will be executed according to the 'Run When' setting.  Depending on the setting and the type of input message the email settings (subject, body, to ...) that have tokens will be filled out. 
 
+Attachmentes can also be included with the email message.  The file(s) to be attached must be located on the local server of the Metl instance.
+
 |Inbound Message Type|Any
 |Output Message Type|Text Based Message
 |===========================================
@@ -31,6 +33,8 @@ The Email Writer can take one or more input messages.  The writer will be execut
 |Source Step Email Addresses Type|How to use the source recipients.  Values can be TO, CC, and BCC
 |One Email per Recipient|Setting that indicates if multiple emails should be sent or just one
 |Run When|When this component should send email
+|Include Attachment|Setting that indicates if an attachment should be included with the email sent
+|Attachment File Full Path|Fully qualified local server file path.  To include multiple attachments include a pipe '|' between files.  For example: C:\Temp\testfile.txt|C:\Some Folder\My Filename Here.pdf
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
