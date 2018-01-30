@@ -10,6 +10,9 @@
 The Excel File Writer can write to one output file either locally or to a remote destination.  Excel files that 
 are written can be in either Microsoft Excel (.xls) or Microsoft Excel XML (.xlsx) format.
 
+Note:
+The current version of the Excel File Writer only allows the writing of a single tab in a workbook and does not allow updates to a file, it will only replace the file if the file already exists.
+
 |Inbound Message Type|Entity Based Message
 |Output Message Type|Text Based Message
 |===========================================
