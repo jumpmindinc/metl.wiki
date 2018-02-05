@@ -4,6 +4,7 @@
 |Topic|Description
 |link:er-diagram[ER Diagram]|An entity relationship diagram showing Metl's internal tables
 |link:creating-custom-components[Creating Custom Components]|Create your own custom components
+|link:script-helper[Script Helper]|Script Helper methods for use in the Script component
 |===========================================
 
 
