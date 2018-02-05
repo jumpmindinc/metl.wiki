@@ -1,5 +1,5 @@
 [id="script",reftext="Script"]
-===== Script
+===== Groovy Script
 [cols="<25%h,<75%"]
 |===========================================
 |Icon|image:images/icons/metl-script-48x48-color.png[]
