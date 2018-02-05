@@ -4,7 +4,7 @@
 The Metl Groovy Script component comes with a set of predefined methods available for use in your script component.  
 
 
-===== Predefined Methods
+
 
 [options="header" cols="<25%,<75%"]
 |===========================================
