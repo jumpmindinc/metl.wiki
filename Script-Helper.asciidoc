@@ -1,9 +1,25 @@
 [id="script-helper",reftext="Script Helper"]
 ==== Script Helper
 ===== Overview
-The Metl Groovy Script component comes with a set of predefined methods available for use in your script component.  
+The Metl Groovy Script component comes with a set of predefined variables and methods available for use in your script component.  
 
 
+[options="header" cols="<25%,<75%"]
+|===========================================
+|*Variable*|*Description*
+|log|Use this to log to the Metl log file.
+|context|The context under which the component runtime was called.
+|flowStep|The configuration of the flow step.
+|flow|The configuration of the entire flow.
+|resource|Access to the resource runtime if it is set.
+|unitOfWorkBoundaryReached|A boolean indicator that a Control Message has been received from each source link.
+|scriptContext|A context object that can be used by scripts to save objects between calls to OnHandle. This variable is a Map<String, Object> type.
+|inputMessage|The message that was received.  This can be accessed from the OnHandle method.
+|callback|This is a handle to the API that can be used to send outbound Messages.
+|componentStatistics|Access to component statistics.
+||
+
+|===========================================
 
 
 [options="header" cols="<25%,<75%"]
