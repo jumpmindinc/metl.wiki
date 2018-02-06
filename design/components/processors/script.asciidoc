@@ -1,0 +1,43 @@
+[id="script",reftext="Script"]
+===== Script
+[cols="<25%h,<75%"]
+|===========================================
+|Icon|image:images/icons/metl-script-48x48-color.png[]
+|Use When|A custom action should be performed that can be written using Groovy
+|Samples|
+|Description|The script component executes one or more configurable groovy script.  Groovy scripts can be configured to run at different
+points in the component lifecycle including Component Initialization (onInit), Inbound message arrival (onHandleMessage), 
+Successful flow completion (onSuccess), and Flow completion with error (onError).  The different run points are implemented as methods in  
+link:script-helper[Script Helper].  All methods and fields in `ScriptHelper` are available
+for use in your script.
+   
+|Inbound Message Type|Any Message Type
+|Output Message Type|Any Message Type
+|===========================================
+
+====== Properties
+
+[options="header" cols="<25%,<75%"]
+|===========================================
+|Name|Description
+|Resource|A resource that can be accessed and utilized by the script.    
+|link:input-model[Input Model]|
+|link:output-model[Output Model]|
+|link:enabled[Enabled]|
+|Import Statements|Import statements for external dependencies
+|Init Script|The script to be executed upon component initialization
+|Handle Msg Script|The script to be executed upon receipt of an inbound message
+|Ended with Success Script|The script to be executed upon successful completion of the flow
+|Ended with Error Script|The script to be executed upon a failed completion of the flow. Note: this will not be called if a flow uses an Assert component to capture an error.  This only triggers on regular flow errors.
+|link:log-input[Log Input]|
+|link:log-output[Log Output]|
+|link:inbound-queue-capacity[Inbound Queue Capacity]|
+
+|===========================================
+
+
+
+====== Example 1.  Send Text Message
+----
+String body = "My Text Message Body";
+callback.sendTextMessage(null, body);
