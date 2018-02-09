@@ -23,7 +23,7 @@ forwardMessageWithParameters(['filename.property':fileName]);
 ----
 
 ===== Forward entity once
-Checks if an Entity message has already been sent during the process of a previous message.  Demonstrates the use of the scriptContext variable provided by link:script-helper[Script Helper].
+Checks if an Entity data row has already been sent during the process of a previous message.  Demonstrates the use of the scriptContext variable provided by link:script-helper[Script Helper].
 ----
 if (inputMessage instanceof EntityDataMessage) {
     def datas = inputMessage.getPayload()
