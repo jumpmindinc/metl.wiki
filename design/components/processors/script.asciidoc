@@ -5,11 +5,9 @@
 |Icon|image:images/icons/metl-script-48x48-color.png[]
 |Use When|A custom action should be performed that can be written using Groovy
 |Samples|
-|Description|The script component executes one or more configurable groovy script.  Groovy scripts can be configured to run at different
-points in the component lifecycle including Component Initialization (onInit), Inbound message arrival (onHandleMessage), 
-Successful flow completion (onSuccess), and Flow completion with error (onError).  The different run points are implemented as methods in  
-link:script-helper[Script Helper].  All methods and fields in `ScriptHelper` are available
-for use in your script.
+|Description|The script component executes one or more configurable groovy scripts.  Groovy scripts can be configured to run at different points in the component lifecycle including Component Initialization (onInit), Inbound message arrival (onHandleMessage), Successful flow completion (onSuccess), and Flow completion with error (onError).  The different run points are implemented as methods in link:script-helper[Script Helper].  All methods and fields in `ScriptHelper` are available for use in your script.
+
+There are several link:script-templates[Templates] that can be referenced or used as a starting point to building your script.  
    
 |Inbound Message Type|Any Message Type
 |Output Message Type|Any Message Type
