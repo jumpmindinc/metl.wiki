@@ -1,0 +1,32 @@
+==== Script Templates
+===== Overview
+Metl comes with a set of templates available for use within a script component.  These templates demonstrate a broad set of capabilities of several common integration scenarios.  They can be expanded and built upon to accomplish various tasks that may not be as easily accomplished using core components.  
+
+===== Templates
+* <<Create filename parameter>> - Create a parameter to hold a generated filename
+* <<Forward entity once>> - Forwards an Entity message only one time
+* <<Generate entity data message>> - Creates several Entity objects with Attributes
+* <<Set email variables>> - Builds various email fields as parameters such as subject line, body, to 
+* <<Track number of records>> - Gets the number of records in a message
+* <<Upload input data as file to web server>> - Demonstrates how to read incoming messages and post this data to a file on a web server
+* <<Use jdbc to get id>> - Demonstrates use of custom Methods and jdbc to update attribute data
+* <<Use script context with entity iterator>> - Creates a list of attribute values and forwards this as a parameter
+
+===== Create filename parameter
+Creates a filename using the current date-time as part of the name and sets this value in a parameter called filename.property that can be referenced in subsequent components such as a link:text-file-writer[Text File Writer].
+
+===== Forward entity once
+Checks if an Entity message has already been sent during the process of a previous message.  Demonstrates the use of the scriptContext variable provided by link:script-helper[Script Helper].
+
+===== Generate entity data message
+Creates new EntityData objects and forwards these as entity messages.  This template demonstrates the setting of Entity Attribute values and how to forward these using the link:script-helper[Script Helper] function sendEntityDataMessage().
+
+===== Set email variables
+
+===== Track number of records
+
+===== Upload input data as file to web server
+
+===== Use jdbc to get id
+
+===== Use script context with entity iterator
