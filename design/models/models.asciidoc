@@ -15,7 +15,12 @@ This file represents people including their last name, first name, gender and da
 way, you must model the data contents of the file.  I.E. define an entity named something like Person, and then define attributes for that person 
 (lastName, firstName, gender, dateOfBirth).
 
-To create a new model, click on the "Models" folder in the navigation pane, and then click "New" - "Model" as shown below.  
+==== Relational Models vs Hierarchical Models
+A model in Metl can either be a relational model or a hierarchical model.  The model type needed depends directly on the structure of the data to be modeled.  Data coming from or going to a relational database, most commonly utilizes a relational model.  A relational model has tables, columns, primary keys, foreign keys, etc.  A relational model in Metl is largely like a relational model in any relational database platform.  Hierarchical models are traditionally used when the data you are modeling  doesn't have explicit relationships defined in the data, but instead has relationships that are implicitly defined based on nesting of entities.  Hierarchical models are commonly used for xml and json structures which are used in service based architectures.
+
+==== Working with Models
+
+To create a new model, click on the "Models" folder in the navigation pane, and then click "New" - "Model", and then either "Relational" or "Hierarchical" as shown below.  For this example, we will create a Relational Model as the contents of the file will be sent to a relational database.  
 
 image:images/screenshots/design/models-new-model.png[width=300]
 
@@ -26,10 +31,11 @@ Highlighting an entity and clicking the "Add Attribute" button will add an attri
 image:images/screenshots/design/models-edit-model.png[]
 
 [discrete]
-==== Importing Models from a Relational Database
+
+==== Importing Relational Models from a Database
 
 Similarly when dealing with data in a relational database, there is an inherent model defined in the relational database itself.  I.E. 
-tables and columns equate to entities and attributes.  Metl models for relational databases can be automatically imported from the database
+tables and columns equate to entities and attributes.  Metl relational models for relational databases can be automatically imported from the database
 structure itself, or they can be maintained manually.  In order to import a model from a relational database, click the "Import..." button.  The
 following screen will be displayed which displays all database resources.  Drilling into a database resource allows the user to multi-select 
 one or more tables in order for those tables to be imported into the model.
