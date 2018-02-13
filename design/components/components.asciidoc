@@ -29,6 +29,7 @@ The following table shows a list of available components.
 |image:images/icons/metl-xml-formatter-out-48x48-color.png[]|link:format-xml[Format XML]|Model based data needs to be formatted into xml text
 |image:images/icons/metl-lookup-48x48-color.png[]|link:lookup[Lookup]|Reference data exists that needs to be looked up / retrieved by a specified key, and another attribute of the the resulting reference data passed to downstream components.
 |image:images/icons/metl-mapping-48x48-color.png[]|link:mapping[Mapping]|Data needs to be mapped from one set of entities/attributes (model structure) to another set of entities/attributes
+|image:images/icons/metl-mapping-48x48-color.png[]|link:rel-hier-mapping[Rel/Hier Mapping]|Data needs to be mapped from a relational model to a hierarchical model
 |image:images/icons/metl-merger-48x48-color.png[]|link:merger[Merger]|Different instances of model based records need to be merged into a single instance that combines the attributes from all instances.
 |image:images/icons/metl-message-logger-48x48-color.png[]|link:message-logger[Message Logger]|Messages need to be logged to the Metl console and log file
 |image:images/icons/metl-diff-48x48-color.png[]|link:data-diff[Model Data Diff]|A set of model based data needs compared to another set of model based data in order to generate insert/update/delete instructions for a writer component
