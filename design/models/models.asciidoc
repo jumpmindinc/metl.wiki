@@ -42,3 +42,29 @@ one or more tables in order for those tables to be imported into the model.
 
 image:images/screenshots/design/models-import-model.png[width=400]
 
+==== Importing Relational Models from a Comma Separated File
+
+If a relational model contains several entity and/or attributes you can use a comma separated file to import the model layout.  In order to import a model from a file, click the "Import..." button, then select "Relational CSV File".  The following screen will be displayed where you can click the button to choose your file.  Then click "Import".
+
+image:images/screenshots/design/models-import-file-model.png[width=400]
+
+The CSV file must contain only 5 columns with no header row.  The columns are as follows:
+|===========================================
+|Entity Name|Required *first row of each Entity|This is the name of your Entity, it is only required on the first row for a given Entity.  Subsequent rows (attributes) will assume the prior Entity if none is provided.
+|Attribute Name|Required|This is the name of the Attribute
+|Description|Optional|A description of the Attribute
+|Data Type|Optional|This is the data type of the attribute.  Note: if none is provided or if the value is not a valid type, a type of "OTHER" will be used.  These can then be manually edited later.
+|Is Primary Key|Optional|This defines whether the attribute should be treated as the PK of the Entity.  Valid values are 'Y', 'Yes', 'X' or 1.  Any other value entered will be ignored and the attribute will not be marked as a PK.
+|===========================================
+
+==== Example file
+----
+ENTITY_1,Attribute_1,Description of Attribute 1,INTEGER,X
+,Attribute_2,Description of Attribute 2,VARCHAR(20),
+,Attribute_3,,CHAR,
+ENTITY_2,Attr1,,BIGINT,
+ENTITY_2,Attr2,,STRING,
+ENTITY_2,Attr3,Key Field,INTEGER,Y
+ENTITY_2,Attr4,,DECIMAL(9,2),
+----
+
