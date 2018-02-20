@@ -57,7 +57,7 @@ TIP: The separator for the classpath shown above depends on the operating system
 If Metl is NOT being run as a service, set the classpath to include the additional jdbc drivers as well as the metl.war and launch metl by specifying the class name within the .war file as shown below.
 
 ----
-java -cp /path/to/oracle/jdbc/driver/ojdb6.jar;/path/to/metl/metl.war org.jumpmind.metl.Metl
+java -cp /path/to/oracle/jdbc/driver/ojdbc6.jar;/path/to/metl/metl.war org.jumpmind.metl.Metl
 ----
 
 ===== Example database drivers and urls
