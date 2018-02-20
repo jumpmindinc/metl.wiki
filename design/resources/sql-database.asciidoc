@@ -19,7 +19,7 @@ validated by calling the isValid() method
 |Min Idle|The minimum number of connections that can remain idle in the pool, without extra ones being created, or zero to create none
 |Wait Time (ms)|The maximum number of milliseconds that the pool will wait (when there are no available connections) for a connection to be 
 returned before throwing an exception, or -1 to wait indefinitely
-|Evict Time (ms)|The minimum amount of time an object may sit idle in the pool before it is eligable for eviction by the idle object evictor (if any)
+|Evict Time (ms)|The minimum amount of time an object may sit idle in the pool before it is eligible for eviction by the idle object evictor (if any)
 |Test on Borrow|The indication of whether objects will be validated before being borrowed from the pool. If the object fails to validate, it will be 
 dropped from the pool, and we will attempt to borrow another
 |Test on Return|The indication of whether objects will be validated before being returned to the pool
