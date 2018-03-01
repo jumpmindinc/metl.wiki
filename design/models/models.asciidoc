@@ -68,3 +68,14 @@ ENTITY_2,Attr3,Key Field,INTEGER,Y
 ENTITY_2,Attr4,,DECIMAL(9,2),
 ----
 
+
+==== Importing Relational Models from a source file containing a Column Header row 
+
+If a source file contains a delimited header row of column names you can use this to create a relational model with attributes of the column names from the file.  In order to import a model from the header row in a file, click the "Import..." button, then select "Source File Header Row".  The following screen will be displayed where you will enter the Entity Name, Delimiter (single character delimiter ie: , \ | \t ...) and click the button to choose your file.  Then click "Import".
+
+image:images/screenshots/design/models-import-header-model.png[width=400]
+
+The source file must have a header row that contains a delimited set of column names to use as attribute names.  The attributes will be created as VARCHAR data types and none will be selected as PK and no descriptions will be added.
+|===========================================
+
+
