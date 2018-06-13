@@ -24,6 +24,7 @@ one time per message received, Per Entity - for every entity record in an input 
 |link:enabled[Enabled]|
 |Run When|Timing of when to run the defined sql.  Whether the sql executes after each message received, once per entity record in a message or on flow
 completion. 
+|File|File containing Sql statements to run.  If a value is included here it will be used instead of any Sql Statements in the next box.
 |Sql|Sql statement(s) to run.  Could be an insert, update or delete statement.  Multiple statements can be executed by including a semi-colon (;) between 
 sql statements.
 |link:log-input[Log Input]|
