@@ -39,3 +39,4 @@ There are several link:script-templates[Templates] that can be referenced or use
 ----
 String body = "My Text Message Body";
 callback.sendTextMessage(null, body);
+----
