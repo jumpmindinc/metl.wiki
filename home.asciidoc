@@ -1,6 +1,6 @@
 = Metl User Guide
 
-Copyright (C) 2017 JumpMind, Inc
+Copyright (C) 2018 JumpMind, Inc
 
 Version @version@
 
