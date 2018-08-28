@@ -76,6 +76,3 @@ If a source file contains a delimited header row of column names you can use thi
 image:images/screenshots/design/models-import-header-model.png[width=400]
 
 The source file must have a header row that contains a delimited set of column names to use as attribute names.  The attributes will be created as VARCHAR data types and none will be selected as PK and no descriptions will be added.
-|===========================================
-
-
