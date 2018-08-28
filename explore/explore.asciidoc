@@ -1,4 +1,4 @@
-
+[id="explore",reftext="Explore"]
 == Explore
 
 The explore screen is for users to explore deployed resources.  Metl currently supports 
