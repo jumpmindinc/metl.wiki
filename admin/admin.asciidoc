@@ -1,4 +1,4 @@
-
+[id="admin",reftext="Admin"]
 == Admin
 
 The administration screens allow setup of admin data including:
