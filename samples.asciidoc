@@ -1,4 +1,4 @@
-
+[id="samples",reftext="Samples"]
 == Samples
 
 Metl comes packaged with a Samples project that has many sample integrations (flows) to demonstrate some of the capabilities of the platform.
