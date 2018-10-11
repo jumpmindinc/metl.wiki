@@ -3,7 +3,7 @@
 ===== Overview
 Flow Parameters are set on a flow. These parameters can be set when the flow is run by manually configuring the parameters or via a REST service call.
 
-Many of the built in METL components support including parameters within the configuration. Parameters are referenced within a configuration via a token. e.g. '$(_jobName)'
+Many of the built in METL components support including parameters within the configuration. Parameters are referenced within a configuration via a token. e.g. '$(_flowName)'
 
 In addition to user created parameters, METL provides several built in parameters that can be useful. These are automatically set when the flow runs.
 
