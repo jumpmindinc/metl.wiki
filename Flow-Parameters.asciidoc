@@ -9,7 +9,7 @@ In addition to user created parameters, METL provides several built in parameter
 
 [options="header" cols="<25%,<75%"]
 |===========================================
-|*Variable*|*Description*
+|*Parameter*|*Description*
 |_agentName|The name of the agent which the flow is deployed to.
 |_agentNameUrlEncoded|The agent's name encoded for use in a URL.
 |_deploymentName|The name given to the deployed flow.
