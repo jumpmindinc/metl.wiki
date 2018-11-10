@@ -51,13 +51,13 @@ See link:resources[resources] for additional details.
 === Why Metl?
 
 * Integrations can be configured in hours vs coding them in days or weeks
-* Metl is easy to install.  Simply download the .war file and run
-* Metl is web based.  No tools to install on each desktop.  Deploy locally, in your data center or in the cloud
-* Metl doesn't require heavy infrastructure.  Any windows or linux box will do
-* Metl is open.  No black box.  Download the source.  Write your own components if desired
-* Metl is proven in large integration scenarios
-* Metl is free.  The entire toolset is open source under the GPL license
-* Metl is supported.  JumpMind, Inc. provides professional support and services for any need
+* Common infrastructure code all taken care of (reading, writing, formatting, parsing, threading, etc.)
+* Easy to install.  Simply download the .war file and run
+* Web based.  No tools to install on each desktop.  Deploy locally, in your data center or in the cloud
+* Doesn't require heavy infrastructure.  Any windows or linux box will do
+* Open.  No black box.  Download the source.  Write your own components if desired
+* Proven in large integration scenarios
+* Supported.  JumpMind, Inc. provides professional support and services for any need for both the open source and commercial versions of Metl
 
 
 === System Requirements
