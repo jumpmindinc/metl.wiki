@@ -144,4 +144,4 @@ If Metl is running on the default port (42000) on the local machine, the url wou
 ----
 http://localhost:42000/metl
 ----
-=== ⭐️ Installing Metl as a service 
+=== ⭐️ Metl Pro Installer
