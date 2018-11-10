@@ -37,6 +37,7 @@ See link:flows[flows] for additional details.
 * _Directories_ - Connections to file systems.  Local, FTP, SFTP and SMB are all supported
 * _HTTP Resource_  - An HTTP connection to REST or SOAP based services
 * _Mail Session_ - An SMTP connection that can be used to send and receive email
+* _Subscribe_ - A connection to a JMS queue
 
 See link:resources[resources] for additional details.
 
