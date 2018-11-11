@@ -183,8 +183,11 @@ image:images/screenshots/install/service_options.png[role="left",width=570]
 The next screen allows selection of whether Metl will listen over HTTP, HTTPS or both.  It also allows selection of ports on which Metl will listen.  Default ports are shown.  Ensure selected ports are not in use by other software.  If the installer detects the ports are in use elsewhere and not available, it will not allow moving forward.
  
 image:images/screenshots/install/ports.png[role="left",width=570]
- 
- 
-   
 
- 
+The next screen allows for selection of how much memory the Metl server will be allowed to use.  Memory usage for Metl depends directly on the number, type, configuration and volume of data Metl will be be used to integrate.  
+
+image:images/screenshots/install/memory.png[role="left",width=570]
+
+Subsequent screens allow review and status of the Metl installation.  Once the installation is complete, the Metl control center will be displayed.  From this control center, Metl can be started and stopped (regardless of whether Metl was installed as a service or not), and the web console can also be displayed.
+
+image:images/screenshots/install/control_center.png[role="left",width=570]
