@@ -158,4 +158,4 @@ java -jar metl-<version>-setup.jar
 
 The first screen in the installer is the wecome screen shown below.
 
-image:images/screenshots/install/welcome.png[]
+image:images/screenshots/install/welcome.png[role="left",width=300]
