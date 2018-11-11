@@ -144,4 +144,18 @@ If Metl is running on the default port (42000) on the local machine, the url wou
 ----
 http://localhost:42000/metl
 ----
-=== ⭐️ Metl Pro Installer
+=== ⭐️ Metl Commercial Installer
+
+The commercial version of the Metl product comes with an installer that allows for installation via a gui
+installer.  As part of the installer, installation directory, ports, memory usage, service installation, etc.
+can be completed.  The installer can be downloaded from the link:http://www.jumpmind.com/products/metl/overview[JumpMind Website].
+The installer file metl-<version>-setup.jar file can be run on windows, linux or unix based systems by running the following command.
+Ensure you have administrative privileges if installing as a service.
+
+----
+java -jar metl-<version>-setup.jar
+----
+
+The first screen in the installer is the wecome screen shown below.
+
+image:images/screenshots/install/welcome.png[]
