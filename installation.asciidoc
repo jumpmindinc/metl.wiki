@@ -158,40 +158,40 @@ java -jar metl-<version>-setup.jar
 
 The first screen in the installer is the welcome screen shown below.
 
-image:images/screenshots/install/welcome.png[role="left",width=300]
+image:images/screenshots/install/welcome.png[role="left",width=570]
 
 The next screen in the installer allows you to chose from installing a new version of the software in an empty directory structure or 
 upgrading an existing Metl installation from a prior version.  If upgrading, the installer will check the prior version and provide information
 about compatibility information between the versions, etc.
 
-image:images/screenshots/install/new_or_upgrade.png[role="left",width=300]
+image:images/screenshots/install/new_or_upgrade.png[role="left",width=570]
 
 The next screen in the installer allows for review and acceptance of the Metl Commercial license agreement.  Review carefully, and let us know
 if you have any questions.
 
-image:images/screenshots/install/license.png[role="left",width=300]
+image:images/screenshots/install/license.png[role="left",width=570]
 
 The next screen allows selection of the installation directory for Metl.  Browse and select the desired directory and ensure
 the logged in user has appropriate rights to the directory.  
 
-image:images/screenshots/install/install_dir.png[role="left",width=300]
+image:images/screenshots/install/install_dir.png[role="left",width=570]
 
  The next screen allows selection of the packages to install.  Select whether you want documentation installed locally or whether you will
  reference the documentation from the web site.
  
- image:images/screenshots/install/packages.png[role="left",width=300]
+ image:images/screenshots/install/packages.png[role="left",width=570]
  
  The next screen allows selection of whether Metl will be installed as a service (i.e. it will automatically be started each time the computer
  starts up).  Metl can be installed as a Linux, Unix or Windows service.  If installing as a service, ensure the install process has
  administrative privileges.
  
- image:images/screenshots/install/service_options.png[role="left",width=300]
+ image:images/screenshots/install/service_options.png[role="left",width=570]
  
  The next screen allows selection of whether Metl will listen over HTTP, HTTPS or both.  It also allows selection of ports on which Metl 
  will listen.  Default ports are shown.  Ensure selected ports are not in use by other software.  If the installer detects the ports
  are in use elsewhere and not available, it will not allow moving forward.
  
- image:images/screenshots/install/ports.png[role="left",width=300]
+ image:images/screenshots/install/ports.png[role="left",width=570]
  
  
    
