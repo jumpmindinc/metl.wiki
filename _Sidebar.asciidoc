@@ -1,6 +1,8 @@
 [options="compact"]
 . link:introduction[Introduction]
 . link:installation[Installation]
+.. link:open-source-installation[Open Source Installation]
+.. link:commercial-installation[Commercial Installation]
 . link:ui[User Interface]
 . link:design[Design]
 .. link:projects[Projects]
