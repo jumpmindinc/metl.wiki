@@ -31,7 +31,8 @@ The Metl UI is split into five
 major areas:
 
  * link:design[Design] - Design and Develop Integrations
- * link:deploy[Deploy] - Deploy integrations to a Metl run time agent
+ * ⭐ link:release[Release] - Create release packages for versioning and deployment to a run time agent
+ * ⭐ link:deploy[Deploy] - Deploy integrations to a Metl run time agent
  * link:manage[Manage] - Manage integrations that have been run on a given agent including looking at past executions, etc.
  * link:explore[Explore] - Explore resources that are configured for this Metl instance
  * link:admin[Admin] - Administrative management of Metl including defining system users, managing logging levels, etc.
