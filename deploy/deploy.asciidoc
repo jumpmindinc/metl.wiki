@@ -1,5 +1,5 @@
 [id="deploy",reftext="Deploy"]
-== Deploy
+== ⭐ Deploy
 
 Once flows have been designed and configured, they can be deployed to a Metl agent to be run.  When a flow is deployed to an
 agent, its associated resources are also deployed to that agent and can be configured differently for each agent deployment.
