@@ -14,7 +14,7 @@ image:images/screenshots/release/release-package-list.png[width=570]
 
 Once the projects are released to production, the release package can be finalized. Selecting a release package, and selecting the "Finalize" button will finalize the release. 
 
-image:images/screenshots/release/finalized.png[width=270]
+image:images/screenshots/release/finalized.png[width=570]
 
 Once the release package is finalized, Metl will make a copy of those project versions with the version label identified in the release package.  In the design view, you will notice a locked project version that represents the project version when the release package was finalized.  This version can be viewed, but not edited.  A new version of the project master will also be available in the design view for future editing of the project.
 
