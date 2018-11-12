@@ -2,11 +2,11 @@
 == ⭐ Release
 The release process allows projects to be version controlled once they are ready for deployment to a production environment.  Think of the release process as a means to create a package of things that will be deployed or a given project, sprint, etc.  The main release screen is shown below.
 
-image:images/screenshots/release/release.png[width=270]
+image:images/screenshots/release/release.png[width=570]
 
 The "Add" button allows a new release package to be created.  
 
-image:images/screenshots/release/add-release-package.png[width=270]
+image:images/screenshots/release/add-release-package.png[width=570]
 
 Each release package can be provided metadata including a Name, Version and Release Date.  I.E. (Name: Samples Initial Release, Version: 1.0.0, Release Date: 11/11/18).  Once the metadata for the release package is entered, projects and project versions can be selected to be included in the Release Package (I.E. Project: Samples, Version: master).  Note that when a release package is first created, the "Released" column is set to "false", i.e. the Release Package hasn't been released / versioned yet.  At this ponit, changes to the projects added to the release package can continue to be made in the Design process until the integrations are tested and ready to go.
 
