@@ -37,6 +37,7 @@ There are several link:script-templates[Templates] that can be referenced or use
 
 ====== Example 1.  Send Text Message
 ----
+info("Send a text message");
 String body = "My Text Message Body";
 callback.sendTextMessage(null, body);
 ----
