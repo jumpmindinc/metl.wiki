@@ -18,6 +18,7 @@
 |Name|Description
 |link:input-model[Input Model]|
 |link:output-model[Output Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:run-when[Run When]|
 |Delay (ms)|The amount of time in milliseconds that the messages will be delayed before being passed to downstream components
