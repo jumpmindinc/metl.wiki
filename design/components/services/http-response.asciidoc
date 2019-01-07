@@ -18,6 +18,7 @@ hosted by the Metl server
 |Name|Description
 |Input Model|If an input model is specified, Metl will attempt to automatically marshal the payload of the entity based inbound message 
 to the http response component into a json or xml outbound message  See <<http-response-example-1>> below.   
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Content Type|The content type of the output.  If an input model is specified, and the http response component is automatically
 marshalling the output, the content type will be set automatically based on the accept parameter of the request.  If no input model
