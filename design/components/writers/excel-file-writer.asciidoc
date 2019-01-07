@@ -24,6 +24,7 @@ The current version of the Excel File Writer only allows the writing of a single
 |Name|Description
 |Resource|The file based resource (either local or remote) on which the file will be written.
 |link:input-model[Input Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Excel Output Type|The type of Excel file to generate.  (.xls or .xlsx)
 |Must Exist|Requires the file to exist prior to writing
