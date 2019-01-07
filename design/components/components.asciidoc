@@ -17,11 +17,11 @@ The following table shows a list of available components.
 |image:images/icons/metl-xml-formatter-48x48-color.png[]|link:xml-reader[XML Reader]|An XML file needs to be read and element content of that file sent as individual messages
 3+|Processors
 |image:images/icons/metl-assert-48x48-color.png[]|link:assert[Assert]|Check for an assertion
-|image:images/icons/metl-flow-48x48-color.png[]|link:embed-flow[Embed Flow]|A flow needs to be embedded in another flow
 |image:images/icons/metl-content-router-48x48-color.png[]|link:content-router[Content Router]|Content within a message needs to be routed to different downstream components in the existing flow
 |image:images/icons/metl-deduper-48x48-color.png[]|link:deduper[DeDupe]|Input model based records must be deduplicated before being sent to downstream components
 |image:images/icons/metl-delay-48x48-color.png[]|link:delay[Delay]|A delay is needed when sending data between components
 |image:images/icons/testtube-green-48.png[]|link:deserializer[Deserializer]|A component that will parse XML or JSON to a Model
+|image:images/icons/metl-flow-48x48-color.png[]|link:embed-flow[Embed Flow]|A flow needs to be embedded in another flow
 |image:images/icons/metl-execute-48x48-color.png[]|link:execute[Execute]|There is a need to execute an operating system command as part of a flow
 |image:images/icons/metl-file-util-48x48-color.png[]|link:file-util[File Util]|Files need to be renamed, copied, moved or deleted
 |image:images/icons/metl-delimitedformatter-out-48x48-color.png[]|link:format-delimited[Format Delimited]|Model based data needs to be formatted into delimited text
