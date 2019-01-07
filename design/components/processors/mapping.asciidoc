@@ -18,6 +18,7 @@
 |Name|Description
 |link:input-model[Input Model]|
 |link:output-model[Output Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Set Unmapped Attributes To Null|Whether attributes in the output model that don't have a mapping specified from the input model should be set to null.
 |Entity Per Record|Determines whether inbound records will be split into multiple output records, one for each entity.  Defaults to false. 
