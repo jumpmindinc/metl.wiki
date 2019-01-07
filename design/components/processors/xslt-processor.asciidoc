@@ -17,6 +17,7 @@ messgaes to downstream components.
 [options="header" cols="<25%,<75%"]
 |===========================================
 |link:input-model[Input Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Output all attributes|
 |XML Format|
