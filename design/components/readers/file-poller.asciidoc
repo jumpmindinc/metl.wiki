@@ -18,6 +18,7 @@
 |Name|Description
 |Resource|The File based resource on which the File Poller should operate
 |link:input-model[Input Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:run-when[Run When]|
 |Get File Pattern From Message|Get the file pattern from an inbound text message versus the File Pattern parameter below.
