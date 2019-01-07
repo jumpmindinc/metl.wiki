@@ -18,6 +18,7 @@ another source component.
 |===========================================
 |Name|Description
 |link:input-model[Input Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Lookup Data Source|The source component that will send reference data (to be looked up) to the Lookup component
 |Lookup Key Attribute|The model attribute in the reference data that will be used as the lookup key to the reference data
