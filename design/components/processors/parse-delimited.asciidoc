@@ -16,6 +16,7 @@
 |===========================================
 |Name|Description
 |link:output-model[Output Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Delimiter|The character that represents the delimiter in the inbound text message.  Delimiters can be specified with a simple character like a , or ^, or they can be specified by a hex string (for special characters) like \u00fd
 |Quote |The string or character that is used to quote string text in the inbound text message.  
