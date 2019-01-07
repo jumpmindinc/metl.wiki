@@ -15,6 +15,7 @@
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
