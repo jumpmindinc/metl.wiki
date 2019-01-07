@@ -3,4 +3,10 @@
 
 The Error Suspense Step provides a way to allow a flow to continue if an error is encountered while processing a message.
 
-By default, when a Metl flow encounters an error, the entire flow will fail.  In some cases it may be desired to continue processing the rest of the data and just send the failed message as an alert or email as a notification instead of failing the whole flow.  One scenario where this may be useful is while using a link:web[web] component.  Some instances when a web request fails you may want to continue on with additional web requests and just save off the failed request to process at a later time and not keep your flow failing until the request is fixed.
+By default, when a Metl flow encounters an error, the entire flow will fail.  With the Error Suspense Step option, as long as there is no step selected in the drop down the flow will continue to fail but if the desire is to skip a failure and continue processing then a step must be defined on the component the failure might occur on.  Every component provides this option to send the error message on and continue.
+
+When a message fails on a component that has an Error Suspense Step defined, the input message that failed is forwarded to the error step and then the actual error message received is included in the 'Exception' message header parameter.
+
+One example where this may be useful is while using a link:web[web] component.  There may be cases when several messages are sent to a web request during a single run of a flow and if one fails you may want to continue on with the remaining requests while forwarding the failed message in an email.
+
+As the consumer of an error message, you must know the type of message to expect, such as text vs binary, and provide subsequent components that align with this output type.  For instance, a web request can output binary or text as the type so the error suspense step needs to match this type such as Text File Writer or Binary File Writer.
