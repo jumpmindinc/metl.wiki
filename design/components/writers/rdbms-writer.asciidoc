@@ -24,6 +24,7 @@ or a combination of an update and insert in either order depending on selections
 |Name|Description
 |Resource|The SQL Database Resource on which the SQL query should be run to write the data.  
 |link:input-model[Input Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Catalog|The catalog where the target table resides 
 |Schema|The schema where the target table resides
