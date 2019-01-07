@@ -16,6 +16,7 @@
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description 
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Search For (regex)|A regular expression that describes the text for which to search
 |Replace With|A text string that should be used to replace the text found by the Search For (regex) parameter
