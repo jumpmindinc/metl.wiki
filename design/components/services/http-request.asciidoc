@@ -16,7 +16,8 @@
 |===========================================
 |Name|Description
 |Output Model|If an output model is specified, Metl will attempt to automatically unmarshal the payload of the inbound message (either xml or json) 
-into the structure specified by the output model definition.  See <<http-request-example-1>> below.   
+into the structure specified by the output model definition.  See <<http-request-example-1>> below.
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.   
 |link:enabled[Enabled]|
 |HTTP Method|The http method for which http requests will be directed to this component.  Either, GET, PUT, POST or DELETE.
 |Path|The path definition for which http requests will be directed to this component.  This is a partial path that will be used in conjunction
