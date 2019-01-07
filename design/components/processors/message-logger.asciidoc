@@ -17,6 +17,7 @@
 |===========================================
 |Name|Description
 |link:input-model[Input Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Qualify Entity Attributes with Entity Name|Whether attributes passed in a Model Based Message should be displayed with the Entity Name.  If checked, 
 the Entity Name will be displayed.
