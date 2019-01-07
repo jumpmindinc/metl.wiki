@@ -21,6 +21,7 @@ NOTE: Using the entity/attribute sort option will use an H2 database to load the
 |===========================================
 |Name|Description 
 |link:input-model[Input Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Sort Entity.Attribute (optional)|The single model entity and attribute to sort the data by.  The entity and attribute must be concatenated with a period (entity.attribute).  
 
