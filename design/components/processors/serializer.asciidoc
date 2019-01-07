@@ -17,6 +17,7 @@
 |===========================================
 |Name|Description
 |link:input-model[Input Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Format|Can have values of AUTOMATIC, JSON or XML.  Default is AUTOMATIC.  If AUTOMATIC is chosen, then the serializer will attempt to look at the flow parameters to determine what format should be used.  If an Http Request started the flow, then the Accept header, the Content-Type header and the format parameter will all be inspected in order to determine the type.
 |Structure|Options for how to format the document.  Options are: BY_TABLE and BY_INBOUND_ROW
