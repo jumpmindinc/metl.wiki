@@ -22,6 +22,7 @@ Attachments can also be included with the email message.  The file(s) to be atta
 |Name|Description
 |Resource|A mail server session.  If this is left blank, then the global mail server session will be used  
 |link:input-model[Input Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Subject|The subject line for the email.  This can be templated
 |Body|The body text for the email.  This can be templated
