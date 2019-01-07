@@ -21,6 +21,7 @@ There are several link:script-templates[Templates] that can be referenced or use
 |Resource|A resource that can be accessed and utilized by the script.    
 |link:input-model[Input Model]|
 |link:output-model[Output Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Import Statements|Import statements for external dependencies
 |Init Script|The script to be executed upon component initialization
