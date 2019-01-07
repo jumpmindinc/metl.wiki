@@ -23,7 +23,7 @@ parsed as defined within the component editor.
 |Name|Description
 |Resource|The file based resource (either local or remote) on which the file to be read resides.
 |link:output-model[Output Model]|
-|link:error-suspense-step[Error Suspense Step]|The name of the linked component to forward failed messages to.
+|link:error-suspense-step[Error Suspense Step]|(optional) The name of the linked component to forward failed messages to.
 |link:enabled[Enabled]|
 |link:run-when[Run When]|
 |Get File Name From Message|If selected, the path and file name to be read will be determined by the payload of the
