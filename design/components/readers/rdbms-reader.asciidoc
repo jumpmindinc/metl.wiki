@@ -27,6 +27,7 @@ entity and attribute.  See <<rdbms-reader-example-2>> below.
 |Resource|The SQL Database Resource on which the SQL query should be run to read data.  
 |link:input-model[Input Model]|
 |link:output-model[Output Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Sql|The sql query or script that will be executed for this reader.  May have one or more statements to execute.
 |link:run-when[Run When]|This component also has the option of *PER ENTITY*.  This means that the component will execute SQL for each entity.
