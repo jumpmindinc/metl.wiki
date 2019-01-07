@@ -19,6 +19,7 @@ The Binary File Writer can write to one output file either locally or to a remot
 |===========================================
 |Name|Description
 |Resource|The file based resource (either local or remote) on which the file will be written.
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Path and File|The relative path and file of the file to be written.  The relative path and file are concatenated with the 
 absolute path specified in the File based resource 
