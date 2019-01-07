@@ -18,6 +18,7 @@
 |Name|Description
 |link:input-model[Input Model]|
 |link:output-model[Output Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Flow|The flow to be called
 |link:log-input[Log Input]|
