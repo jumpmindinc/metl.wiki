@@ -16,6 +16,7 @@
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:run-when[Run When]|
 |Text|The text constant that will be placed into the message payload and sent to downstream systems
