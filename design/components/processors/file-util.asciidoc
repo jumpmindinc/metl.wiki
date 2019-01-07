@@ -2,10 +2,10 @@
 ===== File Util
 [cols="<25%h,<75%"]
 |===========================================
-|Icon|image:images/icons/metl-file-util-48X48-color.png[]
+|Icon|image:images/icons/metl-file-util-48x48-color.png[]
 |Use When|Files need to be renamed, copied, moved or deleted
 |Samples|
-|Description|The File Util component provides a sets of file utilities that can be used to manipulate files at the operating system level including copying, reanmeing, moving or deleting.
+|Description|The File Util component provides a sets of file utilities that can be used to manipulate files at the operating system level including copying, renaming, moving or deleting.
 
 |Inbound Message Type|Any Message Type
 |===========================================
@@ -16,6 +16,7 @@
 |===========================================
 |Name|Description
 |Resource|The source file based resource (either local or remote) on which the source file(s) to be manipulated reside
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:run-when[Run When]|
 |Action|Either Copy, Rename, Move, Delete or Touch.  Copy will copy the file, move will move the file, delete will delete the file, and touch will update the files last updated date/time.
