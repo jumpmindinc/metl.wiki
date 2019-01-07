@@ -19,6 +19,7 @@ message is forwarded to the remaining downstream components.
 |Name|Description
 |link:input-model[Input Model]|
 |link:output-model[Output Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
