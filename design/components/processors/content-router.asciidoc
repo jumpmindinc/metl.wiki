@@ -17,6 +17,7 @@
 |===========================================
 |Name|Description
 |link:input-model[Input Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:rows-per-message[Rows Per Message]|
 |Only Route First Match|If checked, the content router will only route an inbound content to the first criteria in the criteria list that evaluates to true, not all criteria in the list that evaluate to true.
