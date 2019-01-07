@@ -23,6 +23,7 @@ it into an xml formatted text message.
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Resource|An Http resource where the service resides and can be called 
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:run-when[Run When]|When providing the web service request message set this to PER UNIT OF WORK.  When the request message is received from a prior component set this to PER MESSAGE
 |Append to URL|Text that will be appended to to the Connection url forming the base url for the web service call
