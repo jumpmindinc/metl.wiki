@@ -20,6 +20,7 @@ to downstream component(s).  Records may be deduped by Entity (full record) or A
 |===========================================
 |Name|Description
 |link:input-model[Input Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Dedupe Type|This is the type of dedupe to execute.  Options are ENTITY or ATTRIBUTE.  Entity will execute a full record compare and Attribute will only look for duplicate records based on selected attributes defined through the component editor screen.
 |Preserve Record|Applicable only when dedupe type is Attribute.  Options are 'First Record' or 'Last Record'.  If a duplicate record is found and 'First Record' is chosen then the first matched record is forwarded.  If 'Last Record' is chosen, then the final record matching the selected attribute(s) is forwarded and the earlier record(s) are dropped.
