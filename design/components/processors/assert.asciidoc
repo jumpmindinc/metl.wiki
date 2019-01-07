@@ -22,6 +22,7 @@ If any of the checks fail in the Assert it will Fail the flow.
 |Name|Description
 |link:input-model[Input Model]|
 |link:output-model[Output Model]|
+|link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Expected Number of Entity Messages|Number of entity messages expected.
 |Expected Number of Entities Per Entity Message|Number of entities per entity message expected.
