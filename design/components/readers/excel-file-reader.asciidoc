@@ -39,7 +39,7 @@ absolute path specified in the File based resource.
 |link:action-on-error[Action On Error]|
 |link:archive-on-error-path[Archive On Error Path]|
 |Header Lines to Skip|The number of header lines in the file that should be skipped and not sent to downstream components
-|Send Control Message on EOF|Whether to send a control message after receiving an EOF
+|Send Control Message on EOF|Whether to send a control message at EOF for each file read
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
