@@ -12,7 +12,7 @@ The file name(s) and path(s) of the file(s) to be read can be specified in the F
 below, or can be specified in the payload of the inbound message.   Excel files that are read are 
 parsed as defined within the component editor.
 
-A control message will be forwarded to downstream components once all files have been processed unless the 'Send Control Message on EOF' property is checked.
+A single control message will be forwarded to downstream components once all files have been processed unless the 'Send Control Message on EOF' property is checked.
 
 |Inbound Message Type|Text Based Message
 |Output Message Type|Entity Based Message
