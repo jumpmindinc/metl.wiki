@@ -5,8 +5,7 @@
 |Icon|image:images/icons/metl-gate-48x48-color.png[]
 |Use When|A component(s) needs to wait until another component has completely finished 
 |Samples|Service Get All Persons, Service Get All Persons Custom XML, Service Get Person By Id, Service Upsert Persons
-|Description|The Gate component passes all incoming messages except for messages from the control source component to a downstream component once the gate component
-receives the final unit of work control message from the control source.
+|Description|The Gate component queues up incoming messages until a control message is received from the gate control source step or if the unit of work boundary is reached and the option to 'Force Gate Open On No Source Message' is selected.  Then all queued messages are released to the downstream components.
    
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
@@ -22,6 +21,7 @@ receives the final unit of work control message from the control source.
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Gate Control Source|The source component that controls the opening of the gate
+|Force Gate Open On No Source Message|Whether to release all queued messages even if no source message is received
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
