@@ -15,6 +15,8 @@ selected fields.  When aggregate or other functions are used within the sql stat
 not be available for mapping to the output model, so hints may be used to map the field directly to an output model
 entity and attribute.  See <<rdbms-reader-example-2>> below.
 
+A control message will be forwarded to downstream components as determined by the 'Unit of Work' property defined below.
+
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
 |===========================================
