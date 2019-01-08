@@ -6,11 +6,11 @@
 |Use When|A file based resource needs to be checked for the existence of a file or set of files
 |Samples|
 |Description|The File Poller is used to look at a file based directory structure and send a message to downstream components if a file or files match a given file pattern exists.  The file poller sends a payload of an array list of strings with the file names of each file found that matches the File Poller's File Pattern parameter.  The File pattern parameter can be a single pattern or a list of patterns separated by commas.  Wildcards can be used in any pattern.   
-
-A single control message will be forwarded to downstream components once all file names have been processed through this step.
-
 |Inbound Message Type|None
 |Output Message Type|Text Based Message
+|Control Message Handling|*Input:* When a control message is received and 'Run When' is 'PER UNIT OF WORK' start the processing of this component or when any message other than a control is received and 'Run When' is not 'PER UNIT OF WORK'.
+
+*Output:* A single control message will be forwarded to downstream components once all files have been processed through this step.
 |===========================================
 
 ====== Properties
