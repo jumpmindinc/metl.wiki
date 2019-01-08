@@ -6,5 +6,5 @@ Indicates when the component will run.  Most components have options of PER UNIT
 |===========================================
 |*PER UNIT OF WORK*|The component will run when it receives a control message.
 |*PER MESSAGE*|The component will run when it receives a content message.
-|*PER ENTITY*|The component will run for every entity within a received content message.
+|*PER ENTITY*|The component will run once for each entity within a received content message.
 |===========================================
