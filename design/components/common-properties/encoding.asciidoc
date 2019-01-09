@@ -2,9 +2,13 @@
 ====== Encoding
 
 The encoding to use when reading or writing of text data.
+
 Examples include:
-UTF-8
-UTF-16
-ISO-8859-1
+
+* UTF-8
+
+* UTF-16
+
+* ISO-8859-1
 
 
