@@ -16,7 +16,7 @@ not be available for mapping to the output model, so hints may be used to map th
 entity and attribute.  See <<rdbms-reader-example-2>> below.
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
-|Control Message Handling|*Input:* 
+|Control Message Handling|*Input:* When a control message is received and 'Run When' is 'PER UNIT OF WORK' start the processing of this component or when any content message is received and 'Run When' is 'PER ENTITY' or else when any message other than a control is received and 'Run When' is 'PER MESSAGE' or this component is a start step (ie. no input links).
 
 *Output:* A control message will be forwarded to downstream components as determined by the 'Unit of Work' property defined below.
 |===========================================
