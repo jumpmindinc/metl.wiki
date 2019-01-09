@@ -9,6 +9,9 @@
    
 |Inbound Message Type|Any Message Type
 |Output Message Type|Any Message Type
+|Control Message Handling|*Input:* With all messages received by this component including control messages the routing criteria is checked and if it validates then the message will be forwarded to the target including control messages.
+
+*Output:* A control message will be forwarded only to target components where a message was routed based on the routing criteria unless the 'Send Control Message To All Nodes' property is checked (see below).
 |===========================================
 
 ====== Properties
@@ -20,6 +23,7 @@
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:rows-per-message[Rows Per Message]|
+|Send Control Messages To All Nodes|Whether a control message is forwarded to all nodes regardless of the results from the routing criteria.
 |Only Route First Match|If checked, the content router will only route an inbound content to the first criteria in the criteria list that evaluates to true, not all criteria in the list that evaluate to true.
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
