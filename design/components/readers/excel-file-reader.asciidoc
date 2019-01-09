@@ -15,7 +15,7 @@ parsed as defined within the component editor.
 |Output Message Type|Entity Based Message
 |Control Message Handling|*Input:* When a control message is received and 'Run When' is 'PER UNIT OF WORK' start the processing of this component or when any message other than a control is received and 'Run When' is 'PER MESSAGE'.
 
-*Output:* A single control message will be forwarded to downstream components once all files have been processed through this step unless the 'Send Control Message on EOF' property is checked.
+*Output:* A single control message will be forwarded to downstream components once all files have been processed through this step unless the 'Send Control Message on EOF' property is checked (see below).
 |===========================================
 
 ====== Properties
