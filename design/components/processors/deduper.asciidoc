@@ -12,6 +12,9 @@ to downstream component(s).  Records may be deduped by Entity (full record) or A
    
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
+|Control Message Handling|*Input:* When the link:flows-unit-of-work[Unit of Work Boundary] is received the dedupe process begins.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
