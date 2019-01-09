@@ -44,6 +44,7 @@ to the files row delimiter (i.e. <CR> or <CR><LF>)
 |link:encoding[Encoding]|
 |Header Lines to Skip|The number of header lines in the file that should be skipped and not sent to downstream components
 |Send Control Message on EOF|Whether to send a control message at EOF to downstream components for each file read
+|Number of times to read file content|Number of times this step will read the contents of each file and forward the results to downstream components
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
