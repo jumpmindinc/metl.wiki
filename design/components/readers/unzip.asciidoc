@@ -7,8 +7,12 @@
 |Samples|
 |Description|The Unzip component allows a compressed archive/zip file to be extracted so that its contents can be processed in the flow. 
 
+The filename(s) of the file(s) to be unzipped is expected to be provided as the input Text Message this component receives. 
 |Inbound Message Type|Text Based Message
 |Output Message Type|Text Based Message
+|Control Message Handling|*Input:* This component will only process files when an input text message is received.
+
+*Output:* A single control message will be forwarded to downstream components once all files have been processed through this step.
 |===========================================
 
 ====== Properties
