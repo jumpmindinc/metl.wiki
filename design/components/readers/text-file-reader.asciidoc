@@ -35,6 +35,7 @@ the path and file to be read is based on the File Path property below.
 |Must Exist|Whether the file to read must exist for the flow to execute.
 |File Path|The relative path and file of the file to be read.  The relative path and file are concatenated with the 
 absolute path specified in the File based resource.
+|Split On Line Feed|Whether to send the read in text as separate messages based on carriage return, line feed or combination of carriage return and line feed or as a single message
 |link:rows-per-message[Rows Per Message]|Records in the text file reader are defined by a line of data up
 to the files row delimiter (i.e. <CR> or <CR><LF>)
 |link:action-on-success[Action On Success]|
