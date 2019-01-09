@@ -9,6 +9,9 @@
 
 |Inbound Message Type|Any Message Type
 |Output Message Type|Text Based Message
+|Control Message Handling|*Input:* When a control message is received and 'Run When' is 'PER UNIT OF WORK' start the processing of this component or when any message other than a control is received and 'Run When' is not 'PER UNIT OF WORK'.
+
+*Output:* A single control message will be forwarded to downstream components once all files have been processed through this step unless the 'Send Control Message on Text Send' property is checked (see below).
 |===========================================
 
 ====== Properties
