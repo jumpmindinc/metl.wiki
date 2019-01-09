@@ -38,7 +38,7 @@ absolute path specified in the File based resource.
 |Split On Line Feed|Whether to send the read in text as separate messages based on carriage return, line feed or combination of carriage return and line feed or as a single message
 |link:rows-per-message[Rows Per Message]|Records in the text file reader are defined by a line of data up
 to the files row delimiter (i.e. <CR> or <CR><LF>)
-|link:action-on-success[Action On Success]|
+|link:action-on-flow-success[Action On Flow Success]|
 |link:archive-on-success-path[Archive On Success Path]|
 |link:action-on-error[Action On Error]|
 |link:archive-on-error-path[Archive On Error Path]|

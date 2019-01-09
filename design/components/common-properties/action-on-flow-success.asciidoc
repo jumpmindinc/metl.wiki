@@ -1,4 +1,4 @@
-[[action-on-success]]
+[[action-on-flow-success]]
 ====== Action on Flow Success
 
 Either None, Archive or Delete.  If Delete, the input file will be deleted after it is successfully read.
