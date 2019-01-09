@@ -31,6 +31,7 @@ entity and attribute.  See <<rdbms-reader-example-2>> below.
 |link:output-model[Output Model]|
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
+|Get SQL From Message|Whether to use the input text message (from an input link) as the SQL to submit.
 |Sql|The sql query or script that will be executed for this reader.  May have one or more statements to execute.
 |link:run-when[Run When]|This component also has the option of *PER ENTITY*.  This means that the component will execute SQL for each entity.
 |Unit of Work|When the 'Run When' option is PER UNIT OF WORK this defines when an 'end of transaction' (control message) is forwarded to downstream components.  
@@ -40,7 +41,9 @@ COMPONENT LIFETIME - Send one final control message after the entire SQL content
 SQL SCRIPT - Send a control message once per SQL script completed
 
 SQL STATEMENT - Send a control message after each SQL statement completed
+|Query Timeout (seconds)|Sets the query timeout for statements that this component executes.  Default is -1, indicating to use the JDBC driver's default.  
 
+Note: Any timeout specified here will be overridden by the remaining transaction timeout when executing within a transaction that has a timeout specified at the transaction level.
 |link:rows-per-message[Rows Per Message]|
 |Trim Columns|Whether leading and trailing spaces should be trimmed from character fields after being selected from the database and 
 before they are placed in the output model format
