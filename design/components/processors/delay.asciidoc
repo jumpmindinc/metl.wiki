@@ -9,6 +9,9 @@
    
 |Inbound Message Type|Any Message Type
 |Output Message Type|Any Message Type
+|Control Message Handling|*Input:* When a control message is received and 'Run When' is 'PER UNIT OF WORK' start the processing of this component or when any message other than a control is received and 'Run When' is not 'PER UNIT OF WORK'.
+
+*Output:* A single control message will be forwarded to downstream components once the delay time has elapsed.
 |===========================================
 
 ====== Properties
@@ -16,8 +19,6 @@
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
-|link:input-model[Input Model]|
-|link:output-model[Output Model]|
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:run-when[Run When]|
@@ -25,5 +26,6 @@
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
+|link:thread-count[Thread Count]|
 
 |===========================================
