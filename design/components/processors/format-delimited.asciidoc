@@ -9,6 +9,9 @@
    
 |Inbound Message Type|Model Based Message
 |Output Message Type|Text Based Message
+|Control Message Handling|*Input:* As entity messages are received this component will process the data.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
@@ -22,6 +25,7 @@
 |Delimiter|The character that should be used to delimit the attribute values
 |Quote Character|The character that should be used to quote the attribute values that are of type String
 |Header line|Whether a header line should be created that contains attribute column names
+|Trim Columns|Whether to trim the data before it is formatted and forwarded
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
