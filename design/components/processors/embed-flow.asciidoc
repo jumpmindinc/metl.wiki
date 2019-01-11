@@ -9,6 +9,9 @@
 
 |Inbound Message Type|Any Message Type
 |Output Message Type|Any Message Type
+|Control Message Handling|*Input:* All messages as received are forwarded to the flow that is embeded.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been forwarded.
 |===========================================
 
 ====== Properties
@@ -16,8 +19,6 @@
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
-|link:input-model[Input Model]|
-|link:output-model[Output Model]|
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Flow|The flow to be called
