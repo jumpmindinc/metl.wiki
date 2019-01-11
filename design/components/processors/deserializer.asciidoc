@@ -16,7 +16,9 @@ If the structure is BY_INBOUND_ROW, then the expected format will be as follows:
 |Description|Parses JSON input into a model entities.   
    
 |Outbound Message Type|Model Based Message
+|Control Message Handling|*Input:* As text messages are received this component will process the data.
 
+*Output:* A single control message will be forwarded to downstream components once all incoming text has been deserialized.
 |===========================================
 
 ====== Properties
