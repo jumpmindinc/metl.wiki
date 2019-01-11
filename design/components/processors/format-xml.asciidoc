@@ -9,6 +9,9 @@
    
 |Inbound Message Type|Model Based Message
 |Output Message Type|Text Based Message
+|Control Message Handling|*Input:* All non-control messages will be added to a list to be processed as they are received.  When a control message is received and 'Run When' is 'PER UNIT OF WORK' or when any message other than a control is received and 'Run When' is not 'PER UNIT OF WORK' then the current list of messages collected will be processed and forwarded.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
@@ -19,8 +22,10 @@
 |link:input-model[Input Model]|
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
-|Ignore namespaces for XPath matching|
-|XML Format|
+|link:run-when[Run When]|
+|Ignore namespaces for XPath matching|Whether to ignore the namespace when matching the XPath
+|XML Format|The format of the XML; Pretty, Compact or Raw
+|XML Null Handling|The method to use for handling null values; Empty element, Remove element or XML nil
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
