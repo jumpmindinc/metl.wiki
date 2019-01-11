@@ -9,6 +9,9 @@
    
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
+|Control Message Handling|*Input:* As entity messages are received this component will begin to join the data until the link:flows-unit-of-work[Unit of Work Boundary] is received then the messages will be forwarded.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
