@@ -5,10 +5,13 @@
 |Icon|image:images/icons/metl-mapping-48x48-color.png[]
 |Use When|Data needs to be mapped from a relational model to a hierarchical one
 |Samples|
-|Description|The mapping component allows you to map relatiional messages to hierarchical messages
+|Description|The mapping component allows you to map relational messages to hierarchical messages
    
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
+|Control Message Handling|*Input:* As entity messages are received this component will process the data.  Otherwise, when the input message is not an entity message and the 'Hierarchical Query Method' is 'BY QUERY' and the link:flows-unit-of-work[Unit of Work Boundary] is received then the messages will be processed.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
