@@ -9,6 +9,9 @@
    
 |Inbound Message Type|Text Based Message
 |Output Message Type|Model Based Message
+|Control Message Handling|*Input:* As text messages are received they are processed.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
@@ -19,8 +22,9 @@
 |link:output-model[Output Model]|
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
-|Delimiter|The character that represents the delimiter in the inbound text message
-|Quote |The character that is used to quote string text in the inbound text message
+|Number of Header Lines to Skip|The number of header lines that should be skipped and not sent to downstream components
+|Number of Footer Lines to Skip|The number of footer lines that should be skipped and not sent to downstream components
+|Trim Parsed Columns|Whether to trim the data after it has been parsed
 |link:encoding[Encoding]|
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
