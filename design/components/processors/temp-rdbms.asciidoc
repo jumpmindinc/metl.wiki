@@ -11,6 +11,9 @@ If the link:run-when[Run When] parameter is configured to 'PER UNIT OF WORK', on
 
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
+|Control Message Handling|*Input:* When a unit of work boundary is received and 'Run When' is 'PER UNIT OF WORK' start the processing of this component or when any message other than a control is received and 'Run When' is not 'PER UNIT OF WORK'.
+
+*Output:* A single control message will be forwarded to downstream components once all Sql statements have been processed through this step.
 |===========================================
 
 ====== Properties
@@ -19,12 +22,16 @@ If the link:run-when[Run When] parameter is configured to 'PER UNIT OF WORK', on
 |===========================================
 |Name|Description
 |link:input-model[Input Model]|
+|link:output-model[Output Model]|
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:run-when[Run When]|
 |Sql|The sql query or script that will be executed for this reader. SQL hints are supported.
+|Ddl|Ddl desired applied to the temporary database prior to executing the SQL.
 |link:rows-per-message[Rows Per Message]|
 |In Memory Database|Whether the temporary database should be created in memory or on the file system.
+|Continue On Error|Whether to continue processing records on a failure and count the error record in the ignore count
+|Batch Mode|Whether to execute the provided SQL as a transaction allowing rollback capability upon failure (assuming the RDBMS is not an auto commit system)
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
