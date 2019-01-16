@@ -10,6 +10,9 @@ components.  The combination of messages continues until all messages have been 
    
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
+|Control Message Handling|*Input:* Messages are collected until a unit of work boundary is reached then all messages are processed.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
