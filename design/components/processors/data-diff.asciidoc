@@ -10,6 +10,9 @@ the model based data sets to match.
 
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
+|Control Message Handling|*Input:* As entity messages are received this component will load the data into a temporary database until the Unit of Work Boundary is received then the messages will be processed for differences.
+
+*Output:* A single control message will be forwarded to downstream components once all files have been processed through this step.
 |===========================================
 
 ====== Properties
