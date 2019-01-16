@@ -22,7 +22,9 @@
 |link:output-model[Output Model]|
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
-|Ignore namespaces for XPath matching|
+|link:rows-per-message[Rows Per Message]|
+|Optimmize for speed. Supports only basic XPath|Whether to optimize the processing (available only on the Simple XML Parser)
+|Ignore namespaces for XPath matching|Whether to ignore the namespaces
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
