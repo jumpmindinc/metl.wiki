@@ -10,6 +10,9 @@ messgaes to downstream components.
    
 |Inbound Message Type|Model Based Message
 |Output Message Type|Text Based Message
+|Control Message Handling|*Input:* As entity messages are received this component will process the data.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
