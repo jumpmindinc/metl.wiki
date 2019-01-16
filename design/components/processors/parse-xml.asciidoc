@@ -9,6 +9,9 @@
 
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
+|Control Message Handling|*Input:* As text messages are received they are processed.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
