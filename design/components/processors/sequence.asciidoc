@@ -12,6 +12,9 @@ that comes into the component gets an incremented sequence number placed in the 
    
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
+|Control Message Handling|*Input:* Entity messages are processed as they are received.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
@@ -26,8 +29,10 @@ that comes into the component gets an incremented sequence number placed in the 
 |Sequence Attribute Name|The name of the attribute in form [entity].[attribute] that should be filled in with the sequence number generated
 |Select Starting Sequence Sql|The Sql statement that will be executed in order to retrieve the starting sequence value.  This sql will be run
 once on component start up to retrieve the sequence seed value
-|Is Sequence Shared|Whether the sequence is shared amongst multiple sequence generators
+|Is Sequence Shared?|Whether the sequence is shared among multiple sequence generators
 |Shared Name|If the sequence is shared, this is the name that each of the sequence generators will use to reference the shared sequence
+|Reset on Attribute Change?|Whether to reset the sequence counter when a new attribute is encountered
+|Reset Attribute Name|If the sequence is set to reset on Attribute Change, this is the name of the attribute to monitor
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
