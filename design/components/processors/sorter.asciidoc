@@ -13,6 +13,9 @@ NOTE: Using the entity/attribute sort option will use an H2 database to load the
 
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
+|Control Message Handling|*Input:* Messages are collected until a unit of work boundary is reached then all messages are sorted.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
