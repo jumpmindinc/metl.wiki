@@ -9,6 +9,9 @@
    
 |Inbound Message Type|Model Based Message
 |Output Message Type|Model Based Message
+|Control Message Handling|*Input:* As content messages are received this component will log the details of the message and then will forward the message to downstream components.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been logged.
 |===========================================
 
 ====== Properties
