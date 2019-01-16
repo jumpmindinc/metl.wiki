@@ -7,10 +7,12 @@
 |Samples|See link:script-templates[Script Templates]
 |Description|The script component executes one or more configurable groovy scripts.  Groovy scripts can be configured to run at different points in the component lifecycle including Component Initialization (onInit), Inbound message arrival (onHandleMessage), Successful flow completion (onSuccess), and Flow completion with error (onError).  The different run points are implemented as methods in link:script-helper[Script Helper].  All methods and fields in `ScriptHelper` are available for use in your script.
 
-There are several link:script-templates[Templates] that can be referenced or used as a starting point to building your script.  
-   
+There are several link:script-templates[Templates] that can be referenced or used as a starting point to building your script.   
 |Inbound Message Type|Any Message Type
 |Output Message Type|Any Message Type
+|Control Message Handling|*Input:* This component handles control messages based on what is defined in the various script methods.
+
+*Output:* Output messages will be determined by the logic in this component.
 |===========================================
 
 ====== Properties
@@ -24,6 +26,7 @@ There are several link:script-templates[Templates] that can be referenced or use
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |Import Statements|Import statements for external dependencies
+|Methods|Helper methods to be used by the script process
 |Init Script|The script to be executed upon component initialization
 |Handle Msg Script|The script to be executed upon receipt of an inbound message
 |Ended with Success Script|The script to be executed upon successful completion of the flow
