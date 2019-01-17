@@ -7,7 +7,7 @@
 |Samples|Service Get All Persons, Service Get All Persons Custom XML, Service Get Person By Id, Service Upsert Persons
 |Description|The HTTP Request component is used to define the expected inbound HTTP Request for a RESTful service that will be hosted by the Metl server
 |Inbound Message Type|None
-|Output Message Type|Any
+|Output Message Type|Text Based Message
 |Control Message Handling|*Input:* Messages are processed as they are received.
 
 *Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
