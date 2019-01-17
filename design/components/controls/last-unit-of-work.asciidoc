@@ -5,11 +5,13 @@
 |Icon|image:images/icons/metl-delay-48x48-color.png[]
 |Use When|A component needs to wait until one or more other components complete prior to continuing
 |Samples|
-|Description|The Last Unit of Work component waits until all end of work control messages are received from all input components before a
-message is forwarded to the remaining downstream components.
+|Description|The Last Unit of Work component waits until all end of work control messages are received from all input components before a message is forwarded to the remaining downstream components.
    
-|Inbound Message Type|Model Based Message
-|Output Message Type|Model Based Message
+|Inbound Message Type|Any
+|Output Message Type|Any
+|Control Message Handling|*Input:* Once a unit of work boundary is received this component will start processing.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
@@ -17,8 +19,6 @@ message is forwarded to the remaining downstream components.
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
-|link:input-model[Input Model]|
-|link:output-model[Output Model]|
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:log-input[Log Input]|
