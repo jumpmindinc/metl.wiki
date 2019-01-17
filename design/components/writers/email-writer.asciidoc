@@ -13,6 +13,11 @@ Attachments can also be included with the email message.  The file(s) to be atta
 
 |Inbound Message Type|Any
 |Output Message Type|Text Based Message
+|Control Message Handling|*Input:* If the 'Source Step For Email Addresses' is empty then messages are processed as they are received.  If a unit of work boundary is received and 'Run When' is 'PER UNIT OF WORK' start the processing of the email message or when any message other than a control is received and 'Run When' is 'PER MESSAGE' or when 'Run When' is 'PER ENTITY'.
+
+If the 'Source Step For Email Addresses' is not empty this component builds the recipient list from the input message(s) until a control message is received.  Then if a unit of work boundary is received and 'Run When' is 'PER UNIT OF WORK' start the processing of the email message or when any message other than a control is received and 'Run When' is 'PER MESSAGE' or when 'Run When' is 'PER ENTITY'.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
@@ -30,6 +35,8 @@ Attachments can also be included with the email message.  The file(s) to be atta
 |TO:|The TO line for the email.  This can be templated.  The TO values can also be provided from a source step
 |CC:|The CC line for the email.  This can be templated.  The CC values can also be provided from a source step
 |BCC:|The BCC line for the email.  This can be templated.  The BCC values can also be provided from a source step
+|Character Set|Character set of the email, default is 'utf-8'
+|MIME Subtype|MIME subtype of the email, default is 'plain'
 |Source Step For Email Addresses|This is optional.  If the recipients come from a database or source file this can be used to feed them to the component
 |Source Step Email Addresses Type|How to use the source recipients.  Values can be TO, CC, and BCC
 |One Email per Recipient|Setting that indicates if multiple emails should be sent or just one
