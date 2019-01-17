@@ -15,6 +15,9 @@ or a combination of an update and insert in either order depending on selections
 
 |Inbound Message Type|Model Based Message
 |Output Message Type|Text Based Message
+|Control Message Handling|*Input:* Entity messages are processed as they are received.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
@@ -34,9 +37,11 @@ or a combination of an update and insert in either order depending on selections
 |Quote table and column names|Whether or not to include table and column names in quotes
 |Trim character data to fit within column|Whether to trim the character field data if the incoming values length is larger than the target column size
 |Continue on Error|Whether to continue processing records on a failure and count the error record in the ignore count
-|Batch Mode|Whether to execute the insert and/or update as a transaction allowing rollback capability upon failure (assuming the RDBMS is not an auto 
-commit system) 
+|Batch Mode|Whether to execute the insert and/or update as a transaction allowing rollback capability upon failure (assuming the RDBMS is not an auto commit system) 
 |Create table if missing|Whether to create the target table if it does not exist on the database.
+|Use Previously Cached Table Metadata|
+|Table Prefix|Add this as the prefix to the entity name
+|Table Suffix|Add this as the suffix to the entity name
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
