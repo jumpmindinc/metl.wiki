@@ -13,6 +13,9 @@ processing component like the Format Delimited and Format Fixed components.
 
 |Inbound Message Type|Text Based Message
 |Output Message Type|Text Based Message
+|Control Message Handling|*Input:* If a unit of work boundary is received and no input data messages received and 'Empty File On No Input' is checked then create a blank file. Otherwise create a file with the entity messages received.  Once a control message is received or a unit of work boundary is reached then complete the file write process and forward a status text message.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
@@ -30,14 +33,13 @@ absolute path specified in the File based resource
 |Line Terminator|String to append to the end of each line written to the file
 |link:encoding[Encoding]|
 |Get File Name From Message|If selected, the path and file name to be read will be determined by the payload of the
-incoming message.  If this setting is not selected,
-the path and file to be read is based on the File Path property.
+incoming message.  If this setting is not selected, the path and file to be read is based on the File Path property.
 |Param Name For Msg Based File Name|Name of the parameter containing the file to be read.
 |Empty File On No Input|Output an empty file if no input messages occur
+|Close On|This defines when to close a file as messages are processed.  Values are: UNIT OF WORK - close after full processed completed, MESSAGE - close file after each message processed, ROW - close file after each row of data processed
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
 
 |===========================================
-IMPORTANT: Specifying None on the Action on Error does NOT stop the flow from failing when a file cannot be written.  It simply 
-specifies what should be done with the file when the error condition does occur.
+IMPORTANT: Specifying None on the Action on Error does NOT stop the flow from failing when a file cannot be written.  It simply specifies what should be done with the file when the error condition does occur.
