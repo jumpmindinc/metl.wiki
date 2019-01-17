@@ -5,24 +5,27 @@
 |Icon|image:images/icons/metl-web-48x48-color.png[]
 |Use When|A RESTful service needs to be created and hosted by the Metl server
 |Samples|Service Get All Persons, Service Get All Persons Custom XML, Service Get Person By Id, Service Upsert Persons
-|Description|The HTTP Response component is used to define the expected outbound HTTP Response for a RESTful service that will be 
-hosted by the Metl server
-|Inbound Message Type|None
-|Output Message Type|Any
+|Description|The HTTP Response component is used to define the expected outbound HTTP Response for a RESTful service that will be hosted by the Metl server
+|Inbound Message Type|Text Based Message
+|Output Message Type|None
+|Control Message Handling|*Input:* Messages are processed as they are received.
+
+*Output:* No output messages are generated from this component.
 |===========================================
 
 ====== Properties
 
+////
+NPR - Moved this section out of the properties section because it no longer displays on the ui but didn't want to lose it
+|Input Model|If an input model is specified, Metl will attempt to automatically marshal the payload of the entity based inbound message to the http response component into a json or xml outbound message  See <<http-response-example-1>> below.   
+////
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
-|Input Model|If an input model is specified, Metl will attempt to automatically marshal the payload of the entity based inbound message 
-to the http response component into a json or xml outbound message  See <<http-response-example-1>> below.   
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
-|Content Type|The content type of the output.  If an input model is specified, and the http response component is automatically
-marshalling the output, the content type will be set automatically based on the accept parameter of the request.  If no input model
-is specified and the flow is formatting the outbound message as part of the flow, the content type should be set as approproiate.
+|Returns Data|Whether the component returns the input text message as part of the response.
+|Content Type|The content type of the output.  If an input model is specified, and the http response component is automatically marshalling the output, the content type will be set automatically based on the accept parameter of the request.  If no input model is specified and the flow is formatting the outbound message as part of the flow, the content type should be set as appropriate.
 |link:log-input[Log Input]|
 |link:log-output[Log Output]|
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
