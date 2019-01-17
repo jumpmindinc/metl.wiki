@@ -11,6 +11,9 @@ The Binary File Writer can write to one output file either locally or to a remot
 
 |Inbound Message Type|Binary Based Message
 |Output Message Type|Text Based Message
+|Control Message Handling|*Input:* Binary messages are processed as they are received, then once a control message or unit of work boundary is received a current write status text message is forwarded.
+
+*Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
 
 ====== Properties
