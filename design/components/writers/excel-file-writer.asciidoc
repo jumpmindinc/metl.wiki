@@ -15,7 +15,7 @@ The current version of the Excel File Writer only allows the writing of a single
 
 |Inbound Message Type|Entity Based Message
 |Output Message Type|Text Based Message
-|Control Message Handling|*Input:* If a unit of work boundary is received and no input data messages received and 'Empty File On No Input' is checked then create a blank file. Otherwise create a file with the entity messages received.  Once a control message is received or a unit of work boundary is reached then complete the file write process.
+|Control Message Handling|*Input:* If a unit of work boundary is received and no input data messages received and 'Empty File On No Input' is checked then create a blank file. Otherwise create a file with the entity messages received.  Once a control message is received or a unit of work boundary is reached then complete the file write process and forward a status text message.
 
 *Output:* A single control message will be forwarded to downstream components once all messages have been processed through this step.
 |===========================================
