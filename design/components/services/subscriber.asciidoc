@@ -15,6 +15,7 @@
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Name|Description
+|Resource|The resource that supports subscriptions like JMS.
 |link:error-suspense-step[Error Suspense Step]|Whether to forward failed messages and continue processing.  This is the name of a linked component to forward the failed messages to.
 |link:enabled[Enabled]|
 |link:log-input[Log Input]|
