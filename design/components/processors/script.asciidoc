@@ -36,8 +36,9 @@ There are several link:script-templates[Templates] that can be referenced or use
 |link:inbound-queue-capacity[Inbound Queue Capacity]|
 
 |===========================================
-
-
+TIP: The component object can be used to access the components runtime information. This can be used to access the flow parameters. Example:
+String store = component.resolveFlowParams('$(store)');
+ 
 
 ====== Example 1.  Send Text Message
 ----
@@ -45,3 +46,5 @@ info("Send a text message");
 String body = "My Text Message Body";
 callback.sendTextMessage(null, body);
 ----
+
+
