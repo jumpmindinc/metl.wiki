@@ -48,3 +48,7 @@ migrations from environment to environment.
 To edit the settings of a resource, double click the resource in the navigation pane, and the settings details will be displayed
 in the content pane.
 
+
+==== Resources - Where Used
+
+To find all flows and components that reference a resource, highlight the desired resource, then select _File_ _Where Used_.  This will display a screen showing all project - flow - components that reference the highlighted resource.  Selecting a row and clicking the 'Open Flow' button will open the flow in a new tab.
