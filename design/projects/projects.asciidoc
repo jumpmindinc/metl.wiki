@@ -20,6 +20,10 @@ image:images/screenshots/design/projects-versions.png[]
 ==== Project Version Dependencies
 One project version can be dependent on another project version.  A project dependency can be added with _File_ _New_ _Project Dependency_.  When a project is dependent on another it gains access to Resources, Models and Flows in the child project.  A good use case for adding Project Dependencies is for sharing common resources.
 
+==== Project Version - Where Used
+
+To find all projects that have a dependency of a given project version, have the desired version highlighted then select _File_ _Where Used_.  This will display a screen showing all projects that have a dependency of the highlighted project version.
+
 ==== Import/Export
 
 Project configuration can be exported and imported.  Use _File_ _Export..._ and _File_ _Import..._.  The export is to a JSON file.  Import and Export are used to migrate from one environment to another or to backup your configuration.
