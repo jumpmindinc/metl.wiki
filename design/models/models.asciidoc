@@ -80,4 +80,4 @@ The source file must have a header row that contains a delimited set of column n
 
 ==== Models - Where Used
 
-To find all flows and components that reference a model, highlight the desired model, then select _File_ _Where Used_.  This will display a screen showing all project - flow - components that reference the highlighted model.
+To find all flows and components that reference a model, highlight the desired model, then select _File_ _Where Used_.  This will display a screen showing all project - flow - components that reference the highlighted model.  Selecting a row and clicking the 'Open Flow' button will open the flow in a new tab.
