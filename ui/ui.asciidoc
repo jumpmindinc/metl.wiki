@@ -27,7 +27,7 @@ The navigation menu shown below is the mechanism for traversing the system.
 
 image:images/screenshots/navigation-menu.png[]
 
-The Metl UI is split into five 
+The Metl UI is split into six
 major areas:
 
  * link:design[Design] - Design and Develop Integrations
