@@ -6,15 +6,15 @@ The administration screens allow setup of admin data including:
 * link:users[Users] - Managing users 
 * link:groups[Groups] - Managing User groups
 * link:rest[REST] - Displaying information about the REST API
-* link:generalsettings[General Settings] - Managing display settings and auto backup
-* link:pluginrepositories[Plugin Repositories] - Managing maven repositories from which plugins are downloaded
+* General Settings - Managing display settings and auto backup
+* Plugin Repositories - Managing maven repositories from which plugins are downloaded
 * link:mailserver[Mail Server] - Configuring the SMTP mail server
-* link:ldap[LDAP] - Configure LDAP
+* LDAP - Configure LDAP
 * link:notifications[Notifications] - Configuring notifications 
-* link:security[Security] - Manage password and purge settings
-* link:activeusers[Active Users] - Displaying active users
-* link:auditevents[Audit Events] - Displaying system events such as logins, restarts, config imports, etc.
+* Security - Manage password and purge settings
+* Active Users - Displaying active users
+* Audit Events - Displaying system events such as logins, restarts, config imports, etc.
 * link:logging[Logging] - Displaying Metl log information
-* link:licenseKey[License Key] - Manage license key
-* link:about[About] - Displaying information about the running Metl system
+* License Key - Manage license key
+* About - Displaying information about the running Metl system
 	
