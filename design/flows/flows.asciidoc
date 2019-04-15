@@ -15,7 +15,9 @@ image:images/screenshots/design/flows-component.png[width=150]
 
 Each component has an input port and an output port (blue circles in the image above).  The input and output ports are used to connect the component to other components with component links.  Each port has a designation that dictates the type of message that can be sent into the component and the type of message that the component generates.  The designations are:
 
-* *E* - A model based message
+* *R* - A relational model based message
+* *H* - A hierarchical model based message
+* *M* - A model based message
 * *T* - A text based message
 * *B* - A binary based message
 * *** - Any message type 
