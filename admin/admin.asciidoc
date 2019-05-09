@@ -5,9 +5,11 @@ The administration screens allow setup of admin data including:
 
 * link:users[Users] - Managing users 
 * link:groups[Groups] - Managing User groups
+* Tags - Manage Tags
 * link:rest[REST] - Displaying information about the REST API
 * General Settings - Managing display settings and auto backup
 * Plugin Repositories - Managing maven repositories from which plugins are downloaded
+* Plugins - Manage plugins used within Metl
 * link:mailserver[Mail Server] - Configuring the SMTP mail server
 * LDAP - Configure LDAP
 * link:notifications[Notifications] - Configuring notifications 
