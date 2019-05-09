@@ -26,7 +26,7 @@ Agents are organized within folders.  To create a new folder, click "New" - "Fol
 
 image:images/screenshots/deploy/new-folder.png[width=270]
 
-Similarly, to create a new Metl Agnet, click on the folder under which you would like the agent organized, click "New" - "Agent",
+Similarly, to create a new Metl Agent, click on the folder under which you would like the agent organized, click "New" - "Agent",
 and type the name of the new agent.
 
 image:images/screenshots/deploy/new-folder.png[width=270]
