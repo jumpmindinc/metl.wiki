@@ -83,7 +83,7 @@ Metl is accessed from a web console, which requires one of the following support
 METL is available in both an open source and commercial offering.  
 The open source version is free software licensed under the GNU General Public License (GPL) version 3.0.  The commercial
 version is licensed by JumpMind as part of a Support Subscription Agreement from JumpMind.  
-See link:http://www.gnu.org/licenses/gpl.html[GPL License] and link:http://www.jumpmind.com/products/metl/overview[Metl Commercial] for details.
+See link:http://www.gnu.org/licenses/gpl.html [GPL License] and link:http://www.jumpmind.com/products/metl/overview [Metl Commercial] for details.
 This project includes software developed by JumpMind and a community of multiple contributors.
 METL is licensed to JumpMind as the copyright holder under one or more Contributor License Agreements.
 METL and the METL logos are trademarks of JumpMind.
