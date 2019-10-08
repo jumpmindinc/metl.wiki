@@ -47,4 +47,5 @@ be mapped from the input model to the output mode by:
 TIP: For large models, typing an entity or attribute name in the Filter box will narrow the displayed model to entites or attributes
 matching the Filter criteria.
 
-The AutoMap feature will look at both input and output models and attempt to map the models based on similarly named attributes.
+The AutoMap feature will look at both input and output models and attempt to map the models based on similarly named attributes.  It first attempts to find an exact entity/attribute match, if not, it will look for an attribute name match starting with the top entity on the source comparing with the target.  Next, it will perform a fuzzy match starting again from the top looking for any similarly named attributes.
+You can apply filtering to your entities displayed and the AutoMap will honor only mapping the entities visible.
