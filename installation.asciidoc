@@ -1,6 +1,6 @@
 == Installation
 
-Metl is a java, web based application.  It comes in both an open source and commercial version.  Regardless of the version being used, Metl is simple, easy and lightweight to install.  The computer on which you are installing must have Java 8 or higher.  Both versions of metl may be deployed with the embedded, stand-alone Jetty server, or deployed to an existing servlet container (i.e. Tomcat, JBoss, Websphere, Oracle Application Server, etc.)
+Metl is a java, web based application.  It comes in both an open source and commercial version.  Regardless of the version being used, Metl is simple, easy and lightweight to install.  The computer on which you are installing must have Java 11 or higher.  Both versions of metl may be deployed with the embedded, stand-alone Jetty server, or deployed to an existing servlet container (i.e. Tomcat, JBoss, Websphere, Oracle Application Server, etc.)
 
 For details on installing the open source version, click link:open-source-installation[here].
 
