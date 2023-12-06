@@ -25,6 +25,11 @@ The following resource types are available in Metl:
 |link:mailsession[Mail Session]|An SMTP connection to a Mail server
 2+|Subscribe
 |link:jms[JMS]|A JMS connection to a specified queue or topic that can be subscribed to
+2+|Queue
+|link:kafkapublisher[Kafka Publisher]|A Kafka Publisher
+|link:sqs[SQS]|An Amazon simple queue service
+2+|Cloud Bucket
+|link:awss3[AWS S3]|Amazon Simple Storage Service
 |===========================================
 
 Resources are defined on a project by project basis.  In order to create a new resource, Click on the "Resources" folder
