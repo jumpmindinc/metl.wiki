@@ -13,6 +13,7 @@ image:images/screenshots/admin/admin-edit-users.png[width=550]
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Field|Description
+|Authentication Method|The authentication method the user will use to log into the Metl user interface
 |Login ID|The ID the user will use to log into the Metl user interface
 |Full Name|The full name for the user.  For documentation purposes only
 |Password|The password the user will use to log into the Metl user interface

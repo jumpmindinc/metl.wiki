@@ -8,7 +8,7 @@ The "Add" button allows a new release package to be created.
 
 image:images/screenshots/release/add-release-package.png[width=370]
 
-Each release package can be provided metadata including a Name, Version and Release Date.  I.E. (Name: Samples Initial Release, Version: 1.0.0, Release Date: 11/11/18).  Once the metadata for the release package is entered, projects and project versions can be selected to be included in the Release Package (I.E. Project: Samples, Version: master).  Note that when a release package is first created, the "Released" column is set to "false", i.e. the Release Package hasn't been released / versioned yet.  At this point, changes to the projects added to the release package can continue to be made in the Design process until the integrations are tested and ready to go.
+Each release package can be provided metadata including a Name, Version and Release Date.  I.E. (Name: Samples Initial Release, Version: 1.0.0, Release Date: 11/11/24).  Once the metadata for the release package is entered, projects and project versions can be selected to be included in the Release Package (I.E. Project: Samples, Version: master).  Note that when a release package is first created, the "Released" column is set to "false", i.e. the Release Package hasn't been released / versioned yet.  At this point, changes to the projects added to the release package can continue to be made in the Design process until the integrations are tested and ready to go.
 
 image:images/screenshots/release/release-package-list.png[width=570]
 

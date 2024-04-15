@@ -29,7 +29,7 @@ image:images/screenshots/deploy/new-folder.png[width=270]
 Similarly, to create a new Metl Agent, click on the folder under which you would like the agent organized, click "New" - "Agent",
 and type the name of the new agent.
 
-image:images/screenshots/deploy/new-folder.png[width=270]
+image:images/screenshots/deploy/new-agent.png[width=270]
 
 Double clicking on an agent in the navigation panel, or selecting an agent and clicking "Edit" - "Open" will open the agent 
 details in the content editor panel as shown below.
@@ -53,8 +53,9 @@ image:images/screenshots/deploy/agent-deploys.png[]
 [options="header" cols="<25%,<75%"]
 |===========================================
 |Column Name|Description
-|Project Name|The name of the project to which the deployed item belongs
 |Deployment|The name of the item that has been deployed to this agent.  This can be a resource name or a flow name
+|Project|The name of the project to which the deployed item belongs
+|Version|The version of the project to which the deployed item belongs
 |Type|The type of the item that has been deployed.  Either "Resource" or "Flow"
 |Status|The status of the deployed item.  Either "DISABLED" or "ENABLED".  If "ENABLED" the flow will can be run on a 
 scheduled or manual basis from the agent.  If "DISABLED" the job must be enabled before it can be run.  This column is only
@@ -71,7 +72,7 @@ run on a scheduled cron basis that can be maintained by double clicking the flow
 [discrete]
 === Deploying a flow
 
-To deploy a flow to an agent, click on the "Add Deployment" button and the Add deployment screen will be displayed as show below:
+To deploy a flow to an agent, click on the "Deploy" button and the Deploy screen will be displayed as show below:
 
 image:images/screenshots/deploy/agent-deploy-flow.png[width=520]
 

@@ -13,7 +13,7 @@ the logic of the flow, and then using the Http response component to return the 
 The first step in creating the sample REST service is to create the resource that will be used to gather the person data from the database.
 For this sample, an in memory H2 database will be used and is configured as follows:
 
-image:images/screenshots/examples/sample-database-resource.png[width=350]
+image:images/screenshots/examples/sample-database-resource.png[]
 
 Next, a model must be created to represent a person.  In this example, the structure of the data
 of a person will be the same in the relational database source and the response of the REST service, so the same model will be
@@ -36,7 +36,7 @@ simply to make it run stand-alone without the need for predefined database resou
 
 Next, let's look at the Http Request component and its associated properties.
 
-image:images/screenshots/examples/http-request-properties.png[width=350]
+image:images/screenshots/examples/http-request-properties.png[]
 
 Each property above is described in the link:http-request[Http Request] component definition.  For this example, the "HTTP Method" of 
 type "GET" and the "Path" of "/person/getAll" tells the flow to listen for HTTP GET requests to a URL of http://myserver:port/metl/api/ws/person/getAll,
@@ -47,17 +47,17 @@ Once the request hits the flow, the "Setup Person" SQL Executor would run and se
 the SQL Executor is finished setting up the database before sending the HTTP request to the RDBMS Reader labeled "Read From Database".  The RDBMS Reader
 component is set up as follows:
 
-image:images/screenshots/examples/rdbms-reader-person-getall.png[width=350]
+image:images/screenshots/examples/rdbms-reader-person-getall.png[]
  
 Note the output model of "Person" and the Sql of `select * from person`.  The RDBMS Reader will simply read all rows from the person table and return
 the results based on the Person model.  Once the data has been read from the database, it will be forwarded to the link:serializer[Serializer] component configured
 as follows:
 
-image:images/screenshots/examples/serializer-properties.png[width=350]
+image:images/screenshots/examples/serializer-properties.png[]
 
 Now that the response has been formatted it send to the link:http-response[Http Response] configured as follows: 
 
-image:images/screenshots/examples/http-response-properties.png[width=350]
+image:images/screenshots/examples/http-response-properties.png[]
 
 Each property above is described in the link:http-response[Http Response] component definition.  
 

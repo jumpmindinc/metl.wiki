@@ -14,6 +14,7 @@ image:images/screenshots/admin/admin-edit-group.png[width=550]
 |===========================================
 |Field|Description
 |Group Name|The name of the group that will be availble to assign to users
+|Read Only|Whether the group has read-only access to the Metl user interface
 |Available Privileges|The available privileges in the system.  The available privileges are "DESIGN", "DEPLOY", "MANAGE", "EXPLORE", 
 and "ADMIN".  Each of these privileges allows the user to access the the corresponding high level screens in Metl and perform the
 actions on those screens.  For example, design privileges allow the user to design new flows.  Deploy allws users to deploy existing

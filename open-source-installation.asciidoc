@@ -12,7 +12,7 @@ Metl is provided as a web application archive (war) file.  The .war file can be 
 The simplest way to run Metl is to run it stand-alone using the internal Jetty container.  In order to run Metl stand-alone, simply
 run the following from a command line.
 
-TIP: A Java 8 run-time environment must be installed and in the path to run java.
+TIP: A Java 17 run-time environment must be installed and in the path to run java.
 
 ----
 java -jar metl.war

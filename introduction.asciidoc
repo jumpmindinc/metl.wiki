@@ -67,7 +67,7 @@ Kit (JDK) Standard Edition (SE).
 Most major operating systems and databases are supported.  
 The minimum operating system requirements are:
 
-* Java SE - Runtime Environment or Development Kit version 8 or above
+* Java SE - Runtime Environment or Development Kit version 17 or above
 * Memory - 1 (GB) available
 * Disk - 256 (MB) available
 
