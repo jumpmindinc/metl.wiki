@@ -37,9 +37,9 @@ The Metl Groovy Script component comes with a set of predefined variables and me
 |classpathToDirectory(String fileName)|This is mainly to support unit tests or components that need to copy a classpath resource to a directory resource in a script.  Accepts as input the file to extract as a file resource.
 |nextRowFromInputMessage()|If there is an Input Model and the message is of an EntityDataMessage type this will return the next row of data.
 |debug(String message, Object... args)|Call this method to record debug level messages in the component log. Use string format(String, Object...) syntax if you are using the args.
-|info(String message, Object... args)|Call this method to record info level messages in the component log. Use string format(String, Object...) syntax if you are using the args.
-|warn(String message, Object... args)|Call this method to record warn level messages in the component log. Use string format(String, Object...) syntax if you are using the args.
-|error(String message, Object... args)|Call this method to record error level messages in the component log. Use string format(String, Object...) syntax if you are using the args.
+|info(String message + Object... args)|Call this method to record info level messages in the component log. Use string format(String + Object...) syntax if you are using the args:   info("Output Text" + fieldToOutput + " More Text" + anotherDataElement)
+|warn(String message + Object... args)|Call this method to record warn level messages in the component log. Use string format(String + Object...) syntax if you are using the args:   warn("Output Text" + fieldToOutput)
+|error(String message + Object... args)|Call this method to record error level messages in the component log. Use string format(String + Object...) syntax if you are using the args:   error("Output Text" + fieldToOutput)
 |containsEntity(String entityName, EntityData data)|Returns true when the Input Model data object contains data for a Model Entity with the provided entityName. 
 
 Params:
