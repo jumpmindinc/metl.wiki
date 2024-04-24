@@ -1,8 +1,8 @@
 = Metl User Guide
 
-Copyright (C) 2018 JumpMind, Inc
+Copyright (C) {docyear} JumpMind, Inc
 
-Version @version@
+Version {revnumber}
 
 _Permission to use, copy, modify, and distribute this Metl User Guide for any purpose and without fee is hereby granted in perpetuity, provided that the above copyright notice and this paragraph appear in all copies._
 [preface]

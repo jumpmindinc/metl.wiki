@@ -1,0 +1,2 @@
+[id="examples",reftext="examples"]
+== Examples
