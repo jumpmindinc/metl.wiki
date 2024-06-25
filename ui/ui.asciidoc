@@ -7,13 +7,13 @@
 Once Metl has been started, it can be accessed via a web browser as follows:
 
 ----
-http://myservername:myport/metl
+http://myservername:myport/metl/app
 ----
 
 If Metl is running on the default port (42000) on the local machine, the url would be as follows:
 
 ----
-http://localhost:42000/metl
+http://localhost:42000/metl/app
 ----
 
 The following home screen will be displayed: 
